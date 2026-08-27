@@ -1,0 +1,237 @@
+{
+  "meta": {
+    "title": "Library of Alexandria",
+    "tagline": "Everything a person needs to thrive, in one open library.",
+    "version": "0.1.0",
+    "license": "CC BY-SA 4.0 (content) / MIT (code)",
+    "updated": "2026-08-27"
+  },
+  "levels": {
+    "Foundation": "Assume nothing. This is the floor everyone deserves.",
+    "Practical": "You can do it today, with what you have.",
+    "Deep": "The model underneath. Slower, and worth it."
+  },
+  "pathways": [
+    {
+      "id": "leaving-home",
+      "title": "Leaving home",
+      "blurb": "Moving into your first place with nobody to ask.",
+      "steps": ["home/housing-and-renting", "money/budgeting-and-cashflow", "home/cooking-without-recipes", "home/admin-and-paperwork", "home/repairs-and-maintenance", "body/sleep", "passages/moving-out"]
+    },
+    {
+      "id": "first-job",
+      "title": "First real job",
+      "blurb": "From no experience to employed, and staying sane in it.",
+      "steps": ["work/finding-work", "work/applications-and-interviews", "money/tax-and-payslips", "work/workplace-rights", "people/conversation-and-listening", "work/negotiation", "passages/starting-work"]
+    },
+    {
+      "id": "out-of-debt",
+      "title": "Getting out of a money hole",
+      "blurb": "Stabilise, then climb. In that order.",
+      "steps": ["money/debt-and-credit", "money/budgeting-and-cashflow", "money/scams-and-consumer-rights", "civic/rights-and-the-law", "money/saving-and-investing", "mind/emotions-and-regulation"]
+    },
+    {
+      "id": "rebuilding",
+      "title": "Rebuilding after a hard year",
+      "blurb": "Health, head, people, money — in a survivable order.",
+      "steps": ["mind/mental-health-and-getting-help", "body/sleep", "body/movement-and-strength", "people/boundaries-and-consent", "money/budgeting-and-cashflow", "meaning/purpose-and-values", "meaning/rest-and-play"]
+    },
+    {
+      "id": "learn-anything",
+      "title": "Learn anything faster",
+      "blurb": "The meta-skill that makes every other hall cheaper.",
+      "steps": ["mind/learning-how-to-learn", "mind/attention-and-focus", "mind/thinking-clearly", "systems/numbers-and-statistics", "craft/creativity-and-practice", "craft/writing-clearly"]
+    },
+    {
+      "id": "citizen",
+      "title": "A citizen who can't be fooled",
+      "blurb": "Rights, power, evidence, and your own data.",
+      "steps": ["civic/media-and-information-literacy", "civic/how-power-works", "civic/rights-and-the-law", "civic/digital-safety-and-privacy", "systems/ai-literacy", "civic/organising-and-advocacy"]
+    },
+    {
+      "id": "caring",
+      "title": "Looking after another human",
+      "blurb": "Child, parent, partner, friend — the work nobody trains you for.",
+      "steps": ["people/family-and-care", "body/first-aid-and-emergencies", "passages/becoming-a-parent", "passages/caring-for-someone", "people/conflict-and-repair", "meaning/grief-and-loss"]
+    },
+    {
+      "id": "capable-hands",
+      "title": "Capable hands",
+      "blurb": "Fix, cook, grow, build, navigate. Reduce your dependence on money.",
+      "steps": ["home/repairs-and-maintenance", "home/cooking-without-recipes", "craft/making-things", "earth/growing-food", "earth/weather-and-navigation", "earth/wilderness-basics"]
+    }
+  ],
+  "halls": [
+    {
+      "id": "body",
+      "title": "Body",
+      "glyph": "01",
+      "tagline": "The one piece of equipment you cannot replace.",
+      "description": "How to keep a human body running: sleep, food, movement, and knowing what to do when it breaks.",
+      "modules": [
+        { "id": "sleep", "title": "Sleep", "level": "Foundation", "minutes": 45, "summary": "The single highest-leverage health intervention, and it is free.", "tags": ["health", "recovery", "habits"] },
+        { "id": "food-and-nutrition", "title": "Food & Nutrition", "level": "Foundation", "minutes": 60, "summary": "Eat like an adult without a diet, an app, or a guru.", "tags": ["health", "food"] },
+        { "id": "movement-and-strength", "title": "Movement & Strength", "level": "Foundation", "minutes": 50, "summary": "Strong, mobile and hard to injure — on three hours a week.", "tags": ["health", "fitness"] },
+        { "id": "navigating-healthcare", "title": "Navigating Healthcare", "level": "Practical", "minutes": 40, "summary": "How to be taken seriously by a health system and get what you need.", "tags": ["health", "systems", "advocacy"] },
+        { "id": "first-aid-and-emergencies", "title": "First Aid & Emergencies", "level": "Foundation", "minutes": 60, "summary": "The handful of actions that save lives in the first five minutes.", "tags": ["safety", "emergency"] }
+      ]
+    },
+    {
+      "id": "mind",
+      "title": "Mind",
+      "glyph": "02",
+      "tagline": "Learn to think, or be thought for.",
+      "description": "Learning, attention, reasoning, emotion, and what to do when your mind stops cooperating.",
+      "modules": [
+        { "id": "learning-how-to-learn", "title": "Learning How to Learn", "level": "Foundation", "minutes": 60, "summary": "The meta-skill. Retrieval, spacing, and why re-reading fails.", "tags": ["learning", "meta"] },
+        { "id": "thinking-clearly", "title": "Thinking Clearly", "level": "Deep", "minutes": 75, "summary": "Evidence, logic, bias, and the discipline of changing your mind.", "tags": ["reasoning", "epistemics"] },
+        { "id": "attention-and-focus", "title": "Attention & Focus", "level": "Practical", "minutes": 40, "summary": "Defending the only resource that turns time into anything.", "tags": ["focus", "habits", "tech"] },
+        { "id": "emotions-and-regulation", "title": "Emotions & Regulation", "level": "Foundation", "minutes": 55, "summary": "Feeling things fully without being driven by them.", "tags": ["emotion", "wellbeing"] },
+        { "id": "mental-health-and-getting-help", "title": "Mental Health & Getting Help", "level": "Foundation", "minutes": 45, "summary": "Recognising trouble in yourself and others, and the routes to help.", "tags": ["wellbeing", "crisis", "support"] }
+      ]
+    },
+    {
+      "id": "money",
+      "title": "Money",
+      "glyph": "03",
+      "tagline": "Not about being rich. About not being trapped.",
+      "description": "Cashflow, debt, tax, contracts and scams — the machinery of financial autonomy.",
+      "modules": [
+        { "id": "budgeting-and-cashflow", "title": "Budgeting & Cashflow", "level": "Foundation", "minutes": 50, "summary": "Know where it goes. Everything else in this hall depends on it.", "tags": ["money", "planning"] },
+        { "id": "debt-and-credit", "title": "Debt & Credit", "level": "Foundation", "minutes": 60, "summary": "How debt works, which kinds are emergencies, and how to get free.", "tags": ["money", "debt", "credit"] },
+        { "id": "tax-and-payslips", "title": "Tax & Payslips", "level": "Practical", "minutes": 45, "summary": "Read your payslip, understand deductions, claim what is yours.", "tags": ["money", "work", "tax"] },
+        { "id": "saving-and-investing", "title": "Saving & Investing", "level": "Deep", "minutes": 70, "summary": "Compounding, index funds, risk, and ignoring almost everyone.", "tags": ["money", "investing", "future"] },
+        { "id": "scams-and-consumer-rights", "title": "Scams & Consumer Rights", "level": "Practical", "minutes": 40, "summary": "Spot the con, refuse the pressure, get your money back.", "tags": ["money", "safety", "rights"] }
+      ]
+    },
+    {
+      "id": "work",
+      "title": "Work",
+      "glyph": "04",
+      "tagline": "Trading your hours without being cheated.",
+      "description": "Finding work, proving skill, being paid fairly, and knowing your rights.",
+      "modules": [
+        { "id": "finding-work", "title": "Finding Work", "level": "Practical", "minutes": 55, "summary": "Where jobs actually come from, and why applications alone fail.", "tags": ["work", "jobs"] },
+        { "id": "skills-and-portfolio", "title": "Skills & Portfolio", "level": "Practical", "minutes": 50, "summary": "Proof beats claims. Build evidence you can hand someone.", "tags": ["work", "skills", "craft"] },
+        { "id": "applications-and-interviews", "title": "Applications & Interviews", "level": "Practical", "minutes": 60, "summary": "The format, the story, the questions, the follow-up.", "tags": ["work", "jobs", "communication"] },
+        { "id": "workplace-rights", "title": "Workplace Rights", "level": "Foundation", "minutes": 45, "summary": "Contracts, pay, hours, discrimination, dismissal, and who to call.", "tags": ["work", "rights", "law"] },
+        { "id": "negotiation", "title": "Negotiation", "level": "Deep", "minutes": 55, "summary": "Asking for more without burning the bridge.", "tags": ["work", "money", "communication"] },
+        { "id": "self-employment", "title": "Self-Employment", "level": "Deep", "minutes": 65, "summary": "Being your own employer: pricing, invoicing, tax and feast-or-famine.", "tags": ["work", "money", "business"] }
+      ]
+    },
+    {
+      "id": "people",
+      "title": "People",
+      "glyph": "05",
+      "tagline": "Almost every good thing arrives through another person.",
+      "description": "Listening, conflict, intimacy, boundaries, and the long work of care.",
+      "modules": [
+        { "id": "conversation-and-listening", "title": "Conversation & Listening", "level": "Foundation", "minutes": 45, "summary": "The most underrated skill on earth, and it is learnable.", "tags": ["communication", "relationships"] },
+        { "id": "conflict-and-repair", "title": "Conflict & Repair", "level": "Practical", "minutes": 55, "summary": "Disagree without destroying. Repair after you have.", "tags": ["communication", "conflict"] },
+        { "id": "friendship-and-community", "title": "Friendship & Community", "level": "Foundation", "minutes": 45, "summary": "Adult friendship does not happen by accident. Build it deliberately.", "tags": ["relationships", "belonging"] },
+        { "id": "love-and-partnership", "title": "Love & Partnership", "level": "Deep", "minutes": 60, "summary": "Choosing well, staying well, and leaving well.", "tags": ["relationships", "intimacy"] },
+        { "id": "boundaries-and-consent", "title": "Boundaries & Consent", "level": "Foundation", "minutes": 45, "summary": "Saying no, hearing no, and spotting coercion.", "tags": ["relationships", "safety", "ethics"] },
+        { "id": "family-and-care", "title": "Family & Care", "level": "Deep", "minutes": 55, "summary": "The relationships you did not choose, and the duty you did.", "tags": ["relationships", "care"] }
+      ]
+    },
+    {
+      "id": "home",
+      "title": "Home",
+      "glyph": "06",
+      "tagline": "Competence at the scale of a room.",
+      "description": "Feeding yourself, keeping a roof, fixing what breaks, and taming paperwork.",
+      "modules": [
+        { "id": "cooking-without-recipes", "title": "Cooking Without Recipes", "level": "Foundation", "minutes": 60, "summary": "Six techniques and a stocked shelf beat a thousand recipes.", "tags": ["food", "practical"] },
+        { "id": "housing-and-renting", "title": "Housing & Renting", "level": "Foundation", "minutes": 60, "summary": "Deposits, contracts, disrepair, eviction — and your leverage.", "tags": ["housing", "rights", "money"] },
+        { "id": "repairs-and-maintenance", "title": "Repairs & Maintenance", "level": "Practical", "minutes": 55, "summary": "Fuses, taps, drains, drills. Stop paying someone for ten minutes' work.", "tags": ["practical", "diy"] },
+        { "id": "admin-and-paperwork", "title": "Admin & Paperwork", "level": "Practical", "minutes": 40, "summary": "A system so letters, deadlines and IDs stop being a threat.", "tags": ["practical", "systems"] },
+        { "id": "clothes-and-kit", "title": "Clothes & Kit", "level": "Practical", "minutes": 35, "summary": "Buy less, repair more, look like you meant it.", "tags": ["practical", "money"] }
+      ]
+    },
+    {
+      "id": "civic",
+      "title": "Civic",
+      "glyph": "07",
+      "tagline": "You live inside systems. Learn to read them.",
+      "description": "Law, power, information, privacy, and how ordinary people change things.",
+      "modules": [
+        { "id": "rights-and-the-law", "title": "Rights & The Law", "level": "Foundation", "minutes": 55, "summary": "What law is, the rights you already hold, and how to get free advice.", "tags": ["law", "rights"] },
+        { "id": "how-power-works", "title": "How Power Works", "level": "Deep", "minutes": 65, "summary": "Institutions, money, media, incentives — who decides and why.", "tags": ["politics", "systems", "power"] },
+        { "id": "media-and-information-literacy", "title": "Media & Information Literacy", "level": "Foundation", "minutes": 50, "summary": "Trace the claim, weigh the source, resist the feed.", "tags": ["epistemics", "media"] },
+        { "id": "digital-safety-and-privacy", "title": "Digital Safety & Privacy", "level": "Foundation", "minutes": 50, "summary": "Passwords, 2FA, backups, and reducing your attack surface.", "tags": ["tech", "safety", "privacy"] },
+        { "id": "organising-and-advocacy", "title": "Organising & Advocacy", "level": "Deep", "minutes": 55, "summary": "How a handful of people actually shift a decision.", "tags": ["politics", "community", "power"] }
+      ]
+    },
+    {
+      "id": "systems",
+      "title": "Systems",
+      "glyph": "08",
+      "tagline": "The literacies that decide what the century does to you.",
+      "description": "Numbers, computers, AI, scientific evidence, and thinking in systems.",
+      "modules": [
+        { "id": "numbers-and-statistics", "title": "Numbers & Statistics", "level": "Foundation", "minutes": 65, "summary": "Estimation, rates, risk and the tricks that fool everyone.", "tags": ["maths", "epistemics"] },
+        { "id": "how-computers-work", "title": "How Computers Work", "level": "Practical", "minutes": 60, "summary": "From transistor to internet, enough to stop being mystified.", "tags": ["tech", "computing"] },
+        { "id": "ai-literacy", "title": "AI Literacy", "level": "Foundation", "minutes": 55, "summary": "What these systems are, what they cannot do, and how to use them well.", "tags": ["tech", "ai", "epistemics"] },
+        { "id": "science-and-evidence", "title": "Science & Evidence", "level": "Deep", "minutes": 60, "summary": "How knowledge is actually made, and how to read a study.", "tags": ["science", "epistemics"] },
+        { "id": "systems-thinking", "title": "Systems Thinking", "level": "Deep", "minutes": 60, "summary": "Feedback, delays, stocks and flows — why good intentions backfire.", "tags": ["systems", "reasoning"] }
+      ]
+    },
+    {
+      "id": "craft",
+      "title": "Craft",
+      "glyph": "09",
+      "tagline": "Making is how understanding becomes real.",
+      "description": "Building things, writing, speaking, and the discipline of deliberate practice.",
+      "modules": [
+        { "id": "making-things", "title": "Making Things", "level": "Practical", "minutes": 50, "summary": "Prototype, ship, iterate. The universal shape of building.", "tags": ["craft", "creativity"] },
+        { "id": "writing-clearly", "title": "Writing Clearly", "level": "Foundation", "minutes": 55, "summary": "Clear writing is clear thinking made visible and portable.", "tags": ["communication", "craft"] },
+        { "id": "speaking-and-presenting", "title": "Speaking & Presenting", "level": "Practical", "minutes": 45, "summary": "Being understood by a room without dying inside.", "tags": ["communication", "craft"] },
+        { "id": "creativity-and-practice", "title": "Creativity & Practice", "level": "Deep", "minutes": 50, "summary": "Where ideas come from and how to make them show up on schedule.", "tags": ["creativity", "craft", "learning"] },
+        { "id": "tools-and-craftsmanship", "title": "Tools & Craftsmanship", "level": "Practical", "minutes": 45, "summary": "Choosing, keeping and mastering tools — physical and digital.", "tags": ["craft", "practical"] }
+      ]
+    },
+    {
+      "id": "meaning",
+      "title": "Meaning",
+      "glyph": "10",
+      "tagline": "Capability without direction is just motion.",
+      "description": "Values, ethics, mortality, grief, awe and the right to rest.",
+      "modules": [
+        { "id": "purpose-and-values", "title": "Purpose & Values", "level": "Deep", "minutes": 55, "summary": "Finding what you are for, without waiting for a calling.", "tags": ["meaning", "identity"] },
+        { "id": "ethics-in-practice", "title": "Ethics in Practice", "level": "Deep", "minutes": 60, "summary": "Frameworks for real decisions where both options cost something.", "tags": ["ethics", "philosophy"] },
+        { "id": "time-and-mortality", "title": "Time & Mortality", "level": "Deep", "minutes": 50, "summary": "Roughly four thousand weeks. Spend them on purpose.", "tags": ["meaning", "time"] },
+        { "id": "grief-and-loss", "title": "Grief & Loss", "level": "Foundation", "minutes": 45, "summary": "What grief actually does, and how to be useful to the grieving.", "tags": ["meaning", "wellbeing", "care"] },
+        { "id": "rest-and-play", "title": "Rest & Play", "level": "Foundation", "minutes": 40, "summary": "Not a reward for productivity. A requirement for being alive.", "tags": ["wellbeing", "meaning"] }
+      ]
+    },
+    {
+      "id": "earth",
+      "title": "Earth",
+      "glyph": "11",
+      "tagline": "You are an animal in a biosphere with supply chains.",
+      "description": "Where things come from, climate, growing food, weather and moving through wild places.",
+      "modules": [
+        { "id": "where-things-come-from", "title": "Where Things Come From", "level": "Practical", "minutes": 50, "summary": "Trace a phone, a chicken and a litre of water back to their origin.", "tags": ["systems", "environment"] },
+        { "id": "climate-literacy", "title": "Climate Literacy", "level": "Foundation", "minutes": 55, "summary": "The physics, the numbers, the honest levers, minus the noise.", "tags": ["environment", "science"] },
+        { "id": "growing-food", "title": "Growing Food", "level": "Practical", "minutes": 55, "summary": "Soil, seed, water, light. Start with a windowsill.", "tags": ["food", "practical", "environment"] },
+        { "id": "weather-and-navigation", "title": "Weather & Navigation", "level": "Practical", "minutes": 50, "summary": "Read the sky, read a map, find north without a phone.", "tags": ["practical", "outdoors"] },
+        { "id": "wilderness-basics", "title": "Wilderness Basics", "level": "Practical", "minutes": 55, "summary": "Water, warmth, shelter, signal — and not needing rescue.", "tags": ["outdoors", "safety"] }
+      ]
+    },
+    {
+      "id": "passages",
+      "title": "Passages",
+      "glyph": "12",
+      "tagline": "Nobody hands you a manual at the thresholds.",
+      "description": "Adulthood, moving out, starting work, parenthood, caring, ageing and the end.",
+      "modules": [
+        { "id": "becoming-an-adult", "title": "Becoming an Adult", "level": "Foundation", "minutes": 50, "summary": "What changes legally and practically, and what nobody tells you.", "tags": ["transition", "rights"] },
+        { "id": "moving-out", "title": "Moving Out", "level": "Practical", "minutes": 45, "summary": "The first-place checklist: money, kit, contracts, safety.", "tags": ["transition", "housing"] },
+        { "id": "starting-work", "title": "Starting Work", "level": "Practical", "minutes": 45, "summary": "The first ninety days, and how to be someone people want around.", "tags": ["transition", "work"] },
+        { "id": "becoming-a-parent", "title": "Becoming a Parent", "level": "Deep", "minutes": 60, "summary": "The first year: survival, attachment, money, and your relationship.", "tags": ["transition", "care", "family"] },
+        { "id": "caring-for-someone", "title": "Caring for Someone", "level": "Deep", "minutes": 50, "summary": "Unpaid care: the practicalities, the rights, and not disappearing.", "tags": ["care", "rights", "family"] },
+        { "id": "ageing-and-the-end", "title": "Ageing & The End", "level": "Deep", "minutes": 55, "summary": "Wills, wishes, decline, dying — the conversations to have early.", "tags": ["transition", "care", "meaning"] }
+      ]
+    }
+  ]
+}

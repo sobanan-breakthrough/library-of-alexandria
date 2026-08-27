@@ -1,0 +1,35 @@
+name: Correction
+description: Something in a module is wrong, out of date, or misleading
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: input
+    id: module
+    attributes:
+      label: Which module?
+      placeholder: "content/money/debt-and-credit.md"
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong?
+      description: Quote the sentence if you can.
+    validations:
+      required: true
+  - type: textarea
+    id: correct
+    attributes:
+      label: What should it say?
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: A free, public, authoritative source if you have one. Lived experience is also a valid answer — say so.
+  - type: input
+    id: country
+    attributes:
+      label: Country this applies to
+      placeholder: "UK / Ireland / universal"

@@ -1,0 +1,27 @@
+name: Safety issue
+description: Content that could lead someone into danger — wrong emergency guidance, a defunct helpline, unsafe advice
+title: "SAFETY: "
+labels: ["safety", "urgent"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not wait to write a perfect patch. Describe the problem and we will act.
+        **If you are in danger right now, contact your local emergency services.**
+  - type: input
+    id: module
+    attributes:
+      label: Which module?
+    validations:
+      required: true
+  - type: textarea
+    id: risk
+    attributes:
+      label: What is the risk?
+      description: What could a reader do, based on this text, that would harm them?
+    validations:
+      required: true
+  - type: textarea
+    id: fix
+    attributes:
+      label: Suggested fix

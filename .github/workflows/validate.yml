@@ -1,0 +1,32 @@
+name: Validate curriculum
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Validate structure and content
+        run: python3 tools/validate.py
+
+      - name: Check CURRICULUM.md is up to date
+        run: |
+          python3 tools/build_index.py
+          if ! git diff --quiet -- CURRICULUM.md; then
+            echo "::error::CURRICULUM.md is out of date. Run: python3 tools/build_index.py"
+            git diff -- CURRICULUM.md
+            exit 1
+          fi
+
+      - name: Check JSON is well-formed
+        run: python3 -c "import json; json.load(open('data/curriculum.json')); print('curriculum.json OK')"

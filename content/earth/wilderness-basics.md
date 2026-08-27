@@ -1,0 +1,52 @@
+> Survival situations are almost always the result of a series of small, ordinary decisions. So is avoiding them.
+
+## Why this matters
+
+Most people who get into serious trouble outdoors were on a day walk, dressed for the weather at the car park, with a plan that assumed nothing would change. The core knowledge is short, and the best outcome is a boring day that stays boring.
+
+::: safety Priority order
+**Shelter and warmth → water → signal → food.** Exposure kills in hours; dehydration in days; starvation in weeks. People frequently get this order wrong and worry about food while getting cold and wet.
+:::
+
+## Core knowledge
+
+- **The rule of threes, approximately**: three minutes without air, three hours without shelter in harsh conditions, three days without water, three weeks without food. It sets the priorities.
+- **Hypothermia** is the main outdoor killer in temperate climates, and it happens in ordinary weather when you are wet, tired, windblown and underfed. Signs: shivering, then fumbling, stumbling, mumbling, grumbling — and crucially, poor decisions. Confusion is the danger sign.
+- **Cotton kills** when wet — it holds water and strips heat. Wool and synthetics retain warmth when damp.
+- **Layering**: wicking base, insulating mid, windproof and waterproof shell. Add and remove layers to avoid sweating, because sweat wets you from the inside.
+- **Water**: assume all surface water needs treatment. Boiling is the most reliable; filters and chemical treatment work with limitations. Dehydration impairs judgement long before you feel desperately thirsty.
+- **Heat illness** is the mirror image: heat exhaustion (sweating, weak, nauseous, headache) escalates to heat stroke (confusion, hot dry skin, collapse), which is a medical emergency requiring aggressive cooling and an ambulance.
+- **Shelter principles**: get out of wind, insulate from the ground (which steals more heat than air), and keep dry. A bivvy bag or a large survival bag weighs nothing and is transformative.
+- **Signalling**: whistle (six blasts, pause, repeat), torch, bright fabric, and staying put where you can be seen. Movement is what makes people hard to find.
+- **If lost: STOP** — Stop, Think, Observe, Plan. Sit down. Most bad outcomes come from continuing to move while disoriented and tired.
+- **Tell someone your route.** This single act is the most effective safety measure available and it is free.
+- **Leave no trace**: take rubbish out, keep to paths where they exist, respect fire restrictions, camp responsibly, and check local access rules.
+
+## Practices
+
+1. **Build a day pack and never unpack it**: waterproof, warm layer, hat, gloves, head torch, whistle, water, food, first aid kit, survival bag, map and compass, fully charged phone and a power bank.
+2. **Leave a route card** — where, which way, when back, who with — with a person who would notice.
+3. **Practise a wet, cold hour deliberately** near home. You will learn more about your kit than in any shop.
+4. **Learn to purify water** three ways, and carry one of them.
+5. **Learn one fire lay and one shelter**, practised legally where fires are permitted. Skill, not gadgetry.
+6. **Test your layers in the rain** before you rely on them at altitude.
+7. **Rehearse the STOP protocol** so it is available when you are frightened and tired.
+
+## Common traps
+
+- Dressing for the car park rather than the summit.
+- No head torch, so a late finish becomes an epic.
+- Pressing on to the objective because of time, money or company — the single most common contributor to serious incidents.
+- Drinking too little because stopping feels slow.
+- Splitting the group.
+- Relying on one battery-powered device for navigation, light, communication and time.
+
+## Signals you have it
+
+Your pack is ready without thinking, someone always knows your route, you can name the signs of hypothermia, and you have turned back from something because conditions changed.
+
+## Go deeper
+
+- [Mountaineering Scotland — skills](https://www.mountaineering.scot/safety-and-skills) and [BMC — hill skills](https://www.thebmc.co.uk/) — free, authoritative.
+- [Leave No Trace](https://lnt.org/) — the seven principles.
+- *Mountaincraft and Leadership*, Eric Langmuir — the standard reference for temperate mountain skills.

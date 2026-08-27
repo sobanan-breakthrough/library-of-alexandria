@@ -1,0 +1,23 @@
+name: Translation or localisation
+description: Offer or coordinate an edition in another language or country
+title: "Localisation: "
+labels: ["translation"]
+body:
+  - type: input
+    id: locale
+    attributes:
+      label: Language and/or country
+      placeholder: "Tamil / Ireland / Nigeria"
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: What are you planning to cover?
+      description: Whole library, one hall, or the jurisdiction-specific halls (Money, Work, Home, Civic, Passages)?
+    validations:
+      required: true
+  - type: textarea
+    id: help
+    attributes:
+      label: What do you need from maintainers?

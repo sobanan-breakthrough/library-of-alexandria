@@ -1,0 +1,45 @@
+name: Propose a module
+description: A real gap in the curriculum
+title: "Module: "
+labels: ["new module"]
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Proposed title
+    validations:
+      required: true
+  - type: dropdown
+    id: hall
+    attributes:
+      label: Which hall?
+      options: [Body, Mind, Money, Work, People, Home, Civic, Systems, Craft, Meaning, Earth, Passages, "New hall needed"]
+    validations:
+      required: true
+  - type: textarea
+    id: gap
+    attributes:
+      label: What does a person currently get wrong or miss without this?
+    validations:
+      required: true
+  - type: textarea
+    id: outline
+    attributes:
+      label: Rough outline
+      description: Core knowledge points and at least two practices.
+    validations:
+      required: true
+  - type: dropdown
+    id: level
+    attributes:
+      label: Level
+      options: [Foundation, Practical, Deep]
+    validations:
+      required: true
+  - type: checkboxes
+    id: standard
+    attributes:
+      label: Check
+      options:
+        - label: A reader with no money and no family support could act on this
+        - label: I can signpost free, authoritative sources
