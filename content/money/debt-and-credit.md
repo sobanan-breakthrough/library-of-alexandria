@@ -131,6 +131,27 @@ Most negative markers fall off after six years in the UK, including defaults and
 
 The priority hierarchy is jurisdiction-specific and getting it wrong is expensive. Find out locally: which debts carry criminal or eviction consequences, what powers enforcement agents have and what they cannot touch, what formal insolvency routes exist and what they cost you, whether a statutory moratorium is available, and the limitation period after which a debt cannot be enforced. UK: [StepChange](https://www.stepchange.org/), [National Debtline](https://nationaldebtline.org/). Ireland: MABS. US: NFCC-member nonprofit counselling, and note that US rules on wage garnishment, statutes of limitation and medical debt differ sharply by state.
 
+## Say it like this
+
+
+**Phoning a creditor when you cannot pay**
+
+> "I want to sort this out and I cannot pay the full amount. My essential costs are £X and I have £Y a month available across all my debts. Could you freeze the interest and accept a reduced payment while I get free advice from StepChange?"
+
+Cooperative, specific, and it names the two things creditors routinely grant: an interest freeze and a reduced payment.
+
+**Asking for statutory breathing space**
+
+> "I am getting debt advice and I would like to apply for a statutory breathing space. Can you pause interest, fees and any enforcement action while that is arranged?"
+
+Naming the mechanism changes the conversation, because it is a legal scheme rather than a favour.
+
+**Responding to an aggressive collector**
+
+> "I am not going to discuss this on the doorstep. Put it in writing and I will respond in writing."
+
+You are not obliged to speak to doorstep collectors for unsecured debt, and moving everything to writing is what protects you.
+
 ## Go deeper
 
 - [MoneyHelper — dealing with debt](https://www.moneyhelper.org.uk/en/money-troubles/dealing-with-debt) — the priority-debt hierarchy in detail.

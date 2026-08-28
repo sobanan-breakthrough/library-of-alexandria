@@ -126,6 +126,39 @@ No. Sharing to condemn spreads it identically, and screenshots have no provenanc
 
 **You have realised your whole information diet agrees with you.** Add two sources that irritate you and read them for their strongest argument. Then notice which of your beliefs you have never seen challenged.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **1 new tab** | Search the claim and the outlet's name before sharing. Ninety seconds. |
+| **24 hours** | Wait before believing specifics about a breaking event. |
+| **2 sources** | Credible, with different priors, on the same story. The overlap is usually the solid core. |
+| **The date** | Recirculated old stories are among the commonest forms of misinformation. |
+| **Corrections** | Outlets that publish them are more trustworthy, not less. |
+| **0** | Evidential value of a screenshot with no provenance. |
+
+## Say it like this
+
+
+**Correcting yourself in public after sharing something false**
+
+> "I shared this yesterday and it turns out to be wrong — [what is actually true]. Sorry, my mistake."
+
+Once, plainly, in the same place. It costs far less than people fear and it is the whole practice.
+
+**Talking to someone who believes something false, without a fight**
+
+> "How did you come across that? … What would make you doubt it?"
+
+Questions rather than evidence dumps. Ridicule entrenches, and the belief is usually attached to identity rather than facts.
+
+**Declining to pass something on**
+
+> "I am not going to share that until I can see where it came from."
+
+Says what you are doing without accusing anyone.
+
 ## Go deeper
 
 - [Full Fact](https://fullfact.org/) and [Snopes](https://www.snopes.com/) — independent fact-checking.

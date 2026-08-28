@@ -149,6 +149,39 @@ Buy loose rather than packaged, freeze in portions the day you buy, use the smal
 Chill leftovers within two hours, eat within two to three days, reheat until steaming throughout. Rice: cool fast, refrigerate, reheat once only. Separate boards for raw meat, or do meat last. Cook poultry, mince and pork all the way through. [Food Standards Agency](https://www.food.gov.uk/safety-hygiene) has the authoritative version.
 :::
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **20 staples** | Enough for dozens of meals with no shopping trip, almost none of which spoil. |
+| **6 techniques** | Boil, fry, roast, braise, steam, assemble. They cover nearly everything. |
+| **Half the plate** | Vegetables. A quarter protein, a quarter starch, applied to any cuisine. |
+| **2 hours** | Chill leftovers inside this window; eat within two to three days; reheat until steaming throughout. |
+| **Once** | Reheat rice once only, after cooling fast and refrigerating. |
+| **3 dinners** | Plan three, not seven. Over-planning is why meal plans collapse and food is binned. |
+
+## Say it like this
+
+
+**Asking for a substitution or a portion, without apologising**
+
+> "Could I have that without the sauce? I have a dairy allergy."
+
+Specific, brief, no negotiation. Allergy rather than preference where it is true, because kitchens treat the two differently and one of them is a safety matter.
+
+**Declining food without a discussion of your diet**
+
+> "Not for me tonight, thanks — it looks great though."
+
+Repeat verbatim if pressed. Adding reasons invites debate about the reasons.
+
+**Asking someone to teach you**
+
+> "You always make that thing with the lentils. Could I watch you do it once?"
+
+Cheap to say, and it is how almost all cooking was ever transmitted.
+
 ## Go deeper
 
 - *Salt, Fat, Acid, Heat*, Samin Nosrat — the best explanation of *why* cooking works.

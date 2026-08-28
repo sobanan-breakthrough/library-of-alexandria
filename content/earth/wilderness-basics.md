@@ -146,6 +146,18 @@ In temperate Europe, barely — ticks are the real risk, and Lyme disease is wor
 UK: call **999**, ask for police, then mountain rescue or the coastguard. Register for **emergency SMS (999 texts)** before you need it. Always leave your route and expected return time with someone — this single free act is the most effective safety measure available.
 :::
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **3 minutes / 3 hours / 3 days / 3 weeks** | Air, shelter in harsh conditions, water, food. Sets the priority order. |
+| **6 blasts** | Whistle distress signal, repeated with a pause. |
+| **Above freezing** | Where most hypothermia happens, once wind and wet are added. |
+| **20 minutes** | Cool a burn under running water for this long. |
+| **The ground** | Steals more heat than the air. Insulate underneath first. |
+| **1 route card** | Left with someone. The most effective free safety measure there is. |
+
 ## Go deeper
 
 - [Mountaineering Scotland — skills](https://www.mountaineering.scot/safety-and-skills) and [BMC — hill skills](https://www.thebmc.co.uk/) — free, authoritative.

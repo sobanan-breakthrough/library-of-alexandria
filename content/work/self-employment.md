@@ -149,6 +149,18 @@ If you work through your own company for a single client in a way that looks lik
 
 **You are burnt out and cannot stop.** There is no sick pay, which is exactly why the buffer and the priced-in holiday matter. Short term: tell clients you have limited capacity, deliver the minimum viable version, and take the days. The alternative is a longer, more expensive stop later.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **120–160** | Realistically billable days a year, not 220. Divide your cost base by this, not by working days. |
+| **2–3×** | A sustainable day rate is often this multiple of the daily wage equivalent of a salaried role. |
+| **1/3 up front** | A common deposit for project work. Take one. |
+| **Day 1 after due date** | When to chase, politely and in writing. Not week three. |
+| **3–6 months** | Personal cost buffer, plus a separate business buffer. Higher than an employee needs. |
+| **2 hours a week** | A fixed admin slot: invoicing, chasing, bookkeeping, receipts. |
+
 ## Go deeper
 
 - [GOV.UK — set up as self-employed](https://www.gov.uk/set-up-self-employed) — registration and obligations.

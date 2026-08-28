@@ -151,6 +151,18 @@ Yes, often. The test is whether it will still be alive in a week. Resentment you
 None of this applies to intimidation, threats, monitoring, financial control, sexual coercion or violence. Those are not disagreements to negotiate, and better communication does not fix them. UK: **National Domestic Abuse Helpline 0808 2000 247**, 24 hours; Men's Advice Line 0808 8010 327. Elsewhere: [Find a Helpline](https://findahelpline.com/).
 :::
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **60 seconds** | How the first minute goes predicts the rest of the argument. Soft start-up, specific event. |
+| **4** | The corrosive moves: criticism of character, contempt, defensiveness, stonewalling. Contempt predicts breakdown most strongly. |
+| **20–30 minutes** | The pause length that actually lets arousal fall. State it, and state when you will return. |
+| **24 hours** | Repair inside a day. Duration of rupture does more damage than intensity. |
+| **1 topic** | One incident per conversation. Kitchen-sinking guarantees nothing is resolved. |
+| **0** | The number of "but"s permitted in an apology. |
+
 ## Go deeper
 
 - *Difficult Conversations*, Stone, Patton & Heen (Harvard Negotiation Project) — the best single book on this.

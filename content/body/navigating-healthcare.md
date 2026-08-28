@@ -134,6 +134,18 @@ That is a real and common situation, and it is not the same as nothing being wro
 In many countries you have a legal right of access to your own health data, usually free and within a set number of days. Requesting them is routine and does not need a reason. Reading them also catches errors — wrong allergies and wrong medication lists are common and dangerous.
 :::
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **8–12 minutes** | A typical primary care appointment. What you say in the first minute shapes the rest. |
+| **30 seconds** | Long enough to describe a symptom properly: what changed, when, what worries you. |
+| **3** | Bring three items at most, and say which one matters. More gets triaged out. |
+| **1 in 3** | Roughly the share of people who leave a consultation unclear about the plan. Read it back before you go. |
+| **Time-critical** | Stroke and heart attack treatment windows are measured in hours from onset, not from when you decided to call. |
+| **6 years** | How long many systems keep records you can request. Errors in allergy and medication lists are common. |
+
 ## Go deeper
 
 - [NHS — Health A to Z](https://www.nhs.uk/conditions/) — symptom-by-symptom, clinically reviewed.

@@ -131,6 +131,18 @@ Because "rigged" is a mood, and specificity is a plan. Pick one decision, find t
 
 **You are burning out on it.** Campaigning without a defined win is exhausting by design. Narrow to a single achievable ask, share the work so no one person is load-bearing, and mark the small victories. See [Organising & Advocacy](#/module/civic/organising-and-advocacy).
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **4 questions** | Who has authority, who holds the money, who can veto, who bears the consequence. |
+| **Under a third** | Typical local election turnout, which is why a small organised group decides outcomes. |
+| **1 set of minutes** | Reading one teaches the grammar of institutional decisions in twenty minutes. |
+| **£2 vs £2m** | Diffuse costs are politically weightless; concentrated gains fund full-time lobbying. |
+| **20 working days** | A common statutory deadline for a freedom of information response. |
+| **1 public meeting** | Almost nobody attends. That is precisely why attending works. |
+
 ## Go deeper
 
 - [WriteToThem](https://www.writetothem.com/) and [TheyWorkForYou](https://www.theyworkforyou.com/) — free tools for contacting and tracking representatives (UK).

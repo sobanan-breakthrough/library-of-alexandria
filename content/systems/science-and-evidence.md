@@ -129,6 +129,18 @@ Cochrane for systematic reviews with plain-language summaries, PubMed for abstra
 
 **You believed something for years that turns out to be wrong.** Say so out loud once. Publicly updating is the practice this whole module is teaching, and it is far rarer than the theory.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **Evidence hierarchy** | Systematic reviews > randomised trials > cohort > case-control > case reports > opinion > anecdote. |
+| **p < 0.05** | A convention, not a truth threshold. It says nothing about effect size or importance. |
+| **Confidence interval** | The range compatible with the data. Treat an interval crossing zero with caution. |
+| **10 minutes** | Abstract, methods, results tables, funding statement. Skip the discussion first time. |
+| **Surrogate vs real** | A marker moved is not an outcome improved. |
+| **1 study** | Rarely shows anything on its own, especially small and surprising ones. |
+
 ## Go deeper
 
 - *Bad Science*, Ben Goldacre — how evidence is distorted, entertainingly and rigorously.

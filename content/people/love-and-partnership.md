@@ -168,6 +168,18 @@ Slowly and practically, if you can. Take advice on housing, money and any childr
 Monitoring your phone or location, controlling money, isolating you from family, threats, sexual coercion or violence are abuse and they escalate. Leaving is the most dangerous period, so plan it with specialist support rather than alone. UK: **0808 2000 247**. Elsewhere: [Find a Helpline](https://findahelpline.com/).
 :::
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **Dozens a day** | Small bids for attention. Whether you turn towards them is among the best-studied long-term signals. |
+| **First year with a child** | Relationship satisfaction typically dips. Expected, not diagnostic. |
+| **~6 years** | The lag between problems starting and couples seeking help. Long enough for patterns to set hard. |
+| **15–20 minutes weekly** | A check-in that prevents most accumulation: what went well, what is bothering me, what do you need. |
+| **Proportional** | Where incomes differ substantially, proportional contribution is usually fairer than an equal split. |
+| **0808 2000 247** | UK National Domestic Abuse Helpline, 24 hours, if any of this has become control rather than conflict. |
+
 ## Go deeper
 
 - *Hold Me Tight*, Sue Johnson — attachment-based, practical, widely used clinically.

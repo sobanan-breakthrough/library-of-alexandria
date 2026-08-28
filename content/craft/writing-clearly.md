@@ -139,6 +139,18 @@ The core advice here works harder for you, not less: short sentences, active voi
 
 **You sent something angry.** Follow up briefly and without grovelling: "That came out sharper than I intended — the substance stands, the tone does not." Then adopt the rule: write it, send it tomorrow.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **1 sentence** | The purpose, written before the document: "After reading this, the reader will ___." |
+| **20–30%** | How much a first draft usually loses in editing without losing content. |
+| **1 idea** | Per paragraph, stated in the first sentence. |
+| **Aloud** | The single most effective edit. Every awkward sentence becomes audible. |
+| **1 page** | Generous for most professional writing. The point belongs in the first paragraph. |
+| **Overnight** | Anything important, and anything angry. |
+
 ## Go deeper
 
 - *On Writing Well*, William Zinsser — the best single book on non-fiction prose.

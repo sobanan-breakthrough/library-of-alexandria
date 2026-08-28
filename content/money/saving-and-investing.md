@@ -127,6 +127,27 @@ For complex situations — retirement drawdown, inheritance, divorce, business s
 
 **You have been scammed.** Contact your bank immediately, report it to the national fraud body, and stop all contact. Be alert to "recovery" scams that target victims a second time. See [Scams & Consumer Rights](#/module/money/scams-and-consumer-rights).
 
+## Say it like this
+
+
+**Asking your pension provider the two questions that matter**
+
+> "What fund am I invested in, and what is the total ongoing charge as a percentage? And is the default lifestyling profile aligned to my intended retirement date?"
+
+Most people never ask. Both answers are ones you can act on.
+
+**Declining a pushed investment product**
+
+> "I only invest in low-cost index funds inside a tax wrapper, so this is not for me. Thank you."
+
+A stated policy ends a sales conversation faster than a debate about the product.
+
+**The sentence that defuses urgency**
+
+> "If it is a good investment tomorrow, it is a good investment next week. I will think about it."
+
+Manufactured urgency is the standard tool for bypassing judgement, in both legitimate sales and fraud.
+
 ## Go deeper
 
 - [MoneyHelper — saving and investing](https://www.moneyhelper.org.uk/en/savings) — impartial and free.

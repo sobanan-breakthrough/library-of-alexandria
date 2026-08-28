@@ -141,6 +141,17 @@ Estrangement is usually the end of a long process rather than an event, and the 
 
 **You have realised you are repeating it with your own children.** Noticing is most of it, and an unforced apology to a child of any age is one of the most powerful things available to you. Family-systems therapy exists precisely for this and works.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **Before the visit** | Decide length, sleeping arrangements, closed topics and departure time in advance, in writing. |
+| **1 move** | Change your own behaviour, not theirs. Systems reorganise when one part does. |
+| **3 columns** | Divide care by task, money and time. Vague willingness produces resentment. |
+| **While capacity is clear** | Power of attorney, wills and wishes. Afterwards it is a court process. |
+| **1 apology** | An unforced apology to a child of any age is among the most powerful things available to a parent. |
+
 ## Go deeper
 
 - *Adult Children of Emotionally Immature Parents*, Lindsay Gibson — the most useful single book many people find on this.

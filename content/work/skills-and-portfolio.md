@@ -115,6 +115,18 @@ Pick one target role and ruthlessly discard everything that does not serve it. A
 
 **Your skills have decayed after time out.** Name it and show the refresh: a recent small project, an updated certification, a month of deliberate practice. Employers discount old experience heavily and recent evidence heavily in your favour.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **3 columns** | Can do unaided / can do with help / cannot do yet. Be strict; the list is for you. |
+| **90 days** | One skill at a time, chosen from demand in your target role. |
+| **30 adverts** | Read them and count words. The most frequent skill you lack is your next one. |
+| **3 finished > 1 unfinished** | Small completed work beats an ambitious abandoned project. |
+| **2 years** | Roughly how long before an unused technical skill needs refreshing before you claim it. |
+| **3 a month** | Done-log entries, with numbers. The raw material for every future application. |
+
 ## Go deeper
 
 - [freeCodeCamp](https://www.freecodecamp.org/) and [The Odin Project](https://www.theodinproject.com/) — free, project-based technical curricula.

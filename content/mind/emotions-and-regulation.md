@@ -136,6 +136,18 @@ Sensitivity is partly constitutional and partly learned, and a history of unpred
 
 **It is not shifting at all.** Persistent low mood, anxiety or numbness for weeks, or any thought of harming yourself, is a health matter rather than a regulation-skills matter. See [Mental Health & Getting Help](#/module/mind/mental-health-and-getting-help).
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **90 seconds** | Long enough for a pure emotional surge to peak and start falling. Commit to doing nothing consequential inside it. |
+| **20 minutes** | Roughly the minimum for physiological arousal to drop once you are flooded. Shorter pauses do not work. |
+| **2 in, 1 long out** | The physiological sigh. Two inhales through the nose, one long exhale through the mouth, three times. |
+| **20 minutes** | Expressive writing sessions repeatedly associated with mood and health benefits. |
+| **10 minutes** | Brisk walking discharges arousal that talking cannot reach. |
+| **3 words** | Name it specifically — "this is shame" — because affect labelling measurably lowers intensity. |
+
 ## Go deeper
 
 - *Permission to Feel*, Marc Brackett — emotional literacy, from the researcher who built the schools programme.

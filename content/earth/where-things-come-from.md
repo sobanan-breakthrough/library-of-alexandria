@@ -125,6 +125,18 @@ Keep things longer. The manufacturing emissions of most electronics, vehicles an
 
 **A repair costs more than replacement.** Frequently true and a deliberate feature of how things are designed and priced. Where it is, the useful action is political as much as personal: right-to-repair rules exist because enough people objected.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **~1/3** | Share of food produced globally that is wasted. |
+| **Thousands of litres** | Embedded water in a cotton t-shirt. Your visible water use is a fraction of the real figure. |
+| **Manufacturing dominates** | For most electronics, so keeping a working device is usually greener than an efficient replacement. |
+| **Use-by vs best-before** | Safety versus quality. Confusing them is a major source of household waste. |
+| **1 week** | A waste audit. Keep everything you would have binned, then look at it. |
+| **Reduce > reuse > recycle** | In that order of effect. Recycling is the weakest and least reliable. |
+
 ## Go deeper
 
 - *Material World*, Ed Conway — the six materials modern civilisation runs on.

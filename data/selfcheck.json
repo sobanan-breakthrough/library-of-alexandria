@@ -19,6 +19,26 @@
   {
    "q": "What should you do if you have been awake in bed for more than 20 minutes?",
    "a": "Get up and sit somewhere dim and dull until sleepy. Lying awake teaches your brain that bed is a place for being awake."
+  },
+  {
+   "q": "Someone says they only need five hours and feel fine. What is the flaw in that self-report?",
+   "a": "Chronic sleep restriction degrades your ability to judge your own impairment, so 'I feel fine' is exactly what a sleep-deprived brain reports. Test it on a week with no alarm."
+  },
+  {
+   "q": "You have been awake in bed for 25 minutes. What should you do, and why?",
+   "a": "Get up and sit somewhere dim and dull until sleepy. Lying awake teaches the brain that bed is a place for being awake, which is how a bad fortnight becomes chronic insomnia."
+  },
+  {
+   "q": "What is the first-line treatment for long-term insomnia, ahead of medication?",
+   "a": "CBT-I — cognitive behavioural therapy for insomnia. Guidelines put it ahead of hypnotics, and it is available in some places as a free digital programme with no referral."
+  },
+  {
+   "q": "Which snoring pattern is a medical red flag rather than a nuisance?",
+   "a": "Loud snoring with pauses in breathing or gasping, plus waking unrefreshed. That suggests sleep apnoea: common, treatable, and dangerous untreated."
+  },
+  {
+   "q": "Why is a long weekend lie-in a mixed strategy?",
+   "a": "It repays some sleep debt but also delays your clock, making Monday worse. Frequency of adequate sleep beats occasional catch-up."
   }
  ],
  "body/food-and-nutrition": [
@@ -41,6 +61,26 @@
   {
    "q": "What is wrong with judging a packaged food by the front of the pack?",
    "a": "Front-of-pack claims are marketing. The ingredient list and the per-100g column are regulated, and tell you what it actually is."
+  },
+  {
+   "q": "What does the trial evidence on ultra-processed food actually show?",
+   "a": "People ate several hundred more calories a day on an ultra-processed diet than a matched unprocessed one, without noticing. The food is designed to be easy to over-eat."
+  },
+  {
+   "q": "Name the four supplements with a genuine evidence base for specific groups.",
+   "a": "Vitamin D in low-sunlight winters, B12 on a vegan diet, folic acid before and in early pregnancy, and iron where a blood test shows deficiency."
+  },
+  {
+   "q": "Why is 'eating late makes you fat' misleading?",
+   "a": "Total intake dominates. Late eating correlates with weight gain mostly because evening food tends to be additional food, not because of the clock."
+  },
+  {
+   "q": "Someone is skipping meals to pay bills. What is the correct first response?",
+   "a": "Treat it as food security, not nutrition: food banks, school meal registration and a benefits check come first. It is not a willpower or knowledge problem."
+  },
+  {
+   "q": "Which signs mean a relationship with food needs clinical help rather than advice?",
+   "a": "Compulsive counting, guilt after eating, hiding eating, purging, or being unable to stop once started. Weight is not the qualifying criterion."
   }
  ],
  "body/movement-and-strength": [
@@ -63,6 +103,26 @@
   {
    "q": "Why does balance training matter for decades, not just today?",
    "a": "Falls are a leading cause of losing independence in later life, and balance is trainable at any age — one minute a day is enough to start."
+  },
+  {
+   "q": "What is a complete starting programme that needs no equipment?",
+   "a": "A daily walk, plus twice weekly: a squat, a hinge, a push, a pull, a carry and a core hold. Two sets each, bodyweight."
+  },
+  {
+   "q": "Why does resistance training matter more as you age, not less?",
+   "a": "It preserves the muscle mass, bone density and balance that keep you independent, and falls are a leading cause of losing that independence. It works into the eighties and nineties."
+  },
+  {
+   "q": "Is soreness a good measure of a session?",
+   "a": "No. It reflects novelty more than effectiveness and fades as you adapt. Consistency is the measure; sharp or joint-centred pain is a signal to stop."
+  },
+  {
+   "q": "You have back pain. Is rest or loading more likely to help?",
+   "a": "For most non-specific back pain, graded loading and movement outperform rest, and prolonged rest makes things worse. Get it assessed, then start."
+  },
+  {
+   "q": "Why is 'spot reduction' false?",
+   "a": "You can strengthen a region, but where fat comes off is not under local control. Targeted exercises do not remove fat from that area."
   }
  ],
  "body/navigating-healthcare": [
@@ -85,6 +145,26 @@
   {
    "q": "Why does seeing the same clinician matter for a long-term condition?",
    "a": "Continuity of care measurably improves outcomes, so it is worth waiting for."
+  },
+  {
+   "q": "Which three safety questions should you ask at any consultation?",
+   "a": "What is the most likely cause, what else could it be, and what should make me come back sooner?"
+  },
+  {
+   "q": "Why is downplaying symptoms to be polite actively harmful?",
+   "a": "Triage runs on what you report. Under-reporting severity is a documented route to being categorised as low priority."
+  },
+  {
+   "q": "A test came back normal but you still feel ill. What do you ask?",
+   "a": "What has been ruled out, what remains on the list, what would change the plan, and is there a specialist who sees this pattern. A normal test means that test was normal."
+  },
+  {
+   "q": "Does making a complaint affect your care?",
+   "a": "Complaints are handled separately from clinical care and it is unlawful to treat you worse for making one. Free advocacy services exist to help."
+  },
+  {
+   "q": "Why keep your own one-page health summary?",
+   "a": "Records are frequently not shared between systems, hospitals and countries, and wrong allergy or medication entries are common and dangerous."
   }
  ],
  "body/first-aid-and-emergencies": [
@@ -107,6 +187,26 @@
   {
    "q": "What does FAST check, and why does speed matter so much?",
    "a": "Face drooping, Arm weakness, Speech difficulty, Time to call. Stroke treatment is strictly time-limited."
+  },
+  {
+   "q": "You are worried about breaking ribs during CPR. What is the reasoning that settles it?",
+   "a": "Rib fractures heal; the person is clinically dead. Survival falls roughly ten per cent per minute without CPR and defibrillation."
+  },
+  {
+   "q": "Can you shock someone by mistake with a public defibrillator?",
+   "a": "No. Modern AEDs analyse the rhythm and refuse to shock a heart that does not need it. Open it and follow the voice prompts."
+  },
+  {
+   "q": "What is wrong with 'somebody call an ambulance'?",
+   "a": "Diffusion of responsibility means nobody does. Point at a specific person, give them the job, and ask them to report back that it is done."
+  },
+  {
+   "q": "A seizure has just stopped. What do you do, and what must you never do?",
+   "a": "Turn them on their side afterwards, protect the head, time it. Never restrain them and never put anything in the mouth."
+  },
+  {
+   "q": "Someone is cold, wet and now confused. What does the confusion signify?",
+   "a": "Hypothermia has become an emergency, and loss of insight means they may deny being cold and resist help. Insulate from the ground, get them out of the wind."
   }
  ],
  "mind/learning-how-to-learn": [
@@ -129,6 +229,26 @@
   {
    "q": "Describe the single cheapest retrieval technique.",
    "a": "Close the book and write down what you remember, then check and fill the gaps in a different colour."
+  },
+  {
+   "q": "Why does re-reading feel effective when it is not?",
+   "a": "It builds familiarity, which is easily mistaken for knowledge. Retrieval without looking is what builds retention, and it feels harder."
+  },
+  {
+   "q": "Are learning styles a useful idea?",
+   "a": "No. Matching teaching to a claimed style has been tested repeatedly and does not improve outcomes. Match the material to its natural form instead."
+  },
+  {
+   "q": "What are flashcards good and bad for?",
+   "a": "Excellent for facts with one right answer. Poor for understanding, because you can learn to recognise a card without being able to use the idea."
+  },
+  {
+   "q": "How do you create the missing pressure when learning alone?",
+   "a": "Set a date and a deliverable — explain it to someone, write a page, build the thing, sit a practice paper. Learning with no consequence drifts into reading."
+  },
+  {
+   "q": "Why is verbatim note-taking the failure mode?",
+   "a": "Transcription bypasses comprehension. Notes should compress into your own words and carry questions."
   }
  ],
  "mind/thinking-clearly": [
@@ -151,6 +271,26 @@
   {
    "q": "Why should you judge the decision rather than the outcome?",
    "a": "Because good decisions can produce bad outcomes under uncertainty. The process is the part you control and can improve."
+  },
+  {
+   "q": "How do you judge whether to trust an expert?",
+   "a": "Is the claim within their actual field, does it match the weight of evidence in that field, and what happens to them if they are wrong? Expertise does not transfer between domains."
+  },
+  {
+   "q": "Why is assigning a confidence percentage humble rather than arrogant?",
+   "a": "It admits you might be wrong and makes you scoreable later. Unqualified certainty is the arrogant option."
+  },
+  {
+   "q": "What is the difference between scepticism and cynicism?",
+   "a": "Scepticism proportions belief to evidence, which sometimes means accepting things. Cynicism is a blanket prior requiring no evidence and permitting no updating."
+  },
+  {
+   "q": "Why does intelligence not protect against being fooled?",
+   "a": "It often makes motivated reasoning more effective, because you can build better justifications. Calibration, not IQ, is protective."
+  },
+  {
+   "q": "What is a crux, and why look for it?",
+   "a": "The one fact that would change someone's mind. If neither side can name one, the disagreement is about values or identity, and treating it as factual will fail."
   }
  ],
  "mind/attention-and-focus": [
@@ -173,6 +313,26 @@
   {
    "q": "Why is boredom worth protecting?",
    "a": "Mind-wandering is when the brain consolidates, plans and makes remote associations. Filling every gap with input removes your thinking time."
+  },
+  {
+   "q": "Why is 'phone in another room' the recommendation rather than 'notifications off'?",
+   "a": "The mere presence of a phone within reach measurably reduces available attention, even face-down and silent."
+  },
+  {
+   "q": "What is the mechanism behind the Pomodoro technique, minus the specific numbers?",
+   "a": "A defined start, a defined end, a single task, and permission to stop. Adjust the interval to the work rather than treating 25/5 as meaningful."
+  },
+  {
+   "q": "What is the test of whether a website blocker is real friction?",
+   "a": "Whether you can defeat it in under five seconds. If so it is decoration; logging out, deleting the app, or leaving the device elsewhere is cruder and works."
+  },
+  {
+   "q": "Which attention pattern is worth investigating rather than fixing with habits?",
+   "a": "Lifelong, cross-setting difficulty driven by interest rather than importance. That is a recognised feature of ADHD and assessment changes lives."
+  },
+  {
+   "q": "Why should you park your place before standing up?",
+   "a": "Writing the next sentence or step drops re-entry cost from minutes to seconds, because attention residue is what makes interruption expensive."
   }
  ],
  "mind/emotions-and-regulation": [
@@ -195,6 +355,22 @@
   {
    "q": "What is the 90-second rule for?",
    "a": "Committing to do nothing consequential — no sending, saying or buying — while the surge falls."
+  },
+  {
+   "q": "Distinguish suppression from regulation.",
+   "a": "Suppression holds the expression in while the internal state continues, costing cognitive resources and raising physiological load. Regulation changes the state — naming, breathing, reframing, changing circumstances."
+  },
+  {
+   "q": "Does venting help?",
+   "a": "Not in the usual form. Repeatedly rehearsing a grievance tends to amplify it. Being heard once accurately, then moving to action, is what settles it."
+  },
+  {
+   "q": "What does emotional numbness suggest?",
+   "a": "It is a state, not an absence of a problem — common in depression, after trauma, under sustained stress, and as a medication side effect. Take it to a clinician."
+  },
+  {
+   "q": "Why is a larger emotional vocabulary practically useful?",
+   "a": "Frustrated, disappointed, ashamed, resentful and lonely all get called 'stressed' or 'angry', and each needs a different response. Granularity improves regulation."
   }
  ],
  "mind/mental-health-and-getting-help": [
@@ -217,6 +393,18 @@
   {
    "q": "Why can risk rise as someone appears to improve?",
    "a": "Returning energy can make action possible. Seeming better is not the same as being safe."
+  },
+  {
+   "q": "What is the referral script if you cannot find words?",
+   "a": "'For the last [weeks] I have felt [X]. It is affecting [work/sleep/relationships]. I would like help.' That is enough."
+  },
+  {
+   "q": "Someone found the first antidepressant unhelpful. What does that mean?",
+   "a": "Roughly a third of people do, and many do better on a different drug. It is information, not a verdict — and never stop abruptly without talking to the prescriber."
+  },
+  {
+   "q": "Name three parallel routes when the waiting list is long.",
+   "a": "Self-referral talking therapy services, group programmes and guided digital CBT, plus charity or community counselling on sliding scales, student clinics and employer schemes."
   }
  ],
  "money/budgeting-and-cashflow": [
@@ -239,6 +427,26 @@
   {
    "q": "What is a bare-bones budget for?",
    "a": "Knowing the absolute minimum to survive a month, which removes most of the fear from job loss."
+  },
+  {
+   "q": "You have a variable income. What number do you budget from?",
+   "a": "Your lowest recent month, not the average. Everything above that goes to a buffer that pays you a fixed monthly amount."
+  },
+  {
+   "q": "Your income cannot cover essentials. Is this a budgeting problem?",
+   "a": "No, and no spreadsheet fixes it. It calls for a benefits and entitlement check and free debt advice."
+  },
+  {
+   "q": "Why is the latte arithmetic mostly a distraction?",
+   "a": "Rent, energy, insurance, transport and interest dwarf discretionary small spending. Doing the big lines first is both more effective and less blaming."
+  },
+  {
+   "q": "What does 'pay yourself first' mean mechanically?",
+   "a": "Money moved out on payday — to bills, savings and debt — before it is visible. Money left 'at the end of the month' is not saved."
+  },
+  {
+   "q": "A couple keeps fighting about money. What usually helps first?",
+   "a": "Each writes what money is for, separately, then compare. Then agree what is joint, what is personal and unquestioned, and the amount above which you consult each other."
   }
  ],
  "money/debt-and-credit": [
@@ -261,6 +469,26 @@
   {
    "q": "Why call a debt charity before a commercial debt company?",
    "a": "The charities are free and independent; the companies have a product to sell you."
+  },
+  {
+   "q": "Why pay priority debts before higher-interest ones?",
+   "a": "Because the consequence is losing something essential — home, energy, liberty — rather than credit damage. Interest rate decides order only within the non-priority group."
+  },
+  {
+   "q": "What can doorstep collectors for unsecured debt actually do?",
+   "a": "Nothing. They have no powers, and you can refuse to speak to them. Court-appointed enforcement agents are different and have specific, limited powers."
+  },
+  {
+   "q": "What is statutory breathing space?",
+   "a": "A formal moratorium pausing interest, fees and enforcement while you get advice — 60 days in England and Wales, accessed through a debt adviser, with a longer version during mental health crisis treatment."
+  },
+  {
+   "q": "Why is a lower monthly payment not automatically a better deal?",
+   "a": "Consolidation that extends the term usually raises the total repaid. Compare interest rate and total cost, not the monthly figure."
+  },
+  {
+   "q": "How long do most negative credit markers last in the UK?",
+   "a": "Six years, including defaults and judgments, whether or not the debt was paid. Rebuilding starts before then."
   }
  ],
  "money/tax-and-payslips": [
@@ -283,6 +511,26 @@
   {
    "q": "Name three things people commonly fail to claim.",
    "a": "Work expenses, uniform and professional fees, and working-from-home costs — plus unclaimed benefit entitlements."
+  },
+  {
+   "q": "Is it ever true that a pay rise leaves you worse off?",
+   "a": "Almost never through tax bands, since higher rates apply only to income above each threshold. The real edge cases are benefit and childcare cliff-edges."
+  },
+  {
+   "q": "What is usually the best-value line on a payslip?",
+   "a": "The pension contribution, because of employer matching and tax relief. Opting out for a small net gain is usually a large long-term loss."
+  },
+  {
+   "q": "Your employer deducts for a till shortfall. Is that lawful?",
+   "a": "Generally only where a contract term or statute permits it, and never taking most workers below minimum wage. Unlawful deductions are recoverable, with a short deadline."
+  },
+  {
+   "q": "Why is cash in hand a bad deal beyond the tax question?",
+   "a": "No sick pay, holiday pay, pension or evidence of income for a tenancy or mortgage — and the liability may still be yours."
+  },
+  {
+   "q": "You owe tax and cannot pay. What is the move?",
+   "a": "Contact them before the deadline and ask for a payment plan. They are routine, and penalties for engaging are far lower than for silence."
   }
  ],
  "money/saving-and-investing": [
@@ -305,6 +553,26 @@
   {
    "q": "What should your written plan say you will do in a crash?",
    "a": "Nothing. Panic-selling is the most reliable way to convert volatility into permanent loss."
+  },
+  {
+   "q": "State the order of operations before long-term investing.",
+   "a": "One month of essentials, clear high-interest debt, capture the full employer pension match, build to three to six months, then invest."
+  },
+  {
+   "q": "Why do fees matter so much?",
+   "a": "They compound against you and are one of the few reliable predictors of net returns. 1.5% versus 0.15% is an enormous difference over 30 years."
+  },
+  {
+   "q": "What is the honest description of crypto for a saver?",
+   "a": "Speculation, not investment: no cashflow or earnings, price set by the next buyer, and an unusually high base rate of fraud and failed custodians."
+  },
+  {
+   "q": "What is an investment policy statement for?",
+   "a": "Five lines written while calm — what you own, why, how often you contribute, that you will do nothing in a crash, and when you review. You read it during the crash."
+  },
+  {
+   "q": "Why is cash not simply 'safe'?",
+   "a": "It is nominally safe and loses purchasing power to inflation reliably over long periods."
   }
  ],
  "money/scams-and-consumer-rights": [
@@ -327,6 +595,26 @@
   {
    "q": "You are offered a job processing payments through your own account. What is it?",
    "a": "Money laundering. You would be the person prosecuted, as a money mule."
+  },
+  {
+   "q": "What are the four tells present in almost every scam?",
+   "a": "Urgency, authority, secrecy, and a payment method that cannot be reversed — transfer, crypto, gift cards."
+  },
+  {
+   "q": "Why is card better than bank transfer for anything you cannot inspect?",
+   "a": "Cards carry dispute and chargeback routes, and some credit purchases give a claim against the lender too. Transfers are effectively irreversible."
+  },
+  {
+   "q": "Whose responsibility is a faulty item, and what does a warranty add?",
+   "a": "The retailer's, not the manufacturer's. A warranty is in addition to your statutory rights, not instead of them, and is often shorter."
+  },
+  {
+   "q": "Give the order of actions after handing details to a scammer.",
+   "a": "Bank first to freeze and reissue, then change your email password, then 2FA everywhere financial, then report to the national fraud body, then check your credit file."
+  },
+  {
+   "q": "What practical measures protect a repeatedly targeted relative without shaming them?",
+   "a": "A family safe word for money requests, call-blocking, a second signature on large transfers, a bank trusted-contact option, and removal from marketing lists — framed as a system everyone uses."
   }
  ],
  "work/finding-work": [
@@ -349,6 +637,26 @@
   {
    "q": "What should you ask for instead of a job when approaching someone?",
    "a": "A 20-minute conversation about the work. Most people say yes to that."
+  },
+  {
+   "q": "Why do 200 online applications often produce nothing?",
+   "a": "Cold applications into automated systems are the lowest-conversion channel. Mirroring the advert's exact language and talking to people in the field convert far better."
+  },
+  {
+   "q": "What is the right ask when approaching a stranger in your target field?",
+   "a": "Twenty minutes about their job — what it is like, what they wish they had known, who else to speak to. Not a job, and no CV attached to a first message."
+  },
+  {
+   "q": "How do you handle a CV gap for illness, prison or caring?",
+   "a": "One factual sentence with no apology, then what you did with the time and why you are ready now. Rehearse until it is boring to say."
+  },
+  {
+   "q": "Should you apply meeting only 60% of a spec?",
+   "a": "Yes. Specs are wish lists and most hires do not meet all of them. The exceptions are hard gates like a legally required licence."
+  },
+  {
+   "q": "What is the main hidden cost of a long job search?",
+   "a": "Isolation, which degrades applications and extends the search. Fixed search hours, one weekly social commitment, and someone you report progress to."
   }
  ],
  "work/skills-and-portfolio": [
@@ -371,6 +679,26 @@
   {
    "q": "What is a done-log, and why keep one from now on?",
    "a": "A monthly record of three accomplishments with numbers. It is the raw material for every CV, appraisal and interview you will ever do."
+  },
+  {
+   "q": "What does evidence look like for an 'unglamorous' job?",
+   "a": "The same structure as anywhere: a problem, what you did, what changed — a before-and-after photograph, a redesigned process, an error rate that fell."
+  },
+  {
+   "q": "When do certificates genuinely matter?",
+   "a": "Where they are a licence to practise — gas, electrical, nursing, HGV, food hygiene, teaching. Course-completion certificates prove attendance, not capability."
+  },
+  {
+   "q": "How do you choose the next skill to learn?",
+   "a": "Read thirty adverts for the job you want and count words. The most frequent one you lack is the answer. Re-run it annually."
+  },
+  {
+   "q": "Which layer of work is most durable as AI tools improve?",
+   "a": "Judgement about what should be built, verification of output, accountability, physical work, and trust with specific people."
+  },
+  {
+   "q": "What is the done-log and why start one now?",
+   "a": "Three accomplishments a month with numbers. It is the raw material for every CV, appraisal and interview for the rest of your working life."
   }
  ],
  "work/applications-and-interviews": [
@@ -393,6 +721,26 @@
   {
    "q": "What should you never do about a previous employer, however justified?",
    "a": "Badmouth them. Say what you are moving towards instead."
+  },
+  {
+   "q": "What is the shape of a good 'tell me about yourself'?",
+   "a": "Ninety seconds, three beats: where you are now, the two most relevant things you have done, and why this role specifically."
+  },
+  {
+   "q": "How should a weakness answer be constructed?",
+   "a": "A real weakness plus the work you have done on it, with a concrete example. Fake answers and humblebrags are transparent and cost credibility."
+  },
+  {
+   "q": "You are asked a competency question and have no example. What now?",
+   "a": "Use the nearest true analogue and say that is what you are doing. Never invent — interviewers probe and fabrications collapse in two follow-ups."
+  },
+  {
+   "q": "Why do creative CV layouts backfire?",
+   "a": "Graphics, tables and columns get mangled by parsers, and in most sectors novelty reads as poor judgement rather than flair."
+  },
+  {
+   "q": "You were asked something discriminatory. What are your options?",
+   "a": "Deflect to the underlying concern, or decline. Note it down — it may support a complaint and it tells you about the employer."
   }
  ],
  "work/workplace-rights": [
@@ -415,6 +763,26 @@
   {
    "q": "What should you never do in anger, and why?",
    "a": "Resign. It usually removes your strongest claims, including for constructive dismissal. Get advice first."
+  },
+  {
+   "q": "Does a contract saying 'self-employed' settle your legal status?",
+   "a": "No. Status follows the facts — control, substitution, mutuality, integration. Tribunals have repeatedly found labelled contractors to be workers with rights."
+  },
+  {
+   "q": "Which rights apply from day one rather than after two years?",
+   "a": "Minimum wage, paid holiday, rest breaks, payslips, discrimination protection and whistleblowing protection. Ordinary unfair dismissal is the main one with a service requirement."
+  },
+  {
+   "q": "Your employer changes your hours unilaterally. What is the risk of just working them?",
+   "a": "Continuing without objecting can be read as acceptance. Object in writing promptly while working 'under protest', and get advice."
+  },
+  {
+   "q": "Why should you never resign in anger?",
+   "a": "Resigning usually removes your strongest claims, and constructive dismissal is hard to win. Get advice before resigning, not after."
+  },
+  {
+   "q": "What is the UK employment tribunal time limit, and what must precede a claim?",
+   "a": "Generally three months less one day from the act complained of, and you must contact the conciliation service first. Missing it ends the claim regardless of merit."
   }
  ],
  "work/negotiation": [
@@ -437,6 +805,22 @@
   {
    "q": "If the answer is no, what is still a real outcome?",
    "a": "Asking what would need to be true for a yes, and agreeing a specific date to revisit it."
+  },
+  {
+   "q": "'There is no budget.' What do you test?",
+   "a": "Whether there is budget next cycle, a title change unlocking a band, a one-off payment, training budget, extra leave, a shorter week, or a dated review with defined criteria."
+  },
+  {
+   "q": "Which three numbers do you fix before the conversation?",
+   "a": "Target, realistic settle point, and walk-away. Written down, not improvised in the room."
+  },
+  {
+   "q": "Why not explain that you need the money for rent?",
+   "a": "Household costs are not an employer's decision criterion. Value delivered and market rate are."
+  },
+  {
+   "q": "Your counter-offer was matched. What should you ask yourself?",
+   "a": "Why the pay was wrong until you produced leverage, and whether anything else changes. Counter-offers accepted for money alone have a poor record."
   }
  ],
  "work/self-employment": [
@@ -459,6 +843,26 @@
   {
    "q": "Why is one client providing most of your income a risk beyond concentration?",
    "a": "It is a job without any of the protections, and it may raise questions about your true employment status."
+  },
+  {
+   "q": "How do you compute a sustainable day rate?",
+   "a": "Total business costs, target take-home, tax, pension, holiday and sick allowance, divided by realistically billable days — usually 120–160, not 220."
+  },
+  {
+   "q": "What is the invoice chasing sequence?",
+   "a": "Chase on day one after the due date, then a formal reminder citing the contract and statutory late-payment interest, then a letter before action, then small claims."
+  },
+  {
+   "q": "Why open a separate tax account immediately?",
+   "a": "So the tax authority's money is never yours to spend. Spending the tax pot is the commonest way solo businesses fail."
+  },
+  {
+   "q": "What is the risk of one client providing most of your income?",
+   "a": "It is a job without the protections, it may raise employment-status questions for tax, and its loss is a predictable cliff. Cap client concentration deliberately."
+  },
+  {
+   "q": "Which insurances are typically non-negotiable?",
+   "a": "Public liability, professional indemnity if you advise or produce relied-upon work, tools and equipment, and employers' liability the moment you have staff."
   }
  ],
  "people/conversation-and-listening": [
@@ -481,6 +885,26 @@
   {
    "q": "Why is 'at least...' harmful?",
    "a": "It is heard as dismissal of the difficulty the person just described."
+  },
+  {
+   "q": "What is the single change that most improves your conversations?",
+   "a": "Ask a second question about their answer before saying anything about yourself. One question is politeness; the second is where a conversation becomes real."
+  },
+  {
+   "q": "Why is story-matching a failure rather than empathy?",
+   "a": "It reliably reads as competition. Hold your story until they have finished, and often do not tell it at all."
+  },
+  {
+   "q": "What should you ask before giving advice?",
+   "a": "'Do you want thoughts, or do you want me to just listen?' Unrequested advice tells someone their experience was a prompt for your expertise."
+  },
+  {
+   "q": "Someone has told you something terrible. What is a genuinely good sentence?",
+   "a": "'I do not know what to say, but I am here.' Then stay. Avoid 'at least', silver linings and fixing."
+  },
+  {
+   "q": "How long should you wait after someone stops speaking?",
+   "a": "About three seconds. It feels absurdly long and is roughly normal, and the most important sentence often arrives in that gap."
   }
  ],
  "people/conflict-and-repair": [
@@ -503,6 +927,22 @@
   {
    "q": "Why is 'I feel that you are...' not an I-statement?",
    "a": "It is an accusation wearing a feelings costume."
+  },
+  {
+   "q": "What are the four corrosive moves, and which predicts breakdown most strongly?",
+   "a": "Criticism of character, contempt, defensiveness and stonewalling. Contempt is the strongest single predictor."
+  },
+  {
+   "q": "How does a stated pause differ from stonewalling?",
+   "a": "It names the reason and commits to a return time. The commitment to come back is what stops a pause becoming abandonment."
+  },
+  {
+   "q": "What makes an apology real?",
+   "a": "Naming what you did, acknowledging the impact without justifying it, no 'but', and changed behaviour. Anything with 'I only did it because' is a request to be forgiven for your discomfort."
+  },
+  {
+   "q": "Why is 'I feel that you are dismissive' not an I-statement?",
+   "a": "It is an accusation in a feelings costume. The feeling is the part after 'I feel'; the rest is a claim about them."
   }
  ],
  "people/friendship-and-community": [
@@ -525,6 +965,26 @@
   {
    "q": "Why do weak ties matter independently of close friends?",
    "a": "Brief interactions with familiar strangers measurably lift mood and are the substrate of a felt community."
+  },
+  {
+   "q": "What are the three ingredients friendship needs?",
+   "a": "Proximity, repeated unplanned interaction, and a setting where you can drop your guard. Remove one and it usually does not form."
+  },
+  {
+   "q": "Roughly how much time does adult friendship take?",
+   "a": "Something like 50 hours to move from acquaintance to casual friend, and several times that for close friendship. Most almost-friendships die of insufficient hours."
+  },
+  {
+   "q": "Why does every lasting group need an organiser?",
+   "a": "Groups without someone who sends the message dissolve quietly. Being that person costs a little and buys a lot."
+  },
+  {
+   "q": "What decline rate should you expect on invitations?",
+   "a": "About half, and it is usually about full calendars rather than rejection. Specific times and standing slots beat 'sometime'."
+  },
+  {
+   "q": "Why are weak ties worth protecting?",
+   "a": "Brief interactions with the barista, the neighbour and the regular measurably lift mood and form the substrate of a felt community."
   }
  ],
  "people/love-and-partnership": [
@@ -547,6 +1007,26 @@
   {
    "q": "What does a weekly check-in cover?",
    "a": "What went well, what is bothering me, what you need this week, and the practical logistics."
+  },
+  {
+   "q": "Which signals predict durability better than intensity?",
+   "a": "How conflict is handled, whether repair attempts are accepted, kindness in ordinary moments, and turning towards small bids for attention."
+  },
+  {
+   "q": "What happens to relationship satisfaction in the first year of a child's life?",
+   "a": "It typically dips. That is the pattern rather than a warning about your particular relationship — and explicit division of invisible labour is protective."
+  },
+  {
+   "q": "How should money be handled early?",
+   "a": "Disclose earnings and debts, agree what is joint and what is personal and unquestioned, and set a figure above which you consult. Proportional contribution is often fairer than an equal split."
+  },
+  {
+   "q": "Is mismatched desire a sign the relationship is failing?",
+   "a": "No. Desire is often responsive rather than spontaneous and fluctuates with stress, health, medication and sleep. Silence is what makes mismatch corrosive."
+  },
+  {
+   "q": "What distinguishes abuse from a bad patch?",
+   "a": "Monitoring, controlling money or contact, isolation, threats, sexual coercion or violence. It escalates, and better communication does not fix it."
   }
  ],
  "people/boundaries-and-consent": [
@@ -569,6 +1049,22 @@
   {
    "q": "What is the correct response to receiving a no?",
    "a": "'Thanks for telling me', and then stop. No sulking, no re-asking, no persistence reframed as devotion."
+  },
+  {
+   "q": "Why does over-explaining a no weaken it?",
+   "a": "Explanations invite negotiation and signal the no is provisional. 'I can't do that' is complete."
+  },
+  {
+   "q": "List the five properties of consent.",
+   "a": "Freely given, informed, specific, current and reversible. Silence, freezing, drunkenness and sleep are not consent, and prior consent is not present consent."
+  },
+  {
+   "q": "Someone froze rather than saying no. What does that mean?",
+   "a": "Freezing is an involuntary trauma response and extremely common. It is not consent and it is not their failure."
+  },
+  {
+   "q": "What does a boundary need to be more than a wish?",
+   "a": "A consequence you will actually enforce. Enforcing it once is what makes it real; announcing many and enforcing none teaches that your limits are decorative."
   }
  ],
  "people/family-and-care": [
@@ -591,6 +1087,22 @@
   {
    "q": "Is reduced contact a legitimate setting?",
    "a": "Yes. Contact is not binary, and proportionate to safety rather than to obligation."
+  },
+  {
+   "q": "How do you change a calcified family role?",
+   "a": "Change your own move — decline the bait, ask a question instead of defending, leave the room. Systems reorganise when one part behaves differently."
+  },
+  {
+   "q": "How should sibling caring responsibilities be divided?",
+   "a": "Explicitly and in writing, by task, money and time. Silent accumulation for five years followed by an explosion is the standard failure."
+  },
+  {
+   "q": "Why start the ageing-parents conversation with logistics?",
+   "a": "Practical questions — where the documents are, who their doctor is — are low-threat and most older people are waiting to be asked."
+  },
+  {
+   "q": "Is estrangement a failure?",
+   "a": "Not necessarily. Where there is abuse or ongoing unrepentant harm it is legitimate and sometimes necessary, and reduced contact is a valid setting between full contact and none."
   }
  ],
  "home/cooking-without-recipes": [
@@ -613,6 +1125,22 @@
   {
    "q": "What is the difference between use-by and best-before?",
    "a": "Use-by is a safety deadline. Best-before is a quality estimate. Confusing them causes enormous food waste."
+  },
+  {
+   "q": "A dish tastes flat. What is it usually missing?",
+   "a": "Salt, then acid. Season during cooking rather than at the table, and finish with lemon or vinegar."
+  },
+  {
+   "q": "State the template that removes the need for recipes.",
+   "a": "A base (grain, potato, pasta, bread) plus a protein plus a vegetable plus a sauce or dressing."
+  },
+  {
+   "q": "Why batch a component rather than a finished meal?",
+   "a": "Seven identical dinners becomes unbearable by Wednesday. A pot of lentils, roast vegetables or a tomato sauce becomes four different meals."
+  },
+  {
+   "q": "Why should you not wash raw chicken?",
+   "a": "It spreads bacteria around the sink and worktop. Cooking it through is what makes it safe."
   }
  ],
  "home/housing-and-renting": [
@@ -635,6 +1163,26 @@
   {
    "q": "Name three safety documents a landlord should provide.",
    "a": "A valid gas safety certificate, an electrical installation report, and an energy performance certificate — plus working smoke alarms."
+  },
+  {
+   "q": "Why is withholding rent over disrepair a bad move?",
+   "a": "It creates arrears and grounds for eviction, converting a strong disrepair case into a weak arrears case."
+  },
+  {
+   "q": "Which body has real teeth on disrepair, and is usually never contacted?",
+   "a": "The council's environmental health team, which can inspect and serve notice on the landlord."
+  },
+  {
+   "q": "What single act most often decides a deposit dispute?",
+   "a": "Dated photographs and video of every room at check-in, including existing damage and meter readings, emailed to yourself and the landlord."
+  },
+  {
+   "q": "Is a notice the same as an eviction?",
+   "a": "No. A landlord must then obtain a court order, and only court-appointed enforcement agents can remove you. Changing the locks is illegal eviction, a criminal offence."
+  },
+  {
+   "q": "Who is liable when a housemate on a joint tenancy stops paying?",
+   "a": "Everyone on the tenancy, jointly, for the whole rent. This is the main reason to know a housemate's finances before signing."
   }
  ],
  "home/repairs-and-maintenance": [
@@ -657,6 +1205,22 @@
   {
    "q": "Which jobs must you never do yourself?",
    "a": "Anything involving gas, fixed electrical wiring, structural work, asbestos or roofs."
+  },
+  {
+   "q": "A breaker trips again immediately after resetting. What now?",
+   "a": "Something is faulty. Unplug everything on that circuit, reset, then reconnect one at a time. Repeated resetting is not a fix."
+  },
+  {
+   "q": "What is the commonest cause of household mould, and why does the diagnosis matter?",
+   "a": "Condensation, not rising damp. The treatments are entirely different, and injected damp-proofing for a condensation problem is wasted money."
+  },
+  {
+   "q": "How do you vet a tradesperson?",
+   "a": "Three written quotes for the same specified job, check the relevant registration, call a recent reference, never pay in full up front, and get a receipt and any required certificate."
+  },
+  {
+   "q": "You smell gas. What is the sequence?",
+   "a": "No switches, no flames. Open windows, get everyone out, call the emergency gas number from outside. Do not investigate."
   }
  ],
  "home/admin-and-paperwork": [
@@ -679,6 +1243,26 @@
   {
    "q": "Why is not opening frightening post the most expensive choice available?",
    "a": "The letter is always cheaper than the letter after it. Interest, penalties and enforcement all escalate on a clock."
+  },
+  {
+   "q": "What are the three states for any piece of paperwork?",
+   "a": "Act now, keep for reference, or bin. Paralysis comes from refusing to decide which."
+  },
+  {
+   "q": "Why is auto-renewal worth diarising a month ahead?",
+   "a": "Insurance, broadband, energy and mobile are routinely priced above market for existing customers. One hour a year is often the best-paid hour in a household budget."
+  },
+  {
+   "q": "What is a workable naming convention for scans?",
+   "a": "YYYY-MM-DD - organisation - what it is. Sortable, searchable, and requires no thought at filing time."
+  },
+  {
+   "q": "Why should two adults in a household know the admin system?",
+   "a": "Because when the one who holds it is ill or gone, nothing can be accessed. Single-holder systems fail at the worst moment."
+  },
+  {
+   "q": "You have missed an official deadline. What is the first move?",
+   "a": "Contact them anyway and ask specifically about late applications, appeals or reviews. Late engagement is treated far better than silence."
   }
  ],
  "home/clothes-and-kit": [
@@ -701,6 +1285,22 @@
   {
    "q": "Which three items are worth spending on?",
    "a": "Shoes, a coat, and a bag or work kit — the things that carry you."
+  },
+  {
+   "q": "Which part of a garment's fit cannot easily be altered?",
+   "a": "The shoulders. Sleeve and hem length are cheap to change; shoulder fit and rise are not."
+  },
+  {
+   "q": "What is the honest metric for clothing cost?",
+   "a": "Cost per wear. A £200 coat worn 500 times is cheaper than a £30 coat worn ten."
+  },
+  {
+   "q": "Where does quality genuinely pay?",
+   "a": "Shoes, a coat, and the bag or kit you carry daily — the three things that carry you."
+  },
+  {
+   "q": "Where can someone get interview clothing free?",
+   "a": "Charities set up for exactly this — in the UK, Smart Works and Suited & Booted — plus charity shops. It is a normal route, used by many people."
   }
  ],
  "civic/rights-and-the-law": [
@@ -723,6 +1323,26 @@
   {
    "q": "Why are contemporaneous notes valuable?",
    "a": "Dated notes made at the time carry real evidential weight in every legal process."
+  },
+  {
+   "q": "You are arrested. What is the single most consequential decision?",
+   "a": "Asking for the free duty solicitor, whatever you are accused of and however innocent you are. It costs nothing."
+  },
+  {
+   "q": "Distinguish criminal from civil proceedings.",
+   "a": "Criminal: the state prosecutes, beyond reasonable doubt, outcome is punishment. Civil: one party sues, balance of probabilities, outcome is money or an order. The same event can produce both."
+  },
+  {
+   "q": "Why check the limitation period first in any dispute?",
+   "a": "Once it expires the merits are irrelevant. Employment tribunal claims are generally three months less one day; many appeal windows are far shorter."
+  },
+  {
+   "q": "What is the correct escalation order for a complaint?",
+   "a": "Internal complaint, then regulator or ombudsman, then tribunal or court. Skipping steps usually gets a claim rejected."
+  },
+  {
+   "q": "Is a signed contract term always enforceable?",
+   "a": "No. Unfair terms, unlawful terms and terms contrary to statute are not enforceable merely because you signed."
   }
  ],
  "civic/how-power-works": [
@@ -745,6 +1365,26 @@
   {
    "q": "What is regulatory capture, and is it a conspiracy?",
    "a": "A regulator coming to see the industry's interests as its own. It is a normal institutional drift, not a plot."
+  },
+  {
+   "q": "What four questions locate real power over a decision?",
+   "a": "Who has the legal authority, who holds the money, who can veto, and who bears the consequence. They are often four different parties."
+  },
+  {
+   "q": "Why do concentrated interests beat diffuse ones?",
+   "a": "A cost of £2 to a million people is politically weightless; a gain of £2m to one firm funds a full-time lobbying operation."
+  },
+  {
+   "q": "What is regulatory capture, without the conspiracy framing?",
+   "a": "A regulator drifting into seeing the industry's interests as its own, because that is who it talks to, recruits from, and may later work for."
+  },
+  {
+   "q": "Where is an individual's marginal influence highest?",
+   "a": "Local government, where turnout is often under a third and a handful of organised residents routinely change outcomes."
+  },
+  {
+   "q": "Why is 'they are all the same' a convenient belief?",
+   "a": "It requires no evidence, produces no change, and benefits whoever currently holds power. Voting records and committee work are public and differ enormously."
   }
  ],
  "civic/media-and-information-literacy": [
@@ -767,6 +1407,22 @@
   {
    "q": "Why is a screenshot weak evidence?",
    "a": "It has no provenance. You cannot check where it came from or whether it was altered."
+  },
+  {
+   "q": "Why can you no longer detect AI-generated images by looking?",
+   "a": "The visual tells disappear each year. Provenance — who published it first, where else it appears, reverse image search — is the reliable method."
+  },
+  {
+   "q": "What does an emotional spike signal when reading?",
+   "a": "That the item is engineered to be shared. Feel it, then wait — early reporting on chaotic events is reliably wrong in specifics."
+  },
+  {
+   "q": "Why is an outlet publishing corrections a good sign?",
+   "a": "It means someone is checking. Outlets that never appear to be wrong are not more accurate, just less accountable."
+  },
+  {
+   "q": "How should you talk to a relative who believes something false?",
+   "a": "Not by winning. Stay in relationship, ask how they came to the view and what would change their mind, and leave a route to update without humiliation."
   }
  ],
  "civic/digital-safety-and-privacy": [
@@ -789,6 +1445,26 @@
   {
    "q": "What does the padlock icon actually tell you?",
    "a": "That the connection is encrypted and the server is who it claims. Nothing about whether the site is honest."
+  },
+  {
+   "q": "What is the correct order of security work?",
+   "a": "Password manager, then 2FA on email and money, then secure email hardest, then backups, then updates, then reduce exposure."
+  },
+  {
+   "q": "Why is app-based 2FA better than SMS?",
+   "a": "Phone numbers can be hijacked by SIM swapping. SMS is still far better than nothing."
+  },
+  {
+   "q": "What does a VPN actually do?",
+   "a": "Moves your trust from your network provider to the VPN company. It does not make you anonymous, and most traffic is already encrypted."
+  },
+  {
+   "q": "State the backup rule and the commonest way it fails.",
+   "a": "Three copies, two media, one off-site — and it fails when nobody ever tests a restore."
+  },
+  {
+   "q": "Someone may be monitoring your devices. Why is standard advice risky?",
+   "a": "Changing a password can alert them and escalate danger. Get specialist domestic abuse tech-safety help first."
   }
  ],
  "civic/organising-and-advocacy": [
@@ -811,6 +1487,26 @@
   {
    "q": "How is effective organising measured?",
    "a": "By how many new people can now run a meeting, not by the founder's profile."
+  },
+  {
+   "q": "What two things must exist before you have a campaign rather than a grievance?",
+   "a": "A named person with authority to say yes, and an ask you can write in one sentence."
+  },
+  {
+   "q": "What is a petition actually good for?",
+   "a": "Building a contactable list and demonstrating scale. On its own it rarely changes a decision."
+  },
+  {
+   "q": "Give the escalation ladder in order.",
+   "a": "Private request, public request, media and allies, institutional levers, collective action, then economic or electoral pressure. Skipping to the top burns leverage."
+  },
+  {
+   "q": "What retains people in a campaign?",
+   "a": "A small specific job each, meetings that end in a decision, and publicly marked wins. Involvement retains better than agreement."
+  },
+  {
+   "q": "How do you know a campaign is not founder-dependent?",
+   "a": "Three other people could run the next meeting without you."
   }
  ],
  "systems/numbers-and-statistics": [
@@ -833,6 +1529,26 @@
   {
    "q": "What is the rule of 70?",
    "a": "Divide 70 by a growth rate to approximate the doubling time."
+  },
+  {
+   "q": "A test is '99% accurate' for a condition affecting 1 in 1,000. Why is a positive result probably wrong?",
+   "a": "Out of a million people you get roughly 1,000 true positives and 10,000 false ones, so a positive means about a 9% chance. Base rates dominate."
+  },
+  {
+   "q": "What must you ask when told a risk is 'cut by 50%'?",
+   "a": "The absolute numbers. Halving 4 in 10,000 to 2 in 10,000 is real but tiny; halving 40% to 20% is enormous."
+  },
+  {
+   "q": "Why do the smallest samples produce the most extreme results?",
+   "a": "Less averaging out. A school of 30 will top and bottom league tables for statistical reasons alone."
+  },
+  {
+   "q": "What does statistical significance not tell you?",
+   "a": "The size of the effect or whether it matters. Look for effect size and confidence intervals."
+  },
+  {
+   "q": "Name three ways a chart can mislead without lying.",
+   "a": "A truncated vertical axis, dual axes chosen to imply a relationship, and cumulative totals presented as if they were rates."
   }
  ],
  "systems/how-computers-work": [
@@ -855,6 +1571,22 @@
   {
    "q": "What is the debugging protocol?",
    "a": "Reproduce it, isolate it, change one thing at a time, and read the actual error message."
+  },
+  {
+   "q": "Name the six terminal commands worth learning first.",
+   "a": "ls, cd, cp, mv, rm and grep — plus man to read about any of them."
+  },
+  {
+   "q": "Distinguish latency from bandwidth by symptom.",
+   "a": "Latency is delay and breaks video calls; bandwidth is capacity and slows downloads."
+  },
+  {
+   "q": "What is the general debugging protocol?",
+   "a": "Reproduce it, read the actual error, isolate by halving, change one thing at a time, check your assumptions. It works far outside computing."
+  },
+  {
+   "q": "Why does restarting fix so many faults?",
+   "a": "It clears accumulated state. That is a real mechanism rather than superstition."
   }
  ],
  "systems/ai-literacy": [
@@ -877,6 +1609,22 @@
   {
    "q": "How do you calibrate your trust in a model?",
    "a": "Test it on subjects you know well, and note where it reliably fails."
+  },
+  {
+   "q": "Why do language models fabricate citations?",
+   "a": "They generate plausible continuations, and a fake reference in correct format is highly plausible. It is structural, not a bug awaiting a patch."
+  },
+  {
+   "q": "What is automation bias?",
+   "a": "Systematic over-trust of automated output, worst when tired or busy. Knowing about it is the main defence."
+  },
+  {
+   "q": "Should an AI-detector score be treated as evidence?",
+   "a": "No. Detectors are unreliable and disproportionately misclassify non-native English writers."
+  },
+  {
+   "q": "How should these tools be used for learning?",
+   "a": "To explain, generate practice questions, check reasoning after your own attempt, and translate jargon — not to produce the artefact you were meant to think through."
   }
  ],
  "systems/science-and-evidence": [
@@ -899,6 +1647,26 @@
   {
    "q": "What is a surrogate outcome, and why be cautious?",
    "a": "A marker standing in for what you care about — cholesterol rather than heart attacks. Treatments often move the marker without changing outcomes."
+  },
+  {
+   "q": "How do you read a paper in ten minutes?",
+   "a": "Abstract, then methods — who, how many, what comparison, how long, what measured — then the results tables, then the funding and conflicts statement."
+  },
+  {
+   "q": "Distinguish a surrogate outcome from a real one.",
+   "a": "A surrogate is a marker such as cholesterol or tumour size; a real outcome is living longer or feeling better. Many interventions move the marker and not the outcome."
+  },
+  {
+   "q": "What is publication bias and which way does it skew the literature?",
+   "a": "Positive novel results get published and null results often do not, so the literature systematically overstates effects."
+  },
+  {
+   "q": "What is p-hacking?",
+   "a": "Running many analyses and reporting those that reached significance, usually without malice. Pre-registration is the main defence."
+  },
+  {
+   "q": "Does industry funding invalidate a study?",
+   "a": "No, but it raises scrutiny. On average industry-funded trials report more favourable results through choice of comparator, dose, outcome and what gets published."
   }
  ],
  "systems/systems-thinking": [
@@ -921,6 +1689,22 @@
   {
    "q": "Where are the real leverage points usually found?",
    "a": "In the goal, the rules, or the flow of information — rarely in the visible variable everyone is pushing on."
+  },
+  {
+   "q": "Define stocks and flows with an example.",
+   "a": "A stock is an accumulation — water in a bath, CO2 in the atmosphere, debt, trust, skill. Flows fill and drain it. You change a stock only by changing its flows."
+  },
+  {
+   "q": "State Goodhart's law and one consequence.",
+   "a": "When a measure becomes a target it stops being a good measure. Assume anyone measured on a number will find the cheapest way to move it."
+  },
+  {
+   "q": "Where are the highest leverage points, per Meadows?",
+   "a": "The goal of the system, its rules, and who has access to information — not the visible flows everyone argues about."
+  },
+  {
+   "q": "What is a 'fix that fails'?",
+   "a": "A symptomatic fix that reduces the pressure to solve the real problem, so the underlying capability atrophies and dependence grows."
   }
  ],
  "craft/making-things": [
@@ -943,6 +1727,26 @@
   {
    "q": "Which single habit almost nobody does, and produces the most learning?",
    "a": "Building the same thing twice."
+  },
+  {
+   "q": "What defines a good first project?",
+   "a": "Small enough to finish in a week, real enough that someone would use it, boring enough that your ego is not involved. The point is completing the loop."
+  },
+  {
+   "q": "When should you stop polishing?",
+   "a": "When the next change would not alter the decision of whoever uses it — and you write that test down beforehand, because in the moment perfectionism looks like diligence."
+  },
+  {
+   "q": "When does planning beat prototyping?",
+   "a": "When the domain is well understood and steps are irreversible. For novel work, cheap fast prototypes beat long plans built on untested assumptions."
+  },
+  {
+   "q": "Why build the same thing twice?",
+   "a": "The second attempt is where the real learning lands, and almost nobody does it."
+  },
+  {
+   "q": "Why is the taste-ability gap not a verdict?",
+   "a": "Taste arrives before ability, so early work always disappoints its maker. It is a stage, and volume plus feedback is the way through."
   }
  ],
  "craft/writing-clearly": [
@@ -965,6 +1769,26 @@
   {
    "q": "Roughly how much should a first draft shrink?",
    "a": "20–30%, usually without losing anything."
+  },
+  {
+   "q": "What do you write before the first sentence?",
+   "a": "The purpose: 'After reading this, the reader will ___.' If you cannot write it, do not write the document yet."
+  },
+  {
+   "q": "What is the single most effective edit?",
+   "a": "Reading it aloud. Every awkward sentence and buried point becomes audible."
+  },
+  {
+   "q": "Is passive voice always wrong?",
+   "a": "No — it is right when the actor is unknown or irrelevant. It is wrong when it hides who acted, which is often exactly why it was chosen."
+  },
+  {
+   "q": "How should a difficult letter be constructed?",
+   "a": "Facts, chronologically, with dates, no adjectives about the other party, what you want and by when. Then leave it overnight and cut anything written for your own satisfaction."
+  },
+  {
+   "q": "What is a nominalisation and why remove it?",
+   "a": "A verb turned into a noun — 'conduct an investigation' for 'investigate'. It adds words and drains energy."
   }
  ],
  "craft/speaking-and-presenting": [
@@ -987,6 +1811,26 @@
   {
    "q": "What should you never announce at the start?",
    "a": "Your nerves, or an apology. The audience had not noticed and now they will watch for it."
+  },
+  {
+   "q": "Why reframe nerves as excitement?",
+   "a": "It is largely the same physiological arousal, and the relabelling measurably improves performance. Nerves also fade within the first minute if you keep going."
+  },
+  {
+   "q": "What should you memorise, and what should you improvise?",
+   "a": "Learn the structure, the first line and the last line; improvise the middle. Fully memorised scripts collapse when interrupted."
+  },
+  {
+   "q": "What is the commonest failure in professional presenting?",
+   "a": "Slides that work as a document, read aloud. One idea per slide, large text, images over bullet lists."
+  },
+  {
+   "q": "How do you answer a question you cannot answer?",
+   "a": "'I do not know — I will find out and come back to you by Friday.' It is a strong answer in almost every professional setting."
+  },
+  {
+   "q": "Why not apologise for your nerves at the start?",
+   "a": "The audience had not noticed, and now they will watch for it."
   }
  ],
  "craft/creativity-and-practice": [
@@ -1009,6 +1853,26 @@
   {
    "q": "What kind of feedback is worth having?",
    "a": "Specific, from someone who knows: where did you lose interest, what confused you, what would you cut?"
+  },
+  {
+   "q": "What are the four components of deliberate practice?",
+   "a": "At the edge of your ability, on a defined sub-skill, with immediate feedback, repeated. Ordinary repetition plateaus."
+  },
+  {
+   "q": "Why separate generating from judging?",
+   "a": "Doing both at once is the main cause of the blank page. Generate badly and widely, judge later and ruthlessly."
+  },
+  {
+   "q": "Why do constraints help rather than hinder?",
+   "a": "Unlimited possibility defers decisions. A fixed time, size, budget or palette forces the choices that make a piece."
+  },
+  {
+   "q": "What is the honest measure of improvement?",
+   "a": "Six months of dated work. It is also the only comparison with information in it — comparing yourself to people ahead of you has none."
+  },
+  {
+   "q": "What is the risk of monetising the thing you love?",
+   "a": "Payment changes the activity, and for many people removes the only thing they did purely for its own sake. Protect an unmonetised corner."
   }
  ],
  "craft/tools-and-craftsmanship": [
@@ -1031,6 +1895,26 @@
   {
    "q": "What is the highest-return ten minutes in software?",
    "a": "Configuring your defaults and learning ten keyboard shortcuts for the tool you use most."
+  },
+  {
+   "q": "Which ten keyboard shortcuts come first?",
+   "a": "Undo, redo, copy, cut, paste, save, find, switch application, switch tab, select-all — then two or three specific to your main tool."
+  },
+  {
+   "q": "Why is a blunt knife more dangerous than a sharp one?",
+   "a": "It slips. Sharpening is the highest-return maintenance skill for anyone using edged tools."
+  },
+  {
+   "q": "What is the sensible buying order for tools?",
+   "a": "Cheap first, discover what you actually use, then upgrade those specific items. Quality where you use it weekly or where failure is dangerous."
+  },
+  {
+   "q": "Which protective equipment is genuinely non-negotiable?",
+   "a": "Eye protection against fragments, hearing protection with power tools, a proper mask for dust and fumes. Both hearing and lung damage are cumulative and irreversible."
+  },
+  {
+   "q": "Which digital skills stay valuable as applications change?",
+   "a": "A text editor, a spreadsheet, the file system, version control, the command line, and touch typing."
   }
  ],
  "meaning/purpose-and-values": [
@@ -1053,6 +1937,22 @@
   {
    "q": "Does purpose require scale?",
    "a": "No. Raising a child well, keeping a neighbourhood decent, doing honest work. Treating scale as a requirement is a modern distortion."
+  },
+  {
+   "q": "Where do you look to find your actual values?",
+   "a": "Last month's discretionary time and money. That is the revealed set, and the gap from the stated set is the agenda."
+  },
+  {
+   "q": "Why is 'follow your passion' poor advice?",
+   "a": "Interest is largely built by competence, so it advises abandoning developing skill for a feeling. Follow curiosity, build skill, let passion follow."
+  },
+  {
+   "q": "What is the eulogy exercise for?",
+   "a": "Writing what would be said now against what you would want said. The gap is the agenda, expressed in the terms that will actually matter."
+  },
+  {
+   "q": "When is 'everything feels pointless' a health question?",
+   "a": "When it is pervasive, has lasted weeks, has removed pleasure from things you used to enjoy, and is not shifting."
   }
  ],
  "meaning/ethics-in-practice": [
@@ -1075,6 +1975,22 @@
   {
    "q": "Where is character actually built?",
    "a": "In low-stakes decisions — the returned wallet, the corrected advantageous error — and spent in high-stakes ones."
+  },
+  {
+   "q": "Name the three lenses and one strength of each.",
+   "a": "Consequentialism — scale and impartiality. Deontology — protecting individuals through rights and duties. Virtue ethics — the long view of what an act makes of you."
+  },
+  {
+   "q": "Why do small compromises matter more than their size?",
+   "a": "Almost nobody chooses a large wrong. They accept a series of small ones, each defensible relative to the last."
+  },
+  {
+   "q": "What is moral licensing?",
+   "a": "Doing one good thing and unconsciously permitting yourself a lapse. It is well documented and worth watching for in yourself."
+  },
+  {
+   "q": "Why is purity that changes nothing not the superior position?",
+   "a": "Refusing all involvement to keep your hands clean can leave the situation exactly as it was. Proportionate engagement usually achieves more."
   }
  ],
  "meaning/time-and-mortality": [
@@ -1097,6 +2013,26 @@
   {
    "q": "Frequency or grandeur — which serves relationships better?",
    "a": "Frequency. More frequent ordinary contact beats a rare special occasion."
+  },
+  {
+   "q": "Why does efficiency fail to buy time?",
+   "a": "Clearing faster generates more demand. Selection buys time; throughput does not."
+  },
+  {
+   "q": "What do people consistently regret at the end?",
+   "a": "Working too much, not staying in touch, not saying the true thing, not letting themselves be happy, and living someone else's expectations. Rarely: not achieving enough."
+  },
+  {
+   "q": "Why does routine make years feel shorter?",
+   "a": "Novelty, effort and attention stretch remembered time. Efficient sameness compresses it."
+  },
+  {
+   "q": "What is the practical arithmetic worth doing once?",
+   "a": "Weeks lived, weeks likely left, and remaining visits with the people you love at your current rate. It converts vague intention into a number."
+  },
+  {
+   "q": "Is mortality awareness meant to make you faster?",
+   "a": "No — more selective. If it is producing frantic activity rather than clearer priorities, it is being used wrong."
   }
  ],
  "meaning/grief-and-loss": [
@@ -1119,6 +2055,26 @@
   {
    "q": "What is the single most remembered act of support?",
    "a": "Sending a message on the anniversary, a year later. Almost nobody does it."
+  },
+  {
+   "q": "What is wrong with the five stages of grief?",
+   "a": "Kübler-Ross described observations of dying patients, not a sequence grievers pass through. The staged model lacks good evidence and makes people feel they are grieving incorrectly."
+  },
+  {
+   "q": "What does the evidence describe instead of stages?",
+   "a": "Oscillation between confronting the loss and getting on with life. Both are necessary; neither alone is healthy."
+  },
+  {
+   "q": "Name three things not to say to someone grieving.",
+   "a": "'At least…', 'everything happens for a reason', and 'they are in a better place'. Say their name instead."
+  },
+  {
+   "q": "When does support typically evaporate, and when is it needed?",
+   "a": "It fades after about three weeks, which is roughly when it starts being needed. Diarise the anniversary."
+  },
+  {
+   "q": "What is disenfranchised grief?",
+   "a": "Grief with no social permission — for a pet, an ex, a pregnancy, a friend, an abuser, a lost future. Real, and harder for being unacknowledged."
   }
  ],
  "meaning/rest-and-play": [
@@ -1141,6 +2097,26 @@
   {
    "q": "Why is 'collapse' not rest?",
    "a": "Pushing to exhaustion then recovering just enough to push again is a cycle, not recovery. Frequent small doses work better than one annual holiday."
+  },
+  {
+   "q": "Why can a whole evening of scrolling leave you unrested?",
+   "a": "It is sensory input, not sensory rest. Different tirednesses — physical, mental, sensory, social — need different remedies."
+  },
+  {
+   "q": "What are the three components of burnout?",
+   "a": "Exhaustion, cynicism or detachment, and reduced efficacy. It is occupational and responds to workload, control, reward, community, fairness and values — not to a holiday."
+  },
+  {
+   "q": "What is the test for whether something counts as play?",
+   "a": "Whether you would still do it if nobody ever knew. Intrinsically motivated, absorbing, not instrumental."
+  },
+  {
+   "q": "What does recovery actually require, per the research?",
+   "a": "Psychological detachment, relaxation, mastery activities and control over your time. Time off spent thinking about work does not restore."
+  },
+  {
+   "q": "Why is 'no time to rest' sometimes not a personal failing?",
+   "a": "Rest and leisure are unequally distributed — caring, insecure work and multiple jobs remove them structurally. Pretending otherwise blames people for circumstances."
   }
  ],
  "earth/where-things-come-from": [
@@ -1163,6 +2139,26 @@
   {
    "q": "What is the greenest object available to you?",
    "a": "The one you already own."
+  },
+  {
+   "q": "Why is 'buy local' not reliably the greener choice for food?",
+   "a": "Transport is usually a small share of food emissions compared with production. A heated-greenhouse tomato nearby can beat a shipped one — air freight is the exception."
+  },
+  {
+   "q": "What is an externality, in one sentence?",
+   "a": "A cost the price does not include, paid by a worker, a watershed or the atmosphere instead of the buyer."
+  },
+  {
+   "q": "Which of the three Rs does most of the work, and which least?",
+   "a": "Reduce and reuse do the work. Recycling is the weakest, with real material losses and, for many plastics, no economic route."
+  },
+  {
+   "q": "Why is keeping a working device longer usually better than upgrading to an efficient one?",
+   "a": "Manufacturing emissions dominate for most electronics. The exceptions are genuinely inefficient heating and vehicles at end of life."
+  },
+  {
+   "q": "How do you test a green claim?",
+   "a": "Look for something specific, measurable and third-party verified. '100% recycled aluminium' is checkable; 'eco-friendly' is not."
   }
  ],
  "earth/climate-literacy": [
@@ -1185,6 +2181,26 @@
   {
    "q": "Why is doomism functionally the same as denial?",
    "a": "Both produce inaction. 'Too late' is also empirically wrong."
+  },
+  {
+   "q": "Why does warming track cumulative emissions rather than annual ones?",
+   "a": "CO2 persists for a very long time, so the total ever emitted sets the level. That is why delay is not equivalent to reduction."
+  },
+  {
+   "q": "Why is methane a distinct lever?",
+   "a": "Far more potent per tonne over a short period and shorter-lived, so cutting it acts quickly on near-term warming."
+  },
+  {
+   "q": "Where are a wealthy-country household's emissions usually concentrated?",
+   "a": "Flying, driving, home heating, diet — especially beef and lamb — and goods. Straws and bags are negligible by comparison."
+  },
+  {
+   "q": "Why might your pension matter more than your household?",
+   "a": "Where a lifetime's savings are invested can carry more emissions than everything else you do, and changing the fund takes minutes."
+  },
+  {
+   "q": "Why is doomism functionally similar to denial?",
+   "a": "Both end in no action. Every tenth of a degree avoided reduces harm, and the constraint now is politics rather than physics."
   }
  ],
  "earth/growing-food": [
@@ -1207,6 +2223,26 @@
   {
    "q": "What is the most common cause of dead seedlings and houseplants?",
    "a": "Overwatering."
+  },
+  {
+   "q": "What is the commonest reason beginners fail?",
+   "a": "Not enough light. Six hours of direct sun for fruiting crops, three to five for leaves and herbs; no amount of care compensates for a dark corner."
+  },
+  {
+   "q": "How do you decide when to water?",
+   "a": "Push a finger in to the second knuckle. Dry means water thoroughly; damp means wait. Little and often produces shallow roots."
+  },
+  {
+   "q": "What goes into compost, in what balance?",
+   "a": "Roughly equal greens (peelings, grass, coffee grounds) and browns (cardboard, dry leaves, paper), kept damp and turned. Avoid meat, dairy and cooked food in an open heap."
+  },
+  {
+   "q": "Why avoid peat-based compost?",
+   "a": "Extraction releases carbon from bogs that took millennia to form and destroys rare habitat. It is being phased out for retail sale in several countries."
+  },
+  {
+   "q": "Why sow small amounts every few weeks?",
+   "a": "Sowing everything at once produces a glut then nothing. Successional sowing spreads the harvest."
   }
  ],
  "earth/weather-and-navigation": [
@@ -1229,6 +2265,22 @@
   {
    "q": "Why is phone-only navigation a mistake?",
    "a": "Batteries die in cold, screens fail in rain, and signal disappears. Carry map, compass and a head torch."
+  },
+  {
+   "q": "Which four numbers matter in a mountain forecast?",
+   "a": "Wind speed and direction including gusts, cloud base, freezing level, and the timing of precipitation."
+  },
+  {
+   "q": "What does towering cumulus with a hard dark base indicate?",
+   "a": "Showers, hail or thunder. If flash to thunder is under 30 seconds, get off ridges and away from water and lone trees."
+  },
+  {
+   "q": "What is 'aiming off' and why use it?",
+   "a": "Deliberately navigating to one side of a target on a line feature, so when you reach the line you know which way to turn."
+  },
+  {
+   "q": "Why is phone-only navigation risky beyond battery life?",
+   "a": "Following a line on a screen teaches you nothing about the ground, so when it fails you have no mental model of where you are."
   }
  ],
  "earth/wilderness-basics": [
@@ -1251,6 +2303,26 @@
   {
    "q": "What is the most effective free safety measure available?",
    "a": "Leaving a route card — where, which way, when back, who with — with someone who would notice."
+  },
+  {
+   "q": "State the priority order in a survival situation.",
+   "a": "Shelter and warmth, then water, then signal, then food. People routinely worry about food while getting cold and wet."
+  },
+  {
+   "q": "What is the progression of hypothermia signs?",
+   "a": "Shivering, then fumbling, stumbling, mumbling, grumbling — then confusion and loss of insight, which is the emergency point."
+  },
+  {
+   "q": "Why does wet cotton matter?",
+   "a": "It holds water and strips heat, and hypothermia is common well above freezing once wind and rain are added. Wool and synthetics retain warmth when damp."
+  },
+  {
+   "q": "What does STOP stand for and when do you use it?",
+   "a": "Stop, Think, Observe, Plan — when lost. Almost every bad outcome involves continuing to move while disorientated and tired."
+  },
+  {
+   "q": "What is the single most effective free safety measure outdoors?",
+   "a": "Leaving your route and expected return time with someone."
   }
  ],
  "passages/becoming-an-adult": [
@@ -1273,6 +2345,26 @@
   {
    "q": "What is the main skill of adulthood?",
    "a": "Asking for help — which is exactly what feels like failing at adulthood."
+  },
+  {
+   "q": "What does registering to vote affect besides voting?",
+   "a": "It appears on your credit file and helps lenders and landlords verify you, and it affects jury service. It takes about five minutes."
+  },
+  {
+   "q": "Why is signing as a guarantor a serious act?",
+   "a": "The debt becomes yours if the borrower does not pay. It is the commonest way young adults acquire someone else's debt."
+  },
+  {
+   "q": "How do you build a credit file from nothing?",
+   "a": "Be on the electoral register, hold one account used responsibly, pay everything by direct debit on time, and avoid multiple applications in a short window."
+  },
+  {
+   "q": "Who should you contact first if you have to leave home suddenly?",
+   "a": "The council's housing team, the same day — duties are triggered by contact, and sofa-surfing counts as homeless."
+  },
+  {
+   "q": "Why do entitlements go unclaimed?",
+   "a": "Nothing is awarded automatically; everything is claimed, and the systems are hostile. A free entitlement calculator is the starting point."
   }
  ],
  "passages/moving-out": [
@@ -1295,6 +2387,26 @@
   {
    "q": "If a move falls through and you risk homelessness, what do you do first?",
    "a": "Contact the council's housing team immediately — they have legal prevention duties — and get free advice. Early contact keeps options open."
+  },
+  {
+   "q": "What is routinely missing from a move-in budget?",
+   "a": "The furniture and kitchen kit, utility and broadband set-up, contents insurance, local tax, and a buffer for the weeks before first pay."
+  },
+  {
+   "q": "Name four things to check at a viewing that people forget.",
+   "a": "Damp and mould behind furniture, water pressure and hot water, whether the heating actually switches on, and the meter type."
+  },
+  {
+   "q": "Why is a prepayment meter worth asking about before signing?",
+   "a": "It is usually more expensive per unit and makes self-disconnection easy. A change to a credit meter can often be requested."
+  },
+  {
+   "q": "What should you do on the actual first day?",
+   "a": "Photograph and video everything dated, including damage and meter readings; set up utilities in your name; find the stopcock, fuse box and gas valve; test the alarms."
+  },
+  {
+   "q": "What should housemates agree in writing in week one?",
+   "a": "Bills, cleaning, guests, noise, and what happens if someone leaves — while everyone is still being nice about it."
   }
  ],
  "passages/starting-work": [
@@ -1317,6 +2429,26 @@
   {
    "q": "When are boundaries easiest to set?",
    "a": "Day one. Consistent hours and honest capacity from the start beat renegotiating in month six."
+  },
+  {
+   "q": "What is being assessed in the first ninety days?",
+   "a": "Whether you are reliable, honest and easy to help — not whether you are already good."
+  },
+  {
+   "q": "How should you ask questions without looking incapable?",
+   "a": "Batch them, ask several at once, and show what you already tried. Never guess on anything affecting safety, money or a customer."
+  },
+  {
+   "q": "What is the right response to a significant mistake?",
+   "a": "Report it immediately with what happened, the impact and your proposed fix. Concealment is the fastest way to damage a new reputation."
+  },
+  {
+   "q": "You are overloaded. What is the competent way to say so?",
+   "a": "In writing with specifics and a proposal: 'I have A, B and C due Friday and capacity for two — which should slip?'"
+  },
+  {
+   "q": "Why start a done-log in week one?",
+   "a": "It is the evidence base for every review, pay conversation and application afterwards, and nobody reconstructs it accurately later."
   }
  ],
  "passages/becoming-a-parent": [
@@ -1339,6 +2471,22 @@
   {
    "q": "Which symptoms after birth are a medical emergency?",
    "a": "Sudden confusion, hallucinations or grandiosity — possible postpartum psychosis — and any thoughts of harming yourself or the baby."
+  },
+  {
+   "q": "What single decision does most for surviving the first year?",
+   "a": "An agreed night plan — who takes which wake, with each parent getting a protected sleep block. Sleeping in shifts beats both being half-awake."
+  },
+  {
+   "q": "Is it abnormal not to feel an immediate rush of love?",
+   "a": "No, and it is common enough that not knowing causes real distress. Bonding is often gradual, built by ordinary responsiveness repeated."
+  },
+  {
+   "q": "What matters more than the breast-or-bottle decision?",
+   "a": "Skilled early support with feeding, and the absence of guilt. Most feeding problems are solvable with hands-on help and unsolvable with willpower."
+  },
+  {
+   "q": "You feel angry with the baby. What do you do?",
+   "a": "Put the baby down somewhere safe, leave the room, call someone. Never shake a baby. It is common, and acting on it is protective."
   }
  ],
  "passages/caring-for-someone": [
@@ -1361,6 +2509,22 @@
   {
    "q": "Why is respite part of the care plan rather than an indulgence?",
    "a": "Because carer breakdown is the usual failure mode, and it harms the person cared for too."
+  },
+  {
+   "q": "What are the two separate assessments?",
+   "a": "A needs assessment for the person cared for, and a carer's assessment of your own needs. Request both, in writing, and follow up."
+  },
+  {
+   "q": "Why does power of attorney have to be arranged early?",
+   "a": "It can only be made while the person has capacity. Afterwards it becomes a slow, expensive court process."
+  },
+  {
+   "q": "Why is respite part of the care rather than a luxury?",
+   "a": "Carer breakdown is the commonest reason an arrangement ends, which harms the person cared for too."
+  },
+  {
+   "q": "A hospital wants to discharge someone into care you cannot provide. What do you say?",
+   "a": "That you are unable to provide it, in writing, naming what you cannot do, and ask for the discharge assessment."
   }
  ],
  "passages/ageing-and-the-end": [
@@ -1383,6 +2547,22 @@
   {
    "q": "Which two correctable conditions are strongly associated with isolation and decline?",
    "a": "Hearing and sight loss. Get tested, and use the aids."
+  },
+  {
+   "q": "What happens without a will?",
+   "a": "Statutory rules decide, and unmarried partners often receive nothing regardless of how long they lived together. It also costs more and takes longer."
+  },
+  {
+   "q": "Which two health interventions most protect independence in later life?",
+   "a": "Strength and balance training, and correcting hearing and sight loss — both strongly linked to isolation and decline when ignored."
+  },
+  {
+   "q": "Is palliative care the same as giving up?",
+   "a": "No. It treats symptoms alongside active treatment, and in some conditions is associated with living longer as well as better."
+  },
+  {
+   "q": "Why get advice before gifting money or transferring property?",
+   "a": "Deprivation of assets rules are strict and retrospective, and well-meaning family transfers frequently backfire."
   }
  ]
 }

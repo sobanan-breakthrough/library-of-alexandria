@@ -117,6 +117,27 @@ Some processing speed declines; the capacity to learn does not disappear, and yo
 
 **You keep forgetting the same thing.** Stop reviewing it the same way. Write the question on a card, space it further out each time you get it right, and put it back to the start when you get it wrong.
 
+## Say it like this
+
+
+**Asking someone to teach you properly**
+
+> "Rather than watching you do it, could I try it while you tell me where I am going wrong? I learn it far better that way."
+
+Requests feedback on your own attempt, which is the mechanism, instead of a demonstration you will forget.
+
+**Admitting you do not understand, without losing standing**
+
+> "I have followed up to [the specific point]. After that I have lost it. Could you go over that part again?"
+
+Naming exactly where comprehension stopped reads as attentive rather than lost, and it gets you a targeted answer.
+
+**Asking for the thing that makes practice work**
+
+> "Could you look at this and tell me the one thing you would change first?"
+
+A specific, bounded request for feedback, which people answer far more readily than "what do you think?"
+
 ## Go deeper
 
 - *Make It Stick*, Brown, Roediger & McDaniel — the readable summary of the research base.

@@ -131,6 +131,27 @@ Once. It is unpleasant and unusually informative, revealing filler words, pace a
 
 **You overran badly.** Cut to your final point and land it. Never speed up to fit everything in; the audience remembers the ending, not the material you skipped.
 
+## Say it like this
+
+
+**Opening so the room knows why it should listen**
+
+> "By the end of this you will know [the one thing]. It matters because [what changes for them]."
+
+Stake first, credentials never. Thirty seconds.
+
+**Answering something you do not know**
+
+> "I do not know. I will find out and come back to you by Friday."
+
+Strong in almost every professional setting, and infinitely better than an invention.
+
+**Handling a hostile question without escalating**
+
+> "That is a fair concern about [the legitimate part]. The figure is [X], and here is why. Happy to go into more detail afterwards."
+
+Acknowledge, answer, decline the second round.
+
 ## Go deeper
 
 - *Talk Like TED*, Carmine Gallo — patterns from the most-watched talks.

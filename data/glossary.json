@@ -33,6 +33,14 @@
    ]
   },
   {
+   "term": "Adenosine",
+   "definition": "The chemical that builds up the longer you are awake and creates sleep pressure. Caffeine blocks the signal without removing the tiredness.",
+   "hall": "body",
+   "modules": [
+    "body/sleep"
+   ]
+  },
+  {
    "term": "Advance decision",
    "definition": "A legally binding refusal of specific medical treatments, made in advance. Distinct from an advance statement of preferences, which guides but does not bind.",
    "hall": "passages",
@@ -46,6 +54,14 @@
    "hall": "money",
    "modules": [
     "money/scams-and-consumer-rights"
+   ]
+  },
+  {
+   "term": "Advance statement",
+   "definition": "A written record of your wishes and preferences for care, which guides decisions without legally binding them. Distinct from an advance decision, which does bind.",
+   "hall": "passages",
+   "modules": [
+    "passages/ageing-and-the-end"
    ]
   },
   {
@@ -248,6 +264,14 @@
    ]
   },
   {
+   "term": "Bids for attention",
+   "definition": "The small daily moments when a partner seeks connection — a comment, a look. Whether you turn towards them is among the best-studied predictors of a relationship lasting.",
+   "hall": "people",
+   "modules": [
+    "people/love-and-partnership"
+   ]
+  },
+  {
    "term": "Bleeding a radiator",
    "definition": "Releasing trapped air so hot water can fill the whole radiator. The tell is cold at the top, warm at the bottom.",
    "hall": "home",
@@ -274,6 +298,14 @@
   {
    "term": "Breathing space",
    "definition": "A statutory pause on interest, fees and enforcement while you get debt advice. Available in several jurisdictions; you have to ask for it.",
+   "hall": "money",
+   "modules": [
+    "money/debt-and-credit"
+   ]
+  },
+  {
+   "term": "Breathing space (statutory)",
+   "definition": "A legal moratorium pausing interest, fees and enforcement while you get debt advice — 60 days in England and Wales, longer during mental health crisis treatment.",
    "hall": "money",
    "modules": [
     "money/debt-and-credit"
@@ -429,6 +461,22 @@
    ]
   },
   {
+   "term": "Companionate love",
+   "definition": "The durable, built form of love that follows the time-limited early passionate phase. Maintained by attention rather than felt automatically.",
+   "hall": "people",
+   "modules": [
+    "people/love-and-partnership"
+   ]
+  },
+  {
+   "term": "Complicity spectrum",
+   "definition": "Doing, enabling, benefiting from, and failing to prevent are morally different — and none of them is nothing.",
+   "hall": "meaning",
+   "modules": [
+    "meaning/ethics-in-practice"
+   ]
+  },
+  {
    "term": "Compost",
    "definition": "Green nitrogen waste plus brown carbon waste, plus air and moisture, turning household waste into soil fertility for free.",
    "hall": "earth",
@@ -529,6 +577,14 @@
    ]
   },
   {
+   "term": "Continuing bonds",
+   "definition": "Maintaining an ongoing relationship with someone who has died. Normal and healthy, contrary to the idea that grief should end in closure.",
+   "hall": "meaning",
+   "modules": [
+    "meaning/grief-and-loss"
+   ]
+  },
+  {
    "term": "Continuity of care",
    "definition": "Seeing the same clinician over time, which measurably improves outcomes for chronic conditions. Worth waiting for.",
    "hall": "body",
@@ -582,6 +638,14 @@
    "hall": "earth",
    "modules": [
     "earth/growing-food"
+   ]
+  },
+  {
+   "term": "Crux",
+   "definition": "The specific fact that would change someone's mind. If neither side can name one, the disagreement is about values, not evidence.",
+   "hall": "mind",
+   "modules": [
+    "mind/thinking-clearly"
    ]
   },
   {
@@ -774,6 +838,14 @@
    ]
   },
   {
+   "term": "Emergency control valve",
+   "definition": "The gas shut-off at your meter. One of three shut-offs — with the water stopcock and the consumer unit — worth locating before you need them.",
+   "hall": "home",
+   "modules": [
+    "home/repairs-and-maintenance"
+   ]
+  },
+  {
    "term": "Emergency fund",
    "definition": "Cash set aside purely to absorb shocks. One month of essential costs stops most small emergencies becoming debt; three to six months is the target.",
    "hall": "money",
@@ -906,6 +978,15 @@
    ]
   },
   {
+   "term": "Forced-choice budget",
+   "definition": "Budgeting from your lowest recent month rather than the average, with everything above it going to a buffer. The core technique for variable income.",
+   "hall": "money",
+   "modules": [
+    "money/budgeting-and-cashflow",
+    "work/self-employment"
+   ]
+  },
+  {
    "term": "Freedom of information request",
    "definition": "A statutory right to ask a public body for the documents it holds. Free, under-used, and the fastest way to find out who actually decided something.",
    "hall": "civic",
@@ -938,6 +1019,14 @@
    "modules": [
     "home/housing-and-renting",
     "home/repairs-and-maintenance"
+   ]
+  },
+  {
+   "term": "Good Samaritan protection",
+   "definition": "Legal protection, in some form in most jurisdictions, for a bystander who acts reasonably and in good faith in an emergency.",
+   "hall": "body",
+   "modules": [
+    "body/first-aid-and-emergencies"
    ]
   },
   {
@@ -1158,6 +1247,15 @@
    ]
   },
   {
+   "term": "Joint and several liability",
+   "definition": "On a joint tenancy, each tenant is liable for the whole rent, not just their share. Why a housemate who leaves owing money becomes your problem.",
+   "hall": "home",
+   "modules": [
+    "home/housing-and-renting",
+    "passages/moving-out"
+   ]
+  },
+  {
    "term": "Joint tenancy",
    "definition": "One tenancy held by several people, each liable for the whole rent. If a housemate stops paying, the others owe it.",
    "hall": "home",
@@ -1232,6 +1330,15 @@
    ]
   },
   {
+   "term": "Letter before action",
+   "definition": "A formal final written notice setting out your claim and a deadline before starting court proceedings. Most disputes settle at this stage.",
+   "hall": "civic",
+   "modules": [
+    "civic/rights-and-the-law",
+    "money/scams-and-consumer-rights"
+   ]
+  },
+  {
    "term": "Letter of wishes",
    "definition": "A non-binding note covering funeral, organ donation, digital accounts, who to tell and where everything is. Not legally required, and enormously kind.",
    "hall": "passages",
@@ -1254,6 +1361,14 @@
    "modules": [
     "home/admin-and-paperwork",
     "passages/ageing-and-the-end"
+   ]
+  },
+  {
+   "term": "Lifestyling",
+   "definition": "A pension default that automatically shifts from shares to bonds as you approach a set retirement date. Worth checking it matches when you actually intend to stop.",
+   "hall": "money",
+   "modules": [
+    "money/saving-and-investing"
    ]
   },
   {
@@ -1421,6 +1536,15 @@
    ]
   },
   {
+   "term": "Number needed to treat",
+   "definition": "How many people must receive a treatment for one to benefit. Often far larger than headlines imply, and the honest way to present a benefit.",
+   "hall": "systems",
+   "modules": [
+    "systems/science-and-evidence",
+    "systems/numbers-and-statistics"
+   ]
+  },
+  {
    "term": "Offsetting",
    "definition": "Paying for emissions reductions elsewhere to counterbalance your own. Quality varies enormously and many schemes do not deliver; not a substitute for reduction.",
    "hall": "earth",
@@ -1536,6 +1660,14 @@
    ]
   },
   {
+   "term": "Perpetual conflict",
+   "definition": "A disagreement rooted in a real difference of temperament or values, which is managed rather than solved. Trying to win one is what makes it corrosive.",
+   "hall": "people",
+   "modules": [
+    "people/conflict-and-repair"
+   ]
+  },
+  {
    "term": "Perpetual problem",
    "definition": "A disagreement that will never be solved and must instead be managed with humour and respect. Most long-term conflicts are these.",
    "hall": "people",
@@ -1601,6 +1733,14 @@
    "modules": [
     "mind/thinking-clearly",
     "systems/systems-thinking"
+   ]
+  },
+  {
+   "term": "Pre-registration",
+   "definition": "Publishing your analysis plan before collecting data, so you cannot quietly pick the result that worked. The main defence against p-hacking.",
+   "hall": "systems",
+   "modules": [
+    "systems/science-and-evidence"
    ]
   },
   {
@@ -1907,6 +2047,14 @@
    ]
   },
   {
+   "term": "Roving tabindex",
+   "definition": "An accessibility pattern where only one control in a group is in the tab order and arrow keys move between them. Used by this site's preference groups.",
+   "hall": "systems",
+   "modules": [
+    "systems/how-computers-work"
+   ]
+  },
+  {
    "term": "Rule of 70",
    "definition": "Divide 70 by a growth rate to get the approximate doubling time. The fastest way to feel what compounding does.",
    "hall": "systems",
@@ -1921,6 +2069,14 @@
    "hall": "mind",
    "modules": [
     "mind/emotions-and-regulation"
+   ]
+  },
+  {
+   "term": "Safe account scam",
+   "definition": "Someone posing as your bank asking you to move money 'for safety'. No bank ever asks this, and saying so aloud in advance is the defence.",
+   "hall": "money",
+   "modules": [
+    "money/scams-and-consumer-rights"
    ]
   },
   {
@@ -2330,6 +2486,14 @@
    ]
   },
   {
+   "term": "Turning towards",
+   "definition": "Responding to a partner's small bid for attention rather than ignoring or dismissing it. The most consequential ordinary habit in a relationship.",
+   "hall": "people",
+   "modules": [
+    "people/love-and-partnership"
+   ]
+  },
+  {
    "term": "Two-factor authentication",
    "definition": "A second proof of identity beyond your password, usually an app code or hardware key. Removes most realistic account compromise. Never read a code to anyone.",
    "hall": "civic",
@@ -2407,6 +2571,15 @@
    ]
   },
   {
+   "term": "Wind chill",
+   "definition": "The heat loss caused by wind, which is why hypothermia happens well above freezing once you are also wet.",
+   "hall": "earth",
+   "modules": [
+    "earth/wilderness-basics",
+    "earth/weather-and-navigation"
+   ]
+  },
+  {
    "term": "Winnable ask",
    "definition": "A specific, attributable demand a named person has the power to grant. Campaigns without one become general grievance.",
    "hall": "civic",
@@ -2420,6 +2593,14 @@
    "hall": "passages",
    "modules": [
     "passages/caring-for-someone"
+   ]
+  },
+  {
+   "term": "Zero-based budgeting",
+   "definition": "Giving every pound a job until nothing is unallocated. Detailed and effective for people who like detail; overkill for those who do not.",
+   "hall": "money",
+   "modules": [
+    "money/budgeting-and-cashflow"
    ]
   },
   {

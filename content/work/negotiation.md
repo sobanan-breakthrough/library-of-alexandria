@@ -129,6 +129,27 @@ Substantially. Where pay is collectively bargained, the negotiation happens at t
 
 **You made a threat you cannot carry out.** If it is called, back down cleanly and early rather than escalating: "I overstated that. I would like to keep working on this." Then rebuild the alternative before you negotiate again.
 
+## Say it like this
+
+
+**Asking for a rise, in one paragraph**
+
+> "Over the last year I [specific achievements with numbers]. Market rate for this scope is £A to £B, based on [source]. I am asking for £B. How can we get there?"
+
+Evidence, number, question. Then stop talking.
+
+**When they say there is no budget**
+
+> "I understand. What would need to be true for this to happen, and when is the next point at which it could? Could we agree the criteria now and a date to review?"
+
+Converts a refusal into a dated commitment, which is a real outcome.
+
+**Buying yourself time on an offer**
+
+> "Thank you, I am pleased. Could I come back to you tomorrow once I have read the written terms?"
+
+Always acceptable, and it prevents the accept-in-the-moment that people regret.
+
 ## Go deeper
 
 - *Getting to Yes*, Fisher & Ury — the foundational text on interest-based negotiation.

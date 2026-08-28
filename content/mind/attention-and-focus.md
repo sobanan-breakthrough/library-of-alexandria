@@ -116,6 +116,27 @@ That pattern — interest-driven rather than importance-driven attention — is 
 
 **You have tried everything and it is getting worse.** Look at sleep first — attention is the first casualty of sleep debt — then at mood, then at whether something lifelong is going undiagnosed.
 
+## Say it like this
+
+
+**Protecting a block of focused time at work**
+
+> "I am blocking 9 to 10:30 for [task] and will be slow to reply in that window. If something is urgent, call me."
+
+Announcing it, offering an escape hatch, and being consistent is what makes it stick.
+
+**Declining an interruption without friction**
+
+> "Give me twenty minutes to finish this and I will come to you."
+
+Preserves the relationship and the thread, and most interruptions turn out not to need immediacy.
+
+**Asking for a change when the environment is the problem**
+
+> "I lose about an hour a day to interruptions at my desk. Could I work from the quiet room two mornings a week, or from home?"
+
+Quantified, specific, and framed as output rather than preference.
+
 ## Go deeper
 
 - *Deep Work*, Cal Newport — the case for and practice of undistracted work.

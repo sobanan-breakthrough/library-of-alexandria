@@ -128,6 +128,18 @@ The things that have been stable for decades: a text editor, a spreadsheet, a fi
 
 **You have inherited a mess of a workspace.** Clear one surface completely and keep it clear. Order propagates outward from a single maintained space more reliably than from a weekend blitz.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **10 shortcuts** | For the software you use most. One of the highest-return twenty minutes of a working life. |
+| **Monthly** | Tool check: clean, sharpen, tighten, charge, replace what is broken. |
+| **Weekly use** | The threshold above which quality is worth paying for. |
+| **Every time** | Eye, ear and lung protection, including for the five-minute job — which is when injuries happen. |
+| **1 tool deeply** | Before adding another. Depth in one general-purpose tool beats shallow in ten. |
+| **A few times a week** | The repetition threshold at which automating is worth learning. |
+
 ## Go deeper
 
 - [iFixit](https://www.ifixit.com/) — repair and maintenance guides, free.

@@ -138,6 +138,17 @@ Signal, thank, exit: "I need to go and find X — it has been good to talk to yo
 
 **You keep having conversations that stay shallow.** Someone has to go first. One slightly more honest disclosure than the situation requires, offered without pressure, is usually reciprocated. If it is not, that is information too.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **2** | Ask a second question about their answer before you say anything about yourself. |
+| **3 seconds** | Wait after they stop. It feels far too long and is roughly normal. |
+| **1** | Ask permission once before advising: "do you want thoughts, or shall I just listen?" |
+| **Face down is not enough** | Presence of a phone within reach measurably reduces available attention. Out of sight. |
+| **1 a week** | One long conversation with no purpose. Depth needs unstructured time, which most adults have eliminated. |
+
 ## Go deeper
 
 - *You're Not Listening*, Kate Murphy — well-reported, immediately usable.

@@ -162,6 +162,27 @@ Where your water stopcock, consumer unit and gas valve are, and how to isolate e
 
 **A trader has taken a deposit and vanished.** Report to trading standards, dispute the payment with your card provider if you used one, and gather your written evidence. This is exactly why you never pay a large sum up front and why card beats transfer.
 
+## Say it like this
+
+
+**Getting a quote you can compare**
+
+> "Could you put the quote in writing, itemised for labour, materials and VAT, with a start date and what happens if you find something unexpected?"
+
+Three quotes for the same specified job is only meaningful if they are specified the same way.
+
+**Checking someone is who they say they are**
+
+> "Can I take your registration number and check it before we start? I do that with everyone."
+
+Normal, expected by legitimate trades, and the single easiest fraud check for gas and electrical work.
+
+**Reporting a repair to a landlord so it counts as evidence**
+
+> "I am reporting a repair. [What is wrong], first noticed [date]. Photographs attached. Please confirm receipt and let me know when it will be inspected."
+
+In writing, dated, with photographs, and asking for acknowledgement. Verbal reports are worth very little later.
+
 ## Go deeper
 
 - [iFixit](https://www.ifixit.com/) — free repair guides for appliances and electronics, with a right-to-repair mission.

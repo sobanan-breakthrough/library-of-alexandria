@@ -117,6 +117,27 @@ Both of yours, and possibly a medical one. Loud snoring with pauses in breathing
 
 **Everything is fine except you cannot get up.** Usually a clock problem, not a willpower problem. Anchor the wake time, get bright light within an hour, and let bedtime move earlier on its own. Two weeks of consistency does more than any alarm strategy.
 
+## Say it like this
+
+
+**Asking a doctor for the treatment guidelines actually recommend**
+
+> "I have had trouble sleeping for about [X] months. It is affecting [work / driving / mood]. I have read that CBT-I is the first-line treatment for long-term insomnia — is that available here, or can I self-refer?"
+
+Naming CBT-I changes the conversation, because it is what guidelines recommend ahead of sleeping tablets and is often available as a digital programme without a referral.
+
+**Raising a partner's snoring as a health issue rather than a complaint**
+
+> "You stop breathing for a few seconds sometimes, and you wake up tired even after a long night. That is worth getting checked — it is treatable and it is not really about the noise."
+
+Frames it as apnoea rather than an accusation, which is both accurate and far more likely to result in an appointment.
+
+**Protecting your sleep from other people**
+
+> "I go to bed at [time] on weeknights. I am not ignoring messages, I just will not see them until morning."
+
+Said once, plainly, it resets expectations without a negotiation each night.
+
 ## Go deeper
 
 - [NHS — Sleep and tiredness](https://www.nhs.uk/live-well/sleep-and-tiredness/) — free, plain-language, clinically reviewed.

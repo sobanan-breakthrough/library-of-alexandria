@@ -124,6 +124,18 @@ A little. Identity documents, wills, property deeds where they exist, and a prin
 
 **A letter is threatening enforcement.** Do not ignore it and do not panic-pay. Get free advice the same week — the threat is frequently overstated, and where it is not, early contact is what secures a payment plan. See [Debt & Credit](#/module/money/debt-and-credit).
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **20 minutes weekly** | Same day, same time. Open everything, decide, act or diarise. |
+| **6 years** | Tax records, payslips and annual statements. |
+| **2 weeks early** | Calendar reminders for renewals, expiry dates and appeal windows. |
+| **1 month ahead** | Diarise every auto-renewal, because existing-customer pricing is usually above market. |
+| **5 minutes** | The target for finding your passport, tenancy or last payslip. |
+| **2 people** | Both adults should know where the file is and how to get into it. |
+
 ## Go deeper
 
 - [Citizens Advice](https://www.citizensadvice.org.uk/) — free help with almost any official letter or process (UK).

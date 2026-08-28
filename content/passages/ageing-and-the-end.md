@@ -162,6 +162,27 @@ It needs planning: a care package, equipment, medication available in the home, 
 [Age UK](https://www.ageuk.org.uk/) on care, benefits and ageing. [Compassion in Dying](https://compassionindying.org.uk/) for free advance decision forms. [Marie Curie](https://www.mariecurie.org.uk/) and [Hospice UK](https://www.hospiceuk.org/) for end of life care and family support. [GOV.UK](https://www.gov.uk/power-of-attorney) to make an LPA directly.
 :::
 
+## Say it like this
+
+
+**Opening the conversation with a parent, without mentioning death**
+
+> "If you were ever unwell and I had to help, where would I find the insurance papers and who is your doctor? I would rather ask now than guess."
+
+Practical, low-threat, and it usually opens everything else. Most older people are waiting to be asked.
+
+**Asking about wishes once the door is open**
+
+> "If you got to a point where you could not tell anyone what you wanted, what would you want us to know? Is there anything you would definitely not want?"
+
+That is the substance of an advance statement, in the words people actually use.
+
+**Telling a clinician what matters**
+
+> "What matters most to them is [being at home / being comfortable / being able to talk]. Can we plan around that rather than around what is technically possible?"
+
+This sentence reliably changes the direction of a clinical conversation.
+
 ## Go deeper
 
 - *Being Mortal*, Atul Gawande — the essential book on medicine, ageing and what matters at the end.

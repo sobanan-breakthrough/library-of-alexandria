@@ -139,6 +139,27 @@ Ask the person to give explicit consent for information to be shared with you an
 
 **You are grieving someone still alive.** Anticipatory grief in degenerative illness is real and rarely acknowledged. Carer support groups understand it in a way most friends cannot. See [Grief & Loss](#/module/meaning/grief-and-loss).
 
+## Say it like this
+
+
+**Identifying yourself as a carer, which is what unlocks support**
+
+> "I am my [relation]'s unpaid carer. I would like a carer's assessment, and I would like to check they have had a needs assessment too."
+
+Using the word, and naming both assessments, is what changes the response.
+
+**Asking siblings for specific help**
+
+> "Here is what the week involves. I need someone to take [task] on [day], and I need us to agree how the costs are split. Can you take one of these?"
+
+A list and a named ask. Vague appeals produce vague responses.
+
+**Refusing an unsafe hospital discharge**
+
+> "I am not able to provide the care being assumed in this plan. Specifically I cannot [lift / be there overnight / manage medication]. Please record that and carry out a discharge assessment."
+
+"Unable" is the operative word, and putting it in writing is what triggers the process.
+
 ## Go deeper
 
 - [Carers UK](https://www.carersuk.org/) — rights, benefits, a free helpline, and local support.

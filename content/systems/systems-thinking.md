@@ -125,6 +125,17 @@ No. It is a way of being specific about *how* it is complicated: naming the stoc
 
 **A problem keeps coming back.** You are probably treating a symptom. Ask what capability has atrophied because the symptomatic fix keeps working, and whether dependence on the fix is now part of the system.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **10 minutes on paper** | Boxes for stocks, arrows for flows, a sign on each connection. Beats an hour of argument. |
+| **3×** | Ask "and then what?" three times. Second and third-order effects are where surprises live. |
+| **The delay** | Find it before judging an intervention. Most are abandoned in the trough before they work. |
+| **12 leverage points** | Meadows' ranking. The highest are the goal, the rules and the flow of information. |
+| **1 counter-metric** | Pair every target with something that catches the cheap way of hitting it. |
+
 ## Go deeper
 
 - *Thinking in Systems*, Donella Meadows — the definitive accessible introduction.

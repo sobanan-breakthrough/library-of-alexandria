@@ -153,6 +153,27 @@ Report disrepair in writing, escalate to environmental health, and check your no
 
 **You have been given notice.** A notice is not an eviction, and you have longer than it says. Get advice immediately, do not leave voluntarily before you have, and contact the council's housing team — leaving early can remove your right to help.
 
+## Say it like this
+
+
+**Asking a landlord or agent the questions that matter, before signing**
+
+> "Before I pay anything: which scheme will the deposit be protected in, what is the total move-in cost, what is the notice period on both sides, and can I see the gas safety certificate and EPC?"
+
+All reasonable, all things a compliant landlord has to hand. Reluctance is itself information.
+
+**Confirming the condition of the property in writing**
+
+> "Attached are dated photographs of every room taken today, including the existing damage in [rooms] and the meter readings. Please confirm these are agreed for the inventory."
+
+This one email decides most deposit disputes a year later.
+
+**Asking housemates for a written agreement without it being awkward**
+
+> "Can we write down the boring stuff now — bills, cleaning, guests, and what happens if someone moves out? Much easier to agree while we all still like each other."
+
+Naming the awkwardness is what makes it land.
+
 ## Go deeper
 
 - [Shelter — moving in checklist](https://england.shelter.org.uk/housing_advice) — free and thorough.

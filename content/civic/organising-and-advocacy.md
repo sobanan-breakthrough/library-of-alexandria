@@ -141,6 +141,18 @@ Know the law on protest, assembly and employment in your jurisdiction before you
 
 **You are the only one still doing it.** That is the point at which campaigns quietly end. Either recruit and delegate genuinely — including the parts you enjoy — or declare a stop, mark what was achieved, and rest. Neither is failure.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **1 named person** | Who can say yes. Without one you have a grievance, not a campaign. |
+| **1 sentence** | The ask. Specific, winnable, attributable. |
+| **20 one-to-ones** | Before any public launch. Ask what bothers them and what they would do. |
+| **1 page** | Problem, target, ask, who is affected, assets, next three actions. |
+| **3 people** | Who could each run the next meeting without you. Below that it is founder-dependent. |
+| **1 job each** | Given at the first meeting. Involvement retains people better than agreement. |
+
 ## Go deeper
 
 - *Rules for Radicals*, Saul Alinsky — the foundational text on tactics and power.

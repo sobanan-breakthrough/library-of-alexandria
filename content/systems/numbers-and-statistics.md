@@ -129,6 +129,18 @@ The median and the spread. Mean income, mean house price and mean waiting time a
 
 **You have realised a decision you made was based on a misread number.** Change it. The sunk cost of a bad decision is not a reason to continue, and revisiting is the whole point of getting better at this.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **"Out of 1,000"** | Convert every risk to this format. Almost all confusion dissolves. |
+| **70 ÷ growth rate** | Rough doubling time. 7% growth doubles in about a decade. |
+| **Factor of 10** | The accuracy an order-of-magnitude estimate needs to be useful. |
+| **3 questions** | Out of what, compared to what, who collected it? |
+| **Median + spread** | Ask for both. "Average" without a definition is a warning sign. |
+| **Zero baseline** | Redraw any chart with one and see what survives. |
+
 ## Go deeper
 
 - *The Art of Statistics*, David Spiegelhalter — the best general-audience book on this, by a statistician who cares about public understanding.

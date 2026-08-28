@@ -151,6 +151,18 @@ Use it to explain, to generate practice questions, to check your reasoning after
 
 **You have started outsourcing thinking you need to keep.** Notice the skills you no longer practise. Deliberately do some work unaided — writing, arithmetic, first drafts — to keep the capability you are relying on to check the output.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **Every consequential claim** | Verify in a primary source. Fabricated citations arrive in perfect format. |
+| **Training cut-off** | Unless a system is retrieving live sources, it does not know what happened after it. |
+| **0** | Reliability of AI-detection scores as evidence, particularly against non-native English writers. |
+| **Redact first** | Never paste personal, medical, credential or confidential data into a consumer tool. |
+| **2 lists** | Three things it is genuinely good at, three where it reliably fails. Test both yourself. |
+| **You remain accountable** | For anything sent to a customer, regulator, court or patient. |
+
 ## Go deeper
 
 - [Elements of AI](https://www.elementsofai.com/) — free, non-technical, from the University of Helsinki.

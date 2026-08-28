@@ -145,6 +145,18 @@ Decide the terms before the visit — how long, where you sleep, which topics ar
 Escalating pressure, following, threats, sharing images without consent, or any sexual contact without consent are crimes in most jurisdictions. UK: Rape Crisis **0808 500 2222**; National Domestic Abuse Helpline **0808 2000 247**. Elsewhere: [Find a Helpline](https://findahelpline.com/). Support does not require you to report.
 :::
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **"I can't do that."** | Four words. No explanation required, because explanation invites negotiation. |
+| **1 consequence** | A boundary needs one you will actually enforce. Enforcing it once is what makes it real. |
+| **5 properties of consent** | Freely given, informed, specific, current, reversible. |
+| **0** | Times prior consent counts as present consent. |
+| **1 sentence** | "Let me check and come back to you" — the line that prevents most regretted yeses. |
+| **0808 500 2222** | Rape Crisis England & Wales, if a no was not respected. |
+
 ## Go deeper
 
 - *Set Boundaries, Find Peace*, Nedra Glover Tawwab — practical scripts.

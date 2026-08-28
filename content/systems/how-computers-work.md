@@ -138,6 +138,18 @@ The processor does the work, RAM is the desk you work on (fast, wiped when the p
 
 **You have lost data.** Stop writing to the device immediately — continued use is what makes recovery impossible. Then consider whether the copy you need exists elsewhere. Then set up the backup you did not have.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **6 commands** | ls, cd, cp, mv, rm, grep — plus man. That set unlocks the terminal. |
+| **7 causes** | No power, no connection, out of space, out of memory, wrong permissions, wrong version, something cached. Check in that order. |
+| **1 change at a time** | The whole of debugging. Changing five things means learning nothing. |
+| **RAM vs disk** | Volatile working space versus persistent storage. "Out of memory" and "disk full" are different problems. |
+| **20 lines** | Enough code to do something you actually want, which is the point at which the loop clicks. |
+| **The padlock** | Means encrypted in transit. Says nothing about whether the site is honest. |
+
 ## Go deeper
 
 - *Code*, Charles Petzold — from switches to computers, brilliantly, with no prerequisites.

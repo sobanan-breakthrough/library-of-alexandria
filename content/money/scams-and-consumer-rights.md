@@ -136,6 +136,39 @@ Practical friction beats warnings: a family safe word for money requests, call-b
 
 Consumer rights vary in the details and are usually stronger than people realise. Find out for your jurisdiction: the period in which you can reject faulty goods outright, the cooling-off period for distance and doorstep sales, whether the retailer or manufacturer carries the duty, the small claims limit and fee, the relevant ombudsman for banking, energy, telecoms and insurance, and the reimbursement rules for transfer fraud. UK: [Citizens Advice consumer service](https://www.citizensadvice.org.uk/consumer/), Action Fraud on **0300 123 2040**. EU: national consumer centres and the European Consumer Centre network. US: the FTC at reportfraud.ftc.gov, plus state attorney general offices.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **0** | The number of legitimate organisations that will ask you to move money to a "safe account" or read out a 2FA code. |
+| **Immediately** | Speed of reporting to your bank materially affects whether money is recovered. |
+| **30 days** | A common short-term window to reject faulty goods outright rather than accept a repair. |
+| **14 days** | A typical cooling-off period for distance and online purchases, no reason required. |
+| **6 years** | The usual limitation period for many consumer contract claims. |
+| **Retailer, not maker** | The party legally responsible for a faulty item, whatever the warranty says. |
+
+## Say it like this
+
+
+**Ending a suspicious call, whatever they claim to be**
+
+> "I am going to hang up and call you back on the number I have for you."
+
+Rehearse it aloud until it is automatic. No legitimate organisation will object, and any pressure not to is the tell.
+
+**A written complaint that gets acted on**
+
+> "On [date] I bought [item] from you for £[amount]. It [fault] on [date]. Under the Consumer Rights Act 2015 goods must be of satisfactory quality. I am requesting [a refund / a replacement]. Please respond within 14 days, after which I will refer this to [ombudsman] and consider a small claim."
+
+Facts, date, legal basis, remedy, deadline, next step. Most disputes settle at this letter.
+
+**Refusing pressure at the door or on the phone**
+
+> "I do not buy anything at the door and I do not make decisions on calls. Please take me off your list."
+
+Then close the conversation. You owe no explanation.
+
 ## Go deeper
 
 - [Citizens Advice — consumer rights](https://www.citizensadvice.org.uk/consumer/) — including template complaint letters.

@@ -132,6 +132,22 @@ Contact them early, before the deadline. Payment plans are routine and are far e
 
 Everything numerical in this module is UK-specific and dated; the *structure* is near-universal. Find, for your country: the tax authority's own website, how your identifier works, whether employers withhold at source or you file yourself, the thresholds and rates, whether social insurance contributions build entitlement you should check for gaps, and what free advice exists for low incomes. Treat commercial tax-refund websites with suspicion — many charge a large percentage of a refund you could claim free in twenty minutes.
 
+## Numbers worth knowing
+
+
+::: note Jurisdiction
+Figures are UK, 2026, and change every April. Use them to know what to look for, then check your own country's tax authority.
+:::
+
+| Figure | Why it matters |
+| --- | --- |
+| **6 years** | How long to keep payslips, annual statements and tax records. |
+| **Every April** | Thresholds, rates and minimum wage change. A code that was right in March may not be in May. |
+| **Marginal, not total** | Higher rates apply only to income above each threshold — which is why a pay rise almost never leaves you worse off. |
+| **Employer match** | Frequently the highest-return line on the payslip. Opting out to gain a little net pay is usually a large long-term loss. |
+| **4 years** | A common window for reclaiming overpaid tax retrospectively. Nobody claims it for you. |
+| **State pension record** | Check for gaps in contribution years; they are usually fillable, and only within a limited window. |
+
 ## Go deeper
 
 - [GOV.UK — income tax and payslips](https://www.gov.uk/browse/tax) — official, free, includes tax code checkers.

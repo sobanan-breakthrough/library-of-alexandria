@@ -148,6 +148,39 @@ This is a crime in a growing number of jurisdictions and there is specialist hel
 Where a partner, ex or family member has access to your devices or accounts, standard security advice can increase your danger — changing a password can alert them. Get specialist help first: [Refuge tech safety](https://refugetechsafety.org/), or a domestic abuse service. UK: **0808 2000 247**.
 :::
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **1 passphrase** | The only one you memorise. Everything else lives in the manager. |
+| **3-2-1** | Three copies, two media, one off-site — and test a restore, or it is not a backup. |
+| **Email first** | It is the reset route for every other account. Secure it hardest. |
+| **0** | Times to read a 2FA code to anyone, for any reason. |
+| **Paper** | Where recovery codes belong — not in the same manager or the same phone. |
+| **App > SMS** | Phone numbers can be hijacked by SIM swapping. |
+
+## Say it like this
+
+
+**When someone asks for a code, whoever they claim to be**
+
+> "I never read out codes. I am going to hang up and contact you through the app."
+
+No legitimate organisation asks. Rehearsed lines survive panic, which is the point.
+
+**Asking an organisation what they hold on you**
+
+> "This is a subject access request. Please provide all personal data you hold about me, in a portable format, within the statutory period."
+
+Free in many jurisdictions, no reason required, and it frequently reveals more than expected.
+
+**Raising security with a relative without shaming them**
+
+> "I am setting up a family safe word for anything involving money — I want it as much as you do, because these calls are very good now."
+
+Frames it as a shared system rather than a competence judgement, which is what stops people hiding a scam later.
+
 ## Go deeper
 
 - [Surveillance Self-Defense (EFF)](https://ssd.eff.org/) — free, excellent, organised by threat model.

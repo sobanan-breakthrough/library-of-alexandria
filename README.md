@@ -9,14 +9,19 @@ teach from.
 
 | | |
 | --- | --- |
-| **12** halls | **63** modules · ~**74,000** words · ~**58 hours** |
+| **12** halls | **63** modules · **124,000** words of prose |
 | **8** pathways | ordered for triage, not tidiness |
-| **294** glossary terms | linked to the modules that use them, and underlined in the text |
-| **315** self-check questions | five per module, retrieval-practice style |
+| **316** glossary terms | linked to the modules that use them, and underlined in the text |
+| **610** self-check questions | ~10 per module, retrieval-practice style |
 | **26** templates | the actual words: letters, scripts, forms |
 | **16** checklists | 211 tickable, printable items |
 | **165** catalogued sources | 105 of them free |
 | **12** emergency situations | what to do in the first minutes, works offline |
+| **164,000** words in total | prose plus every reference layer |
+
+Accessibility: **WCAG 2.2 AA**, verified across every route with a purpose-built
+audit harness — zero findings over ~5,000 checked text nodes, and 0 of 256
+colour pairs below threshold in all four themes.
 
 - 📖 **[Browse the whole curriculum](CURRICULUM.md)**
 - 🌐 **Live site: <https://sobanan-breakthrough.github.io/library-of-alexandria/>**
@@ -63,10 +68,16 @@ to look:
 - **Core knowledge** — bolded claims in plain language, with numbers where they exist
 - **Practices** — imperative, doable this week, with no money
 - **Common traps** and **Signals you have it**
-- most modules also carry a **worked example**, a **numbers worth knowing** panel, or
+- **Common questions** — six to eight, written as the questions people actually
+  arrive with rather than the ones that are tidy to answer
+- **Myths worth killing** — false beliefs, including several that popular books and
+  well-meaning advice get wrong
+- **When it goes wrong** — failure modes with a route out; or **Where this differs by
+  country** for the law-, money- and benefits-heavy modules
+- most modules also carry a **worked example**, a **numbers worth knowing** table, or
   **word-for-word scripts** — and a tickable checklist
 - **Go deeper** — free, public sources first
-- five **self-check questions**, because retrieval is what makes knowledge stick
+- around ten **self-check questions**, because retrieval is what makes knowledge stick
 
 Anything jurisdiction-specific is marked with a country and a year. Anywhere a reader
 could come to harm carries a `::: safety` callout with a named service and a number.

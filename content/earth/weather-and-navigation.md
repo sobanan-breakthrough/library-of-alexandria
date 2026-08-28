@@ -143,6 +143,18 @@ High wispy cirrus often precedes a front by a day. Cloud thickening and lowering
 
 **It is getting dark and you are not down.** Head torch on before you need it, shorten the route to the fastest safe descent, and tell someone. Continuing in the dark on a route you cannot navigate is how a long day becomes a rescue.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **1:25,000** | Standard walking map scale — 4 cm to the kilometre. |
+| **4 km/h + 1 min per 10 m** | Naismith's rule. Then add for descent, wind, weight and group size. |
+| **Under 30 seconds** | Flash to thunder means the storm is close. Get off ridges, away from water and lone trees. |
+| **4 forecast numbers** | Wind and gusts, cloud base, freezing level, precipitation timing. |
+| **Your pace count** | Steps per 100 m, on flat and on slope. Measure it once. |
+| **Head torch** | Everything is manageable in daylight and serious in the dark. |
+
 ## Go deeper
 
 - [Met Office — learn about weather](https://www.metoffice.gov.uk/weather/learn-about) — free, authoritative, with mountain and marine forecasts.

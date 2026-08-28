@@ -159,6 +159,18 @@ Yes. A short, gracious note asking for one piece of specific feedback gets a rep
 
 **You accepted verbally and the written terms are worse.** The written terms are what count. Raise the discrepancy in writing, immediately and factually, before you resign anything.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **2 pages** | CV maximum; one for early career. Plain formatting, because parsers mangle tables and columns. |
+| **90 seconds** | "Tell me about yourself." Three beats, rehearsed, not a biography. |
+| **6 stories** | A success, a failure, a conflict, a leadership moment, a learning moment, a pressure moment. |
+| **3 questions** | Prepared, about the work: success at six months, what the team finds hardest, how decisions are made. |
+| **3 facts** | Research: what they do, a recent change, and the language they use about themselves. |
+| **24 hours** | Send a short thank-you referencing one specific thing discussed. |
+
 ## Go deeper
 
 - [National Careers Service — interviews](https://nationalcareers.service.gov.uk/careers-advice) — free templates and guidance (UK).

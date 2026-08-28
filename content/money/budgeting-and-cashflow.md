@@ -129,6 +129,27 @@ Usually a values disagreement wearing a numbers costume. Try: each of you writes
 
 The mechanics of cashflow are universal; the safety net is not. What to find out for where you live: whether there is a means-tested benefit you are not claiming, what help exists with energy costs, whether council or municipal tax has a reduction scheme, what free debt advice is available, and whether utilities are obliged to offer a payment plan before disconnection. In the UK, start with a free entitlement calculator, your council's support scheme, and [Citizens Advice](https://www.citizensadvice.org.uk/). Large sums go unclaimed every year, in every country, because the systems are hostile and nobody tells you.
 
+## Say it like this
+
+
+**Opening the money conversation with a partner, without it becoming a fight**
+
+> "I want us to know our numbers rather than guess. Could we spend twenty minutes on Sunday going through what comes in and what goes out? I am not accusing anyone of anything — I just do not want a bill to be a crisis."
+
+Name the purpose and pre-empt the defensiveness, because most money arguments are about feeling judged.
+
+**Asking a utility company for a payment plan**
+
+> "I want to keep paying and I cannot manage the current amount. Can we set up an affordable payment plan based on what I can actually pay? I would like to avoid arrears building up."
+
+Say you want to pay. Suppliers have hardship processes and are obliged to consider affordability before disconnection in many jurisdictions.
+
+**Telling someone you cannot afford something**
+
+> "That is outside what I can do this month. Could we do something cheaper, or another time?"
+
+No detail required. Offering an alternative keeps the relationship and closes the negotiation.
+
 ## Go deeper
 
 - [MoneyHelper](https://www.moneyhelper.org.uk/) — free, government-backed, includes a budget planner (UK).

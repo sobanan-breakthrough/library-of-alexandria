@@ -129,6 +129,18 @@ Longer than feels reasonable, and highly variable by sector. A rough planning as
 
 **You need any job now, not the right job.** Take the income and keep the search running underneath it at reduced intensity. Employment is easier to search from than unemployment, and a survival job is not a permanent identity.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **30 employers, not 300 adverts** | Target a list you can research and contact, rather than a feed you can only submit into. |
+| **20 conversations** | People who do your target job. Ask about the work, not for a job. Most say yes. |
+| **60–70%** | The share of a job spec most successful candidates actually meet. |
+| **1 follow-up** | A week later, brief and polite. It measurably raises response rates. |
+| **1–3 months** | A realistic active search for a professional role, longer at senior level or in a downturn. |
+| **Fixed hours** | Treat the search as a job with a hard stop. A search that eats every evening produces worse applications. |
+
 ## Go deeper
 
 - [National Careers Service](https://nationalcareers.service.gov.uk/) — free advice, skills assessment and job profiles (UK).

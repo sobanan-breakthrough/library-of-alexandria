@@ -138,6 +138,18 @@ Marginally for staples, considerably for herbs, salad and soft fruit — the thi
 
 **You have a glut and it is going to waste.** Sow small amounts every few weeks rather than everything at once. For this year: freeze, pickle, or give it away — a glut given to neighbours is how growing communities start.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **6 hours** | Direct sun for fruiting crops. Three to five for leaves, herbs and roots. |
+| **2 knuckles** | Push a finger in before watering. Dry means water thoroughly; damp means wait. |
+| **50:50** | Roughly equal greens and browns in a compost heap, kept damp and turned. |
+| **Last frost date** | The single most useful number for your area. Two weeks early loses crops. |
+| **Every few weeks** | Sow small successive amounts rather than everything at once. |
+| **1 pot** | Cut-and-come-again salad leaves. Weeks of harvest, near-guaranteed success. |
+
 ## Go deeper
 
 - [RHS — grow your own](https://www.rhs.org.uk/vegetables) — free, reliable, region-specific advice.

@@ -8,3 +8,15 @@ __pycache__/
 *.pyc
 .claude/
 node_modules/
+
+# CI workflows are held out of git because the token used to create this
+# repository lacks the `workflow` OAuth scope, so GitHub rejects any push that
+# creates .github/workflows/. The files are present on disk and unchanged.
+#
+# To restore CI:
+#   gh auth refresh -s workflow
+#   git add -f .github/workflows && git commit -m "Add CI workflows" && git push
+#   then delete these lines.
+#
+# GitHub Pages does not depend on them: it deploys from the main branch root.
+.github/workflows/

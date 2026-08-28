@@ -149,6 +149,27 @@ It varies by system and by product — insurance, phone contracts, healthcare re
 
 **You have no adult you can ask.** Then use the institutional ones, who are paid and obliged to help: Citizens Advice, a students' union adviser, a personal adviser if you are a care leaver, a GP, a librarian, a union rep. It is not the same as a parent and it is real help.
 
+## Say it like this
+
+
+**Asking for help from an institution when you have no adult to ask**
+
+> "I am 18 and I do not have family I can ask about this. I need help with [housing / money / a form]. What support is available and who should I speak to?"
+
+Adviser services, students' unions, GPs and councils are paid to answer this. Saying you have no one is relevant information, not an admission.
+
+**Declining to be a guarantor**
+
+> "I do not go guarantor for anyone. It is a rule, not a judgement about you."
+
+A stated blanket policy is much harder to argue with than a case-by-case refusal.
+
+**Asking an employer about your first payslip**
+
+> "Could you explain these deductions? I want to check my tax code is right and understand the pension contribution."
+
+Entirely normal, and it catches real errors that nobody else is checking for.
+
 ## Go deeper
 
 - [The Mix](https://www.themix.org.uk/) — free support and information for under-25s on everything in this module.

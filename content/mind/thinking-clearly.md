@@ -141,6 +141,18 @@ A large one. Scepticism is proportioning belief to evidence, which means sometim
 
 **You notice you only read things you agree with.** Add two credible sources that annoy you, and read them for the strongest point rather than the weakest. The goal is not balance for its own sake; it is knowing what the other case actually is.
 
+## Numbers worth knowing
+
+
+| Figure | Why it matters |
+| --- | --- |
+| **70%** | Say a number when you predict. Written-down confidence, checked later, is the fastest route to calibration. |
+| **3 months** | A sensible horizon for checking your own predictions. Long enough to be wrong, short enough to remember. |
+| **1 in 1,000** | Base rates decide most medical and screening questions before any test result does. |
+| **2** | Read at least two credible sources with different priors on any story you intend to have an opinion about. |
+| **24 hours** | The minimum wait before believing specifics about a breaking event. |
+| **1** | The number of times you need to publicly change your mind for the habit to become available to you. |
+
 ## Go deeper
 
 - *Thinking, Fast and Slow*, Daniel Kahneman — the canonical account (note that some individual studies have since been contested; the framework holds).
