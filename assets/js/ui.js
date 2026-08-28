@@ -238,6 +238,12 @@
 
   /* ---------------- preferences panel ---------------- */
 
+  function setPrefFromControl(el) {
+    var key = el.getAttribute('data-pref');
+    var val = el.getAttribute('data-value');
+    global.Store.setPref(key, key === 'theme' && val === 'system' ? null : val);
+  }
+
   function syncPrefsPanel() {
     var p = global.Store.prefs();
     // Each .seg is an ARIA radiogroup: exactly one radio is checked, and only
@@ -248,7 +254,10 @@
       buttons.forEach(function (b, i) {
         var key = b.getAttribute('data-pref');
         var val = b.getAttribute('data-value');
-        var current = p[key] == null ? '' : String(p[key]);
+        // theme = null means "follow the operating system"; the radio group
+        // needs a value for it, otherwise no radio is checked and the group is
+        // invalid ARIA as well as being an unreachable state for the user.
+        var current = p[key] == null ? (key === 'theme' ? 'system' : '') : String(p[key]);
         var on = current === val;
         b.setAttribute('aria-checked', on ? 'true' : 'false');
         b.removeAttribute('aria-pressed');
@@ -304,7 +313,7 @@
                    ? (i + 1) % buttons.length
                    : (i - 1 + buttons.length) % buttons.length;
         var target = buttons[next];
-        global.Store.setPref(target.getAttribute('data-pref'), target.getAttribute('data-value'));
+        setPrefFromControl(target);
         syncPrefsPanel();
         document.dispatchEvent(new CustomEvent('loa:prefs'));
         target.focus();
@@ -317,7 +326,7 @@
     panel.addEventListener('click', function (e) {
       var b = e.target.closest ? e.target.closest('.seg button') : null;
       if (b) {
-        global.Store.setPref(b.getAttribute('data-pref'), b.getAttribute('data-value'));
+        setPrefFromControl(b);
         syncPrefsPanel();
         document.dispatchEvent(new CustomEvent('loa:prefs'));
       }

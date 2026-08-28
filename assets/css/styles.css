@@ -828,3 +828,8 @@ input[type="checkbox"],input[type="radio"]{accent-color:var(--accent)}
 
 /* Recent searches sit at the top of an empty palette. */
 .pal-item .kind{white-space:nowrap}
+
+
+/* Five theme options need to wrap rather than squeeze. */
+.prefs .seg{flex-wrap:wrap}
+.prefs .seg button{flex:1 1 auto;min-width:5.5rem}
