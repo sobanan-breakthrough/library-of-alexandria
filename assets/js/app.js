@@ -269,6 +269,7 @@
     var done = window.Store.isDone(key);
     var marked = window.Store.isMarked(key);
     window.Store.setSeen('lastModule', key);
+    window.UI.setReadingContext(key, mod.minutes);
 
     var prereqs = (mod.prereqs || []).filter(function (k) { return D.byKey[k]; });
     var paths = window.Data.pathwaysFor(key);
@@ -302,7 +303,7 @@
 
           (mod.oneThing ? '<div class="onething"><span class="lab">Do one thing</span><p>' + esc(mod.oneThing) + '</p></div>' : '') +
 
-          '<div class="prose" id="prose"><p class="spinner">Opening the module…</p></div>' +
+          '<div class="prose" id="prose">' + skeleton() + '</div>' +
           '<div id="afterProse"></div>' +
 
           '<nav class="mod-nav" aria-label="Module navigation">' +
@@ -353,20 +354,75 @@
       if (query && query.h) {
         var target = document.getElementById(query.h);
         if (target) setTimeout(function () { target.scrollIntoView({ block: 'start' }); }, 60);
+      } else {
+        // Offer to resume rather than jumping: an unrequested scroll is
+        // disorienting, and it would fight a deep link to a heading.
+        var saved = window.Store.positions.get(key);
+        if (saved > 300) {
+          var head = $('.mod-head');
+          if (head) {
+            var bar = document.createElement('p');
+            bar.className = 'resume';
+            bar.innerHTML = '<button type="button" class="btn btn-quiet" id="resumeBtn">' +
+              'Resume where you left off</button>' +
+              '<span class="resume-note">about ' +
+              Math.max(1, Math.round(mod.minutes * (saved / Math.max(1, document.documentElement.scrollHeight - window.innerHeight)))) +
+              ' min in</span>';
+            head.appendChild(bar);
+            $('#resumeBtn').addEventListener('click', function () {
+              var reduce = window.Store.prefs().motion ||
+                (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+              window.scrollTo({ top: saved, behavior: reduce ? 'auto' : 'smooth' });
+              bar.remove();
+            });
+          }
+        }
       }
     }).catch(function (err) {
-      $('#prose').innerHTML = loadFailure(err, 'content/' + key + '.md');
+      $('#prose').innerHTML = loadFailure(err, 'content/' + key + '.md', '#/module/' + key);
     });
   }
 
-  function loadFailure(err, what) {
-    return '<div class="callout safety"><b>Could not load ' + esc(what) + '</b>' +
-      '<p>' + esc(err.message) + '</p>' +
-      '<p>If you opened <code>index.html</code> straight from the file system, browsers block reading ' +
-      'the content files. Serve the folder over HTTP instead:</p>' +
-      '<pre><code>python3 -m http.server 8000</code></pre>' +
-      '<p>Then open <code>http://localhost:8000</code>. On GitHub Pages it works with no setup.</p></div>';
+  /* A shaped placeholder rather than a line of text: it holds the layout
+     steady so the page does not jump when the content arrives. */
+  function skeleton() {
+    var bars = [92, 100, 74, 0, 40, 96, 88, 100, 62, 0, 34, 90, 97, 70];
+    return '<div class="skeleton" aria-hidden="true">' + bars.map(function (w) {
+      return w ? '<span style="width:' + w + '%"></span>' : '<span class="gap"></span>';
+    }).join('') + '</div><p class="sr-only" role="status">Loading the module…</p>';
   }
+
+  function loadFailure(err, what, retryHref) {
+    var offline = (typeof navigator !== 'undefined' && navigator.onLine === false);
+    return '<div class="callout safety"><b>' +
+      (offline ? 'You appear to be offline' : 'Could not load ' + esc(what)) + '</b>' +
+      '<p>' + esc(err.message) + '</p>' +
+      (offline
+        ? '<p>Anything you have already opened is still available, and the ' +
+          '<a href="#/emergency">emergency directory</a> works with no connection.</p>'
+        : '<p>If you opened <code>index.html</code> straight from the file system, browsers block ' +
+          'reading the content files. Serve the folder over HTTP instead:</p>' +
+          '<pre><code>python3 -m http.server 8000</code></pre>' +
+          '<p>Then open <code>http://localhost:8000</code>. On GitHub Pages it works with no setup.</p>') +
+      '<p><button type="button" class="btn" data-retry="' + attr(retryHref || '') + '">Try again</button></p>' +
+      '</div>';
+  }
+
+  // One delegated handler covers every retry button, including the one shown
+  // when the curriculum itself failed to load.
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest ? e.target.closest('[data-retry]') : null;
+    if (!btn) return;
+    e.preventDefault();
+    var target = btn.getAttribute('data-retry');
+    if (target === 'reload') { location.reload(); return; }
+    btn.disabled = true;
+    btn.textContent = 'Trying…';
+    // Drop the cached failure so the fetch actually runs again.
+    var key = (target || '').replace('#/module/', '');
+    if (key && D.content) delete D.content[key];
+    if (location.hash === target) route(); else location.hash = target;
+  });
 
   /* ---------------- self-check ---------------- */
 
@@ -1228,6 +1284,12 @@
     else if (p[0] === 'reading') html = viewReading(q);
     else if (p[0] === 'emergency') html = viewEmergency();
     else if (p[0] === 'progress') html = viewProgress();
+    else if (p[0] === 'search') {
+      // A recent search reopens the palette pre-filled rather than rendering a
+      // separate results page, so there is only one search surface to learn.
+      html = viewHome();
+      setTimeout(function () { U.openPalette(query.q || ''); }, 0);
+    }
     else if (p[0] === 'about') html = viewAbout();
     else if (p[0] === 'tag' && p[1]) html = viewTag(p[1]);
     else if (p[0] === 'module' && p[1] && p[2]) {
@@ -1265,6 +1327,11 @@
     U.renderSidebar(activeKey, activeRoute);
     U.announce(titleFor());
     if (window.innerWidth <= 900 && U.closeSidebar) U.closeSidebar();
+    // Only non-module routes clear the reading context; viewModule has already
+    // set it by the time this runs.
+    if (!activeKey && window.UI && window.UI.setReadingContext) {
+      window.UI.setReadingContext(null, 0);
+    }
     window.scrollTo(0, 0);
   }
 
@@ -1314,7 +1381,7 @@
       route();
       registerServiceWorker();
     }).catch(function (err) {
-      main.innerHTML = '<h1>The library will not open</h1>' + loadFailure(err, 'data/curriculum.json');
+      main.innerHTML = '<h1>The library will not open</h1>' + loadFailure(err, 'data/curriculum.json', 'reload');
     });
   }
 

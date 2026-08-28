@@ -13,6 +13,8 @@
     tasks:    'loa.tasks.v1',      // { "hall/module": { "0": true } }
     known:    'loa.selfcheck.v1',  // { "hall/module": { "2": true } }
     prefs:    'loa.prefs.v1',      // reading preferences
+    posns:    'loa.positions.v1',  // { "hall/module": scrollY } reading positions
+    searches: 'loa.searches.v1',   // recent search queries, newest first
     seen:     'loa.seen.v1'        // { onboarded: true, lastModule: "..." }
   };
 
@@ -232,6 +234,49 @@
     } catch (e) { return false; }
   }
 
+  /* ---------------- reading position ----------------
+     Modules run past 2,000 words, so losing your place costs real time.
+     Kept to the 40 most recent so storage cannot creep, and positions near
+     the top are discarded rather than stored. */
+
+  var positions = {
+    get: function (key) {
+      var m = readObj(K.posns);
+      return typeof m[key] === 'number' ? m[key] : 0;
+    },
+    set: function (key, y) {
+      if (!key) return;
+      var m = readObj(K.posns);
+      if (y < 300) delete m[key];
+      else m[key] = Math.round(y);
+      var keys = Object.keys(m);
+      if (keys.length > 40) {
+        keys.slice(0, keys.length - 40).forEach(function (k) { delete m[k]; });
+      }
+      writeObj(K.posns, m);
+    },
+    clear: function () { writeObj(K.posns, {}); }
+  };
+
+  /* ---------------- recent searches ---------------- */
+
+  var searches = {
+    list: function () {
+      var raw = readObj(K.searches);
+      return Array.isArray(raw.q) ? raw.q : [];
+    },
+    add: function (query) {
+      var q = String(query || '').trim();
+      if (q.length < 2) return;
+      var list = searches.list().filter(function (x) {
+        return x.toLowerCase() !== q.toLowerCase();
+      });
+      list.unshift(q);
+      writeObj(K.searches, { q: list.slice(0, 8) });
+    },
+    clear: function () { writeObj(K.searches, { q: [] }); }
+  };
+
   global.Store = {
     keys: K,
     available: available,
@@ -243,6 +288,7 @@
     notes: notes, getNote: getNote, setNote: setNote,
     checks: checks, tasks: tasks, known: known,
     seen: seen, setSeen: setSeen,
+    positions: positions, searches: searches,
     exportAll: exportAll, importAll: importAll, clearAll: clearAll
   };
 })(window);

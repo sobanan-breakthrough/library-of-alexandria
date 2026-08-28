@@ -775,3 +775,56 @@ input[type="checkbox"],input[type="radio"]{accent-color:var(--accent)}
 
 /* Hall name on the progress page. */
 .hall-prog b a{display:inline-flex;align-items:center;min-height:24px}
+
+
+/* ---------------- reading affordances ---------------- */
+
+/* Loading skeleton. Holds the layout steady so the page does not jump when the
+   markdown arrives, which is the actual complaint behind "it feels slow". */
+.skeleton{display:flex;flex-direction:column;gap:.7rem;padding:var(--s4) 0}
+.skeleton span{
+  display:block;height:1em;border-radius:6px;
+  background:linear-gradient(90deg,var(--paper-3) 25%,var(--paper-4) 37%,var(--paper-3) 63%);
+  background-size:400% 100%;
+  animation:skeleton-shimmer 1.4s ease-in-out infinite;
+}
+.skeleton span.gap{background:none;animation:none;height:.6rem}
+@keyframes skeleton-shimmer{
+  0%{background-position:100% 0}
+  100%{background-position:0 0}
+}
+@media (prefers-reduced-motion: reduce){
+  .skeleton span{animation:none;background:var(--paper-3)}
+}
+:root[data-motion="reduce"] .skeleton span{animation:none;background:var(--paper-3)}
+
+/* Time remaining, pinned under the progress bar. Uses the module's own
+   estimate so it agrees with every other figure in the library. */
+.time-left{
+  position:fixed;top:calc(var(--topbar-h) + .5rem);right:clamp(1rem,4vw,2rem);
+  z-index:30;margin:0;padding:.25rem .6rem;border-radius:999px;
+  background:var(--paper-2);border:1px solid var(--line);
+  font-family:var(--sans);font-size:.74rem;color:var(--ink-3);
+  box-shadow:var(--shadow-1);pointer-events:none;
+}
+@media print{.time-left{display:none}}
+
+/* Back to top. Appears only once scrolling has gone far enough to need it. */
+.back-to-top{
+  position:fixed;bottom:1.25rem;right:1.25rem;z-index:35;
+  width:44px;height:44px;border-radius:999px;display:grid;place-items:center;
+  background:var(--paper-2);border:1px solid var(--line-strong);color:var(--ink-2);
+  box-shadow:var(--shadow-2);cursor:pointer;
+}
+.back-to-top:hover{color:var(--accent);border-color:var(--accent)}
+@media print{.back-to-top{display:none}}
+
+/* Resume prompt. An offer rather than an automatic jump, because an
+   unrequested scroll is disorienting and would fight a deep link. */
+.resume{display:flex;align-items:center;gap:var(--s3);flex-wrap:wrap;margin:var(--s4) 0 0}
+.resume-note{font-family:var(--sans);font-size:.78rem;color:var(--ink-3)}
+.btn-quiet{background:var(--paper-3)}
+@media print{.resume{display:none}}
+
+/* Recent searches sit at the top of an empty palette. */
+.pal-item .kind{white-space:nowrap}

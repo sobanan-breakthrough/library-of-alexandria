@@ -61,11 +61,11 @@
     items: [], cursor: 0, open: false
   };
 
-  var KIND_ORDER = ['emergency', 'module', 'heading', 'pathway', 'hall', 'term', 'checklist', 'template', 'reading', 'page'];
+  var KIND_ORDER = ['recent', 'emergency', 'module', 'heading', 'pathway', 'hall', 'term', 'checklist', 'template', 'reading', 'page'];
   var KIND_LABEL = {
     emergency: 'Emergency', module: 'Modules', heading: 'Sections', pathway: 'Pathways',
     hall: 'Halls', term: 'Glossary', checklist: 'Checklists', template: 'Templates',
-    reading: 'Reading', page: 'Pages'
+    reading: 'Reading', page: 'Pages', recent: 'Recent searches'
   };
 
   function highlight(text, query) {
@@ -81,6 +81,10 @@
   function paletteDefault() {
     var recent = global.Store.seen().lastModule;
     var picks = [];
+    global.Store.searches.list().slice(0, 4).forEach(function (q) {
+      picks.push({ kind: 'recent', kindLabel: 'Recent', title: q, sub: 'search again',
+                   href: '#/search?q=' + encodeURIComponent(q), query: q });
+    });
     if (recent && global.Data.d.byKey[recent]) {
       var r = global.Data.d.byKey[recent];
       picks.push({ kind: 'module', kindLabel: 'Continue', title: r.mod.title, sub: r.hall.title, href: '#/module/' + r.key });
@@ -201,13 +205,21 @@
       else if (e.key === 'Enter') {
         var nodes = $$('.pal-item', pal.results);
         var active = nodes[pal.cursor];
-        if (active) { e.preventDefault(); location.hash = active.getAttribute('href').replace(/^#/, '#'); closePalette(); }
+        if (active) {
+          e.preventDefault();
+          global.Store.searches.add(pal.input.value);
+          location.hash = active.getAttribute('href').replace(/^#/, '#');
+          closePalette();
+        }
       }
     });
 
     pal.results.addEventListener('click', function (e) {
       var link = e.target.closest ? e.target.closest('.pal-item') : null;
-      if (link) closePalette();
+      if (link) {
+        global.Store.searches.add(pal.input.value);
+        closePalette();
+      }
     });
     pal.results.addEventListener('mousemove', function (e) {
       var link = e.target.closest ? e.target.closest('.pal-item') : null;
@@ -447,23 +459,76 @@
 
   /* ---------------- scroll progress ---------------- */
 
+  var reading = { key: null, minutes: 0 };
+
+  /** Tell the scroll machinery which module is open, so it can report time
+      remaining and remember the position. Called by the router. */
+  function setReadingContext(key, minutes) {
+    reading.key = key || null;
+    reading.minutes = minutes || 0;
+    var left = $('#timeLeft');
+    if (left) left.hidden = !reading.key;
+    var top = $('#backToTop');
+    if (top) top.hidden = true;
+  }
+
   function initScrollProgress() {
     var bar = $('#scrollProgress');
     if (!bar) return;
     var fill = bar.firstElementChild;
+    var left = $('#timeLeft');
+    var top = $('#backToTop');
     var ticking = false;
+    var saveTimer = null;
 
     function update() {
       var doc = document.documentElement;
+      var y = doc.scrollTop || document.body.scrollTop;
       var max = doc.scrollHeight - global.innerHeight;
-      var pct = max > 40 ? Math.min(100, Math.max(0, (doc.scrollTop || document.body.scrollTop) / max * 100)) : 0;
-      fill.style.width = pct + '%';
+      var frac = max > 40 ? Math.min(1, Math.max(0, y / max)) : 0;
+      fill.style.width = (frac * 100) + '%';
+
+      // Time remaining, from the module's own estimate rather than a word count,
+      // so it matches the figure shown everywhere else in the library.
+      if (left && reading.key && reading.minutes) {
+        var mins = Math.round(reading.minutes * (1 - frac));
+        if (frac > 0.02 && mins >= 1) {
+          left.hidden = false;
+          left.textContent = mins + ' min left';
+        } else if (frac > 0.02) {
+          left.hidden = false;
+          left.textContent = 'Nearly there';
+        } else {
+          left.hidden = true;
+        }
+      }
+
+      if (top) top.hidden = y < 1200;
+
+      // Remember the position, debounced, so a long module can be resumed.
+      if (reading.key) {
+        clearTimeout(saveTimer);
+        saveTimer = setTimeout(function () {
+          global.Store.positions.set(reading.key, y);
+        }, 400);
+      }
       ticking = false;
     }
+
     global.addEventListener('scroll', function () {
       if (!ticking) { ticking = true; requestAnimationFrame(update); }
     }, { passive: true });
     global.addEventListener('resize', update);
+
+    if (top) {
+      top.addEventListener('click', function () {
+        var reduce = global.Store.prefs().motion ||
+          (global.matchMedia && global.matchMedia('(prefers-reduced-motion: reduce)').matches);
+        global.scrollTo({ top: 0, behavior: reduce ? 'auto' : 'smooth' });
+        var h1 = $('#main h1');
+        if (h1) { h1.setAttribute('tabindex', '-1'); h1.focus(); }
+      });
+    }
     update();
   }
 
@@ -663,6 +728,7 @@
     renderSidebar: renderSidebar,
     decorateTerms: decorateTerms, addAnchors: addAnchors, scrollSpy: scrollSpy,
     wireTasks: wireTasks, initShortcuts: initShortcuts,
+    setReadingContext: setReadingContext,
     openPrefs: function () {}, openKeys: function () {},
     highlight: highlight
   };
