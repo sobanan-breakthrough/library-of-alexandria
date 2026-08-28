@@ -145,6 +145,14 @@
       return pal.items[+node.getAttribute('data-i')];
     });
     $$('.pal-item', pal.results).forEach(function (node, i) { node.setAttribute('data-i', i); });
+    var count = $$('.pal-item', pal.results).length;
+    pal.input.setAttribute('aria-expanded', count ? 'true' : 'false');
+    if (!count) pal.input.removeAttribute('aria-activedescendant');
+    // Announce the count, but only once the query is worth reporting on.
+    if ((query || '').trim().length > 1) {
+      announce(count === 0 ? 'No results' :
+        count + (count === 1 ? ' result' : ' results') + '. Use the arrow keys to review.');
+    }
     moveCursor(0);
   }
 
@@ -170,6 +178,8 @@
   function closePalette() {
     if (!pal.open) return;
     pal.open = false;
+    pal.input.setAttribute('aria-expanded', 'false');
+    pal.input.removeAttribute('aria-activedescendant');
     closeOverlay(pal.el);
   }
 
@@ -218,11 +228,23 @@
 
   function syncPrefsPanel() {
     var p = global.Store.prefs();
-    $$('#prefsPanel .seg button').forEach(function (b) {
-      var key = b.getAttribute('data-pref');
-      var val = b.getAttribute('data-value');
-      var current = p[key] == null ? '' : String(p[key]);
-      b.setAttribute('aria-pressed', current === val ? 'true' : 'false');
+    // Each .seg is an ARIA radiogroup: exactly one radio is checked, and only
+    // that radio is in the tab order. Arrow keys move between them.
+    $$('#prefsPanel .seg').forEach(function (group) {
+      var buttons = $$('button', group);
+      var checkedIndex = -1;
+      buttons.forEach(function (b, i) {
+        var key = b.getAttribute('data-pref');
+        var val = b.getAttribute('data-value');
+        var current = p[key] == null ? '' : String(p[key]);
+        var on = current === val;
+        b.setAttribute('aria-checked', on ? 'true' : 'false');
+        b.removeAttribute('aria-pressed');
+        if (on) checkedIndex = i;
+      });
+      buttons.forEach(function (b, i) {
+        b.setAttribute('tabindex', i === (checkedIndex < 0 ? 0 : checkedIndex) ? '0' : '-1');
+      });
     });
     $$('#prefsPanel input[type="checkbox"]').forEach(function (c) {
       c.checked = !!p[c.getAttribute('data-pref')];
@@ -236,13 +258,17 @@
 
     function open() {
       syncPrefsPanel();
-      openOverlay(panel, $('#prefsPanel .seg button'));
+      openOverlay(panel, $('#prefsPanel .seg button[aria-checked="true"]') || $('#prefsPanel .seg button'));
       if (openBtn) openBtn.setAttribute('aria-expanded', 'true');
     }
     function close() {
       closeOverlay(panel);
       if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
     }
+
+    // Keep the radiogroups valid even while the dialog is closed: assistive
+    // tech can reach them via the accessibility tree before it is opened.
+    syncPrefsPanel();
 
     if (openBtn) openBtn.addEventListener('click', open);
     $('#prefsClose').addEventListener('click', close);
@@ -254,6 +280,24 @@
     });
     panel.addEventListener('mousedown', function (e) { if (e.target === panel) close(); });
     panel.addEventListener('keydown', function (e) {
+      var radio = e.target.closest ? e.target.closest('.seg button') : null;
+      if (radio && /^(ArrowRight|ArrowDown|ArrowLeft|ArrowUp|Home|End)$/.test(e.key)) {
+        e.preventDefault();
+        var group = radio.parentNode;
+        var buttons = $$('button', group);
+        var i = buttons.indexOf(radio);
+        var next = e.key === 'Home' ? 0
+                 : e.key === 'End' ? buttons.length - 1
+                 : (e.key === 'ArrowRight' || e.key === 'ArrowDown')
+                   ? (i + 1) % buttons.length
+                   : (i - 1 + buttons.length) % buttons.length;
+        var target = buttons[next];
+        global.Store.setPref(target.getAttribute('data-pref'), target.getAttribute('data-value'));
+        syncPrefsPanel();
+        document.dispatchEvent(new CustomEvent('loa:prefs'));
+        target.focus();
+        return;
+      }
       trapTab(panel, e);
       if (e.key === 'Escape') { e.preventDefault(); close(); }
     });
@@ -289,6 +333,14 @@
       trapTab(panel, e);
       if (e.key === 'Escape') { e.preventDefault(); close(); }
     });
+    var toPrefs = $('#keysToPrefs');
+    if (toPrefs) {
+      toPrefs.addEventListener('click', function (e) {
+        e.preventDefault();
+        close();
+        if (global.UI.openPrefs) global.UI.openPrefs();
+      });
+    }
     global.UI.openKeys = function () { openOverlay(panel, $('#keysClose')); };
   }
 
@@ -328,8 +380,12 @@
       var done = h.modules.filter(function (m) { return progress[h.id + '/' + m.id]; }).length;
       var pct = Math.round(done / h.modules.length * 100);
       var isOpen = activeKey && activeKey.indexOf(h.id + '/') === 0;
-      var accent = global.Data.hallAccent(h);
-      html += '<details class="side-hall" style="--hall:' + attr(accent) + '"' + (isOpen ? ' open' : '') + '>' +
+      // Both accent variants; CSS picks per theme (see .hall-scope in styles.css).
+      // Resolving in JS here is what previously left a dark-theme accent on a
+      // light background at 1.7:1 after a theme switch.
+      var lo = h.accent || '', hi = h.accentDark || h.accent || '';
+      html += '<details class="side-hall hall-scope" style="--hall-lo:' + attr(lo) +
+        ';--hall-hi:' + attr(hi) + '"' + (isOpen ? ' open' : '') + '>' +
         '<summary><span class="dot" aria-hidden="true"></span>' + esc(h.title) +
         '<span class="caret" aria-hidden="true">▸</span></summary>' +
         '<div class="side-prog" aria-hidden="true"><i style="width:' + pct + '%"></i></div>' +
@@ -523,7 +579,8 @@
         if (!box) return;
         box.checked = !!saved[i];
         li.classList.toggle('checked', box.checked);
-        box.setAttribute('aria-label', li.textContent.trim().slice(0, 80));
+        // The name comes from the wrapping <label>; an aria-label here would
+        // override it with a truncated copy.
         box.addEventListener('change', function () {
           global.Store.tasks.set(moduleKey, i, box.checked);
           li.classList.toggle('checked', box.checked);
@@ -542,10 +599,15 @@
       var typing = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' ||
         (document.activeElement && document.activeElement.isContentEditable);
 
+      // A modified shortcut is never a single-key shortcut, so it is always live.
       if ((e.key === 'k' || e.key === 'K') && (e.metaKey || e.ctrlKey)) {
         e.preventDefault(); openPalette(); return;
       }
       if (typing || e.metaKey || e.ctrlKey || e.altKey) return;
+
+      // WCAG 2.2 SC 2.1.4: single-character shortcuts must be switchable off,
+      // because speech input and some assistive keyboards fire them by accident.
+      if (global.Store.prefs().keys === false) return;
 
       if (e.key === '/') { e.preventDefault(); openPalette(); return; }
       if (e.key === '?') { e.preventDefault(); global.UI.openKeys(); return; }

@@ -8,9 +8,12 @@ directory) for structure, cross-references and editorial standards.
     python3 tools/validate.py            # errors and warnings
     python3 tools/validate.py --strict   # treat warnings as failures
 """
+import glob
 import json
 import os
 import re
+import shutil
+import subprocess
 import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -340,6 +343,29 @@ def main():
         print("reading     %d resources" % len(reading.get("resources", [])))
     if em:
         print("emergency   %d situations" % len(em.get("situations", [])))
+    # JavaScript syntax check, when an engine is available. Cheap insurance: a
+    # stray character in app.js takes the whole site down, and the browser would
+    # otherwise be the only place it surfaced.
+    node = shutil.which("node")
+    if node:
+        js_files = sorted(glob.glob(os.path.join(ROOT, "assets", "js", "*.js")))
+        js_files.append(os.path.join(ROOT, "sw.js"))
+        checked_js = 0
+        for path in js_files:
+            if not os.path.exists(path):
+                continue
+            checked_js += 1
+            proc = subprocess.run([node, "--check", path],
+                                  capture_output=True, text=True)
+            if proc.returncode != 0:
+                lines = (proc.stderr or "").strip().splitlines()
+                errors.append("%s: JavaScript syntax error — %s" % (
+                    os.path.relpath(path, ROOT),
+                    lines[0] if lines else "see node --check"))
+        print("javascript  %d file(s) parsed" % checked_js)
+    else:
+        warnings.append("node not found — JavaScript was not syntax checked")
+
     print()
 
     for w in warnings:

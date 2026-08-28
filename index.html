@@ -16,6 +16,7 @@
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#sidebarInner">Skip to navigation</a>
 
 <header class="topbar">
   <button id="navBtn" class="icon-btn nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar">
@@ -45,7 +46,7 @@
     <button id="prefsBtn" class="icon-btn" type="button" title="Reading preferences" aria-label="Reading preferences" aria-expanded="false" aria-controls="prefsPanel">
       <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M4 7h10M18 7h2M4 12h4M12 12h8M4 17h12M18 17h2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="16" cy="7" r="2" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="10" cy="12" r="2" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="16" cy="17" r="2" stroke="currentColor" stroke-width="2" fill="none"/></svg>
     </button>
-    <a class="icon-btn" id="repoLink" href="https://github.com/" target="_blank" rel="noopener" title="Source on GitHub" aria-label="Source on GitHub">
+    <a class="icon-btn" id="repoLink" href="https://github.com/" target="_blank" rel="noopener" title="Source on GitHub" aria-label="Source on GitHub (opens in a new tab)">
       <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.6 9.6 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.57 4.95.36.31.68.92.68 1.85v2.74c0 .27.18.58.69.48A10 10 0 0 0 12 2Z" fill="currentColor"/></svg>
     </a>
   </div>
@@ -66,7 +67,7 @@
   <div class="foot-grid">
     <div>
       <b>Library of Alexandria</b>
-      <p>An open, free, ad-free curriculum for being a capable human. Content <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>; code MIT. Fork it, translate it, print it, teach from it.</p>
+      <p>An open, free, ad-free curriculum for being a capable human. Content <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0<span class="sr-only"> (opens in a new tab)</span></a>; code MIT. Fork it, translate it, print it, teach from it.</p>
     </div>
     <div>
       <b>Everything in here</b>
@@ -90,7 +91,8 @@
       <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/><path d="M16.5 16.5 21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
       <input id="paletteInput" type="text" autocomplete="off" spellcheck="false"
              placeholder="Search modules, glossary, checklists, templates…" aria-label="Search query"
-             aria-controls="paletteResults" aria-expanded="true" role="combobox">
+             role="combobox" aria-controls="paletteResults" aria-expanded="false"
+             aria-autocomplete="list" aria-haspopup="listbox">
       <kbd>Esc</kbd>
     </div>
     <div id="paletteResults" class="palette-results" role="listbox" aria-label="Results"></div>
@@ -112,46 +114,55 @@
     <fieldset>
       <legend>Theme</legend>
       <div class="seg" role="radiogroup" aria-label="Theme">
-        <button type="button" data-pref="theme" data-value="dark">Dark</button>
-        <button type="button" data-pref="theme" data-value="light">Light</button>
-        <button type="button" data-pref="theme" data-value="sepia">Sepia</button>
-        <button type="button" data-pref="theme" data-value="contrast">High contrast</button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-pref="theme" data-value="dark">Dark</button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-pref="theme" data-value="light">Light</button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-pref="theme" data-value="sepia">Sepia</button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-pref="theme" data-value="contrast">High contrast</button>
       </div>
     </fieldset>
 
     <fieldset>
       <legend>Text size</legend>
       <div class="seg" role="radiogroup" aria-label="Text size">
-        <button type="button" data-pref="size" data-value="1">A</button>
-        <button type="button" data-pref="size" data-value="2">A</button>
-        <button type="button" data-pref="size" data-value="3">A</button>
-        <button type="button" data-pref="size" data-value="4">A</button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-pref="size" data-value="1" aria-label="Small text">A</button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-pref="size" data-value="2" aria-label="Normal text">A</button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-pref="size" data-value="3" aria-label="Large text">A</button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-pref="size" data-value="4" aria-label="Extra large text">A</button>
       </div>
     </fieldset>
 
     <fieldset>
       <legend>Line width</legend>
       <div class="seg" role="radiogroup" aria-label="Line width">
-        <button type="button" data-pref="measure" data-value="narrow">Narrow</button>
-        <button type="button" data-pref="measure" data-value="normal">Normal</button>
-        <button type="button" data-pref="measure" data-value="wide">Wide</button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-pref="measure" data-value="narrow">Narrow</button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-pref="measure" data-value="normal">Normal</button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-pref="measure" data-value="wide">Wide</button>
       </div>
     </fieldset>
 
     <fieldset>
       <legend>Typeface</legend>
       <div class="seg" role="radiogroup" aria-label="Typeface">
-        <button type="button" data-pref="face" data-value="sans">Sans</button>
-        <button type="button" data-pref="face" data-value="serif">Serif</button>
-        <button type="button" data-pref="face" data-value="mono">Mono</button>
-        <button type="button" data-pref="face" data-value="open">Legible</button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-pref="face" data-value="sans">Sans</button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-pref="face" data-value="serif">Serif</button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-pref="face" data-value="mono">Mono</button>
+        <button type="button" role="radio" aria-checked="false" tabindex="-1" data-pref="face" data-value="open">Legible</button>
       </div>
     </fieldset>
 
     <fieldset>
-      <legend>Extras</legend>
+      <legend>Reading</legend>
       <label class="check"><input type="checkbox" data-pref="terms"> Underline glossary terms in the text</label>
       <label class="check"><input type="checkbox" data-pref="toc"> Show the on-this-page outline</label>
+      <label class="check"><input type="checkbox" data-pref="ruler"> Highlight the line I am reading</label>
+    </fieldset>
+
+    <fieldset>
+      <legend>Accessibility</legend>
+      <label class="check"><input type="checkbox" data-pref="keys"> Single-key shortcuts (<kbd>j</kbd>, <kbd>k</kbd>, <kbd>m</kbd>, <kbd>t</kbd>)</label>
+      <p class="prefs-hint">Turn these off if you use speech input, or if you type into the page with switch or on-screen keyboards. <kbd>Esc</kbd>, <kbd>Tab</kbd> and <kbd>&#8984;</kbd><kbd>K</kbd> always work.</p>
+      <label class="check"><input type="checkbox" data-pref="motion"> Reduce animation</label>
+      <label class="check"><input type="checkbox" data-pref="links"> Announce links that open a new tab</label>
     </fieldset>
 
     <div class="prefs-actions">
@@ -180,8 +191,10 @@
         <tr><td><kbd>b</kbd></td><td>Bookmark the open module</td></tr>
         <tr><td><kbd>t</kbd></td><td>Cycle theme</td></tr>
         <tr><td><kbd>?</kbd></td><td>This list</td></tr>
+        <tr><td><kbd>Esc</kbd></td><td>Close any dialog</td></tr>
       </tbody>
     </table>
+    <p class="prefs-hint">Single-key shortcuts can be switched off in <a href="#" id="keysToPrefs">reading preferences</a>.</p>
     <div class="prefs-actions">
       <button type="button" class="btn btn-primary" id="keysClose">Close</button>
     </div>
@@ -189,7 +202,7 @@
 </div>
 
 <div id="live" class="sr-only" aria-live="polite"></div>
-<div id="toast" class="toast" hidden></div>
+<div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
 <script src="assets/js/markdown.js"></script>
 <script src="assets/js/store.js"></script>

@@ -44,7 +44,11 @@
     measure: 'normal',
     face: 'sans',
     terms: true,          // underline glossary terms in prose
-    toc: true             // show the on-this-page outline
+    toc: true,            // show the on-this-page outline
+    ruler: false,         // highlight the paragraph under the cursor
+    keys: true,           // single-key shortcuts (WCAG 2.1.4 lets users switch these off)
+    motion: false,        // force reduced animation regardless of the OS setting
+    links: false          // append "(opens in a new tab)" to external links
   };
 
   function prefs() {
@@ -79,6 +83,10 @@
     el.setAttribute('data-face', p.face);
     el.setAttribute('data-terms', p.terms ? 'on' : 'off');
     el.setAttribute('data-toc', p.toc ? 'on' : 'off');
+    el.setAttribute('data-ruler', p.ruler ? 'on' : 'off');
+    el.setAttribute('data-newtab', p.links ? 'on' : 'off');
+    if (p.motion) el.setAttribute('data-motion', 'reduce');
+    else el.removeAttribute('data-motion');
 
     var meta = document.querySelector('meta[name="theme-color"]');
     if (meta) {

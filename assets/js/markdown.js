@@ -28,8 +28,9 @@
     });
     s = s.replace(/\[([^\]]+)\]\(([^)\s]+)\)/g, function (_, txt, url) {
       var u = safeUrl(url);
-      var ext = /^https?:/i.test(u) ? ' target="_blank" rel="noopener noreferrer"' : '';
-      return '<a href="' + u + '"' + ext + '>' + txt + '</a>';
+      if (!/^https?:/i.test(u)) return '<a href="' + u + '">' + txt + '</a>';
+      return '<a href="' + u + '" target="_blank" rel="noopener noreferrer">' + txt +
+        '<span class="newtab-hint"> (opens in a new tab)</span></a>';
     });
 
     s = s.replace(/\*\*\*([^*]+)\*\*\*/g, '<strong><em>$1</em></strong>');
@@ -169,9 +170,11 @@
           var task = m[3].match(/^\[([ xX])\]\s+(.*)$/);
           if (task) {
             hasTask = true;
-            items.push('<li><input type="checkbox"' + (task[1] === ' ' ? '' : ' checked') +
+            // A real <label> gives the input its accessible name and makes the
+            // whole line a hit target, which also satisfies the 24px minimum.
+            items.push('<li><label><input type="checkbox"' + (task[1] === ' ' ? '' : ' checked') +
               '><span>' + inline(task[2]));
-            closes.push('</span></li>');
+            closes.push('</span></label></li>');
           } else {
             items.push('<li>' + inline(m[3]));
             closes.push('</li>');

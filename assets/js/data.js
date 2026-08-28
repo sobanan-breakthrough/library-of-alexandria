@@ -295,14 +295,6 @@
     };
   }
 
-  function hallAccent(hall) {
-    if (!hall) return null;
-    var theme = document.documentElement.getAttribute('data-theme');
-    var dark = theme === 'dark' || theme === 'contrast' ||
-      (!theme && global.matchMedia && global.matchMedia('(prefers-color-scheme: dark)').matches);
-    return dark ? (hall.accentDark || hall.accent) : hall.accent;
-  }
-
   /** Pathways that contain a given module, with the position inside each. */
   function pathwaysFor(key) {
     var out = [];
@@ -316,6 +308,6 @@
   global.Data = {
     d: D, load: load, search: search, loadModule: loadModule,
     indexHeadings: indexHeadings, totals: totals,
-    hallAccent: hallAccent, pathwaysFor: pathwaysFor
+    pathwaysFor: pathwaysFor
   };
 })(window);

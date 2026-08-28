@@ -8,12 +8,13 @@
   color-scheme: light;
 
   /* neutral ramp (light) */
-  --ink:#141210; --ink-2:#453e34; --ink-3:#6f6759; --ink-4:#948b7a;
+  --ink:#141210; --ink-2:#453e34; --ink-3:#676053; --ink-4:#676053;
+  --ink-faint:#837a6a;   /* decorative glyphs only — 3:1, never body text */
   --paper:#f8f5ee; --paper-2:#fffdf8; --paper-3:#efe9db; --paper-4:#e5ddcb;
-  --line:#ded4bf; --line-2:#cfc3a9;
+  --line:#ded4bf; --line-2:#cfc3a9; --line-strong:#8f794a;
 
   /* brand */
-  --gold:#8a6320; --gold-2:#c8a35a; --gold-ink:#fffdf8;
+  --gold:#7e5a1d; --gold-2:#c8a35a; --gold-ink:#fffdf8;
   --accent:#1f5d54;            /* overridden per hall */
   --accent-soft:#1f5d5418;
   --danger:#a8342b; --danger-soft:#a8342b14;
@@ -45,12 +46,24 @@
   --tap:44px;
 }
 
+/* Hall identity colour.
+   Both variants are emitted inline as --hall-lo / --hall-hi; the theme decides
+   which one wins. Resolving this in CSS rather than JS is what keeps the accent
+   readable after a theme switch without re-rendering the view. */
+.hall-scope{ --hall:var(--hall-lo); --accent:var(--hall-lo); }
+:root[data-theme="dark"] .hall-scope,
+:root[data-theme="contrast"] .hall-scope{ --hall:var(--hall-hi); --accent:var(--hall-hi); }
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme]) .hall-scope{ --hall:var(--hall-hi); --accent:var(--hall-hi); }
+}
+
 /* ---------------- 2. themes ---------------- */
 :root[data-theme="dark"]{
   color-scheme: dark;
-  --ink:#ece5d6; --ink-2:#c5bba8; --ink-3:#8f8577; --ink-4:#6d6558;
+  --ink:#ece5d6; --ink-2:#c5bba8; --ink-3:#999084; --ink-4:#999084;
+  --ink-faint:#7d7365;
   --paper:#0e1011; --paper-2:#16191b; --paper-3:#1d2124; --paper-4:#252a2e;
-  --line:#2a2f34; --line-2:#394046;
+  --line:#2a2f34; --line-2:#394046; --line-strong:#697683;
   --gold:#e0b062; --gold-2:#8d6d38; --gold-ink:#0e1011;
   --accent:#6fd0bd; --accent-soft:#6fd0bd1a;
   --danger:#f0857a; --danger-soft:#f0857a14;
@@ -61,18 +74,20 @@
 }
 :root[data-theme="sepia"]{
   color-scheme: light;
-  --ink:#3b2f21; --ink-2:#5b4a35; --ink-3:#7d6a52; --ink-4:#9a8770;
+  --ink:#3b2f21; --ink-2:#5b4a35; --ink-3:#645542; --ink-4:#645542;
+  --ink-faint:#806f5a;
   --paper:#f3e8d3; --paper-2:#faf1e0; --paper-3:#e9dcc3; --paper-4:#ddceb0;
-  --line:#d5c3a2; --line-2:#c2ad87;
-  --gold:#8a5a12; --gold-2:#b98c3f; --gold-ink:#faf1e0;
+  --line:#d5c3a2; --line-2:#c2ad87; --line-strong:#886e3d;
+  --gold:#794f10; --gold-2:#b98c3f; --gold-ink:#faf1e0;
   --accent:#1d5b52; --accent-soft:#1d5b5216;
-  --danger:#9c3b26; --good:#2c6134;
+  --danger:#93381f; --good:#2c6134;
 }
 :root[data-theme="contrast"]{
   color-scheme: dark;
   --ink:#ffffff; --ink-2:#f0f0f0; --ink-3:#d8d8d8; --ink-4:#bcbcbc;
+  --ink-faint:#bcbcbc;
   --paper:#000000; --paper-2:#0b0b0b; --paper-3:#151515; --paper-4:#1f1f1f;
-  --line:#6a6a6a; --line-2:#8e8e8e;
+  --line:#6a6a6a; --line-2:#8e8e8e; --line-strong:#6c6c6c;
   --gold:#ffd479; --gold-2:#ffd479; --gold-ink:#000000;
   --accent:#7ff0da; --accent-soft:#7ff0da22;
   --danger:#ff9b90; --good:#7ff0a8;
@@ -81,9 +96,10 @@
 @media (prefers-color-scheme: dark){
   :root:not([data-theme]){
     color-scheme: dark;
-    --ink:#ece5d6; --ink-2:#c5bba8; --ink-3:#8f8577; --ink-4:#6d6558;
+    --ink:#ece5d6; --ink-2:#c5bba8; --ink-3:#999084; --ink-4:#999084;
+    --ink-faint:#7d7365;
     --paper:#0e1011; --paper-2:#16191b; --paper-3:#1d2124; --paper-4:#252a2e;
-    --line:#2a2f34; --line-2:#394046;
+    --line:#2a2f34; --line-2:#394046; --line-strong:#697683;
     --gold:#e0b062; --gold-2:#8d6d38; --gold-ink:#0e1011;
     --accent:#6fd0bd; --danger:#f0857a; --good:#6fd0a0;
   }
@@ -152,7 +168,7 @@ kbd{
 
 .chip{
   display:inline-flex;align-items:center;gap:.3rem;font-family:var(--sans);
-  font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;padding:.22rem .58rem;
+  font-size:.72rem;letter-spacing:.05em;text-transform:uppercase;padding:.3rem .6rem;
   border-radius:999px;border:1px solid var(--line);color:var(--ink-3);white-space:nowrap;
 }
 .chip-Foundation{border-color:var(--gold-2);color:var(--gold)}
@@ -173,7 +189,7 @@ a.chip:hover{border-color:var(--gold);color:var(--gold)}
 .brand-mark{color:var(--gold);display:grid;place-items:center;flex:0 0 auto}
 .brand-text{display:flex;flex-direction:column;line-height:1.15;min-width:0}
 .brand-text b{font-family:var(--serif);font-size:1.02rem;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.brand-text small{font-family:var(--sans);color:var(--ink-4);font-size:.66rem;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.brand-text small{font-family:var(--sans);color:var(--ink-4);font-size:.72rem;letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .topbar-actions{display:flex;gap:var(--s2);align-items:center;margin-left:auto}
 
 .searchtrigger{
@@ -209,7 +225,7 @@ a.chip:hover{border-color:var(--gold);color:var(--gold)}
 }
 .side-group{margin-bottom:var(--s5)}
 .side-title{
-  font-size:.64rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-4);
+  font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-4);
   margin:0 0 var(--s2);padding-left:.55rem;font-weight:600;
 }
 .side-link{
@@ -218,9 +234,9 @@ a.chip:hover{border-color:var(--gold);color:var(--gold)}
 }
 .side-link:hover{background:var(--paper-3);color:var(--ink)}
 .side-link[aria-current="page"]{background:var(--accent-soft);color:var(--accent);font-weight:600}
-.side-link .ico{width:16px;text-align:center;flex:0 0 auto;color:var(--ink-4);font-family:var(--mono);font-size:.72rem}
+.side-link .ico{width:16px;text-align:center;flex:0 0 auto;color:var(--ink-faint);font-family:var(--mono);font-size:.72rem}
 .side-link[aria-current="page"] .ico{color:var(--accent)}
-.side-link .count{margin-left:auto;font-size:.68rem;color:var(--ink-4);font-family:var(--mono)}
+.side-link .count{margin-left:auto;font-size:.74rem;color:var(--ink-4);font-family:var(--mono)}
 .side-link.danger{color:var(--danger)}
 .side-link.danger:hover{background:var(--danger-soft)}
 
@@ -231,7 +247,7 @@ a.chip:hover{border-color:var(--gold);color:var(--gold)}
 .side-hall > summary::-webkit-details-marker{display:none}
 .side-hall > summary:hover{background:var(--paper-3);color:var(--ink)}
 .side-hall .dot{width:8px;height:8px;border-radius:99px;background:var(--hall);flex:0 0 auto}
-.side-hall .caret{margin-left:auto;color:var(--ink-4);transition:transform .15s}
+.side-hall .caret{margin-left:auto;color:var(--ink-faint);transition:transform .15s}
 .side-hall[open] .caret{transform:rotate(90deg)}
 .side-hall ul{list-style:none;margin:.15rem 0 .5rem;padding:0 0 0 1.35rem}
 .side-hall li a{
@@ -277,10 +293,14 @@ a.card:hover{transform:translateY(-2px);border-color:var(--hall,var(--gold-2));b
 .hero .lede{margin-bottom:var(--s5);font-size:1.15em}
 .hero-stats{display:flex;flex-wrap:wrap;gap:var(--s6) var(--s7);margin:var(--s5) 0 0}
 .stat b{display:block;font-family:var(--serif);font-size:1.9rem;color:var(--gold);line-height:1}
-.stat span{font-family:var(--sans);font-size:.68rem;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-4)}
+.stat span{font-family:var(--sans);font-size:.74rem;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-4)}
 .section-head{display:flex;align-items:baseline;justify-content:space-between;gap:var(--s4);flex-wrap:wrap;margin:var(--s7) 0 var(--s2)}
 .section-head h2{margin:0}
-.section-head a{font-family:var(--sans);font-size:.82rem;color:var(--accent);text-decoration:underline;text-underline-offset:3px}
+.section-head a{
+  font-family:var(--sans);font-size:.82rem;color:var(--accent);
+  text-decoration:underline;text-underline-offset:3px;
+  display:inline-flex;align-items:center;min-height:24px;    /* WCAG 2.5.8 */
+}
 
 .onboard{
   border:1px solid var(--gold-2);background:linear-gradient(180deg,var(--accent-soft),transparent);
@@ -355,19 +375,31 @@ details.callout .details-body{padding:0 var(--s4) var(--s3)}
 
 /* task lists inside prose */
 .tasklist{list-style:none;padding-left:0}
-.tasklist li{display:flex;gap:.6rem;align-items:flex-start;margin-bottom:.5rem}
-.tasklist input{margin-top:.35em;accent-color:var(--good);width:1.05em;height:1.05em;flex:0 0 auto}
-.tasklist li.checked>span{color:var(--ink-4);text-decoration:line-through}
+.tasklist li{margin-bottom:.15rem}
+/* The label is the hit target, which is what gets these to the WCAG 2.5.8
+   minimum of 24x24 without drawing an enormous checkbox. */
+.tasklist label{
+  display:flex;gap:.65rem;align-items:flex-start;
+  min-height:32px;padding:.3rem .4rem .3rem .1rem;
+  border-radius:var(--r1);cursor:pointer;
+}
+.tasklist label:hover{background:var(--paper-3)}
+.tasklist label:focus-within{outline:2px solid var(--accent);outline-offset:1px}
+.tasklist input{
+  margin:.15em 0 0;accent-color:var(--good);
+  width:24px;height:24px;flex:0 0 auto;cursor:pointer;
+}
+.tasklist li.checked>label>span{color:var(--ink-4);text-decoration:line-through}
 
 /* glossary term underline (toggleable) */
 .gterm{
-  border-bottom:1px dashed var(--ink-4);cursor:help;
+  border-bottom:1px dashed var(--ink-faint);cursor:help;
 }
 :root[data-terms="off"] .gterm{border-bottom:0;cursor:auto}
 
 /* on-this-page */
 .toc{position:sticky;top:calc(var(--topbar-h) + 1.5rem);font-family:var(--sans);font-size:.82rem;max-height:calc(100vh - var(--topbar-h) - 3rem);overflow-y:auto}
-.toc b{display:block;font-size:.64rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-4);margin-bottom:var(--s2)}
+.toc b{display:block;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-4);margin-bottom:var(--s2)}
 .toc a{display:block;padding:.24rem 0 .24rem .7rem;border-left:2px solid var(--line);color:var(--ink-3);line-height:1.35}
 .toc a:hover{color:var(--ink-2)}
 .toc a.active{color:var(--accent);border-left-color:var(--accent);font-weight:600}
@@ -394,7 +426,7 @@ details.callout .details-body{padding:0 var(--s4) var(--s3)}
 .mod-nav{display:flex;justify-content:space-between;gap:var(--s4);margin-top:var(--s7);padding-top:var(--s4);border-top:1px solid var(--line);font-family:var(--sans);font-size:.9rem;flex-wrap:wrap}
 .mod-nav a{display:block;max-width:47%}
 .mod-nav a:hover b{color:var(--gold)}
-.mod-nav small{display:block;color:var(--ink-4);font-size:.68rem;letter-spacing:.09em;text-transform:uppercase}
+.mod-nav small{display:block;color:var(--ink-4);font-size:.74rem;letter-spacing:.09em;text-transform:uppercase}
 .mod-nav b{font-family:var(--serif);font-weight:600}
 
 /* self-check */
@@ -450,7 +482,7 @@ details.callout .details-body{padding:0 var(--s4) var(--s3)}
 .ring svg{transform:rotate(-90deg)}
 .ring-mid{position:absolute;inset:0;display:grid;place-items:center;text-align:center;line-height:1.1}
 .ring-mid b{display:block;font-family:var(--serif);font-size:1.7rem;color:var(--gold)}
-.ring-mid span{font-family:var(--sans);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-4)}
+.ring-mid span{font-family:var(--sans);font-size:.72rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-4)}
 
 .azbar{display:flex;flex-wrap:wrap;gap:.2rem;margin:var(--s4) 0}
 .azbar a{
@@ -508,7 +540,7 @@ details.callout .details-body{padding:0 var(--s4) var(--s3)}
   list-style:none;display:flex;gap:var(--s3);align-items:center;
 }
 .emerg-card>summary::-webkit-details-marker{display:none}
-.emerg-card>summary::after{content:"+";margin-left:auto;color:var(--ink-4);font-family:var(--mono)}
+.emerg-card>summary::after{content:"+";margin-left:auto;color:var(--ink-faint);font-family:var(--mono)}
 .emerg-card[open]>summary::after{content:"–"}
 .emerg-card.urgent>summary{border-left:3px solid var(--danger)}
 .emerg-body{padding:0 var(--s4) var(--s4)}
@@ -522,8 +554,12 @@ details.callout .details-body{padding:0 var(--s4) var(--s3)}
 .notice{padding:var(--s4);border:1px dashed var(--line-2);border-radius:var(--r2);color:var(--ink-3);font-size:.92rem}
 .spinner{color:var(--ink-4);font-size:.9rem;padding:var(--s6) 0}
 .tagrow{display:flex;flex-wrap:wrap;gap:.35rem;margin:var(--s3) 0 var(--s5)}
-.crumbs{font-family:var(--sans);font-size:.8rem;color:var(--ink-4);margin-bottom:var(--s4)}
-.crumbs a:hover{color:var(--gold)}
+.crumbs{
+  font-family:var(--sans);font-size:.8rem;color:var(--ink-3);
+  margin-bottom:var(--s4);display:flex;flex-wrap:wrap;align-items:center;
+}
+.crumbs a,.crumbs>span[aria-current]{display:inline-flex;align-items:center;min-height:24px;padding:.1rem 0}
+.crumbs a:hover{color:var(--gold);text-decoration:underline;text-underline-offset:3px}
 .crumbs .sep{opacity:.5;margin:0 .35rem}
 
 /* ---------------- 11. overlays ---------------- */
@@ -542,12 +578,12 @@ details.callout .details-body{padding:0 var(--s4) var(--s3)}
   flex:1;border:0;background:none;color:var(--ink);font-family:var(--sans);font-size:1.02rem;outline:none;min-width:0;
 }
 .palette-results{overflow-y:auto;padding:var(--s2);flex:1}
-.pal-group{font-family:var(--sans);font-size:.62rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink-4);padding:var(--s3) var(--s3) var(--s1);font-weight:600}
+.pal-group{font-family:var(--sans);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-4);padding:var(--s3) var(--s3) var(--s1);font-weight:600}
 .pal-item{
   display:flex;gap:var(--s3);align-items:baseline;padding:.5rem .7rem;border-radius:var(--r1);
   cursor:pointer;color:var(--ink-2);
 }
-.pal-item .kind{font-family:var(--mono);font-size:.66rem;color:var(--ink-4);min-width:4.6rem;flex:0 0 auto;text-transform:uppercase;letter-spacing:.06em}
+.pal-item .kind{font-family:var(--mono);font-size:.72rem;color:var(--ink-4);min-width:4.6rem;flex:0 0 auto;text-transform:uppercase;letter-spacing:.06em}
 .pal-item .title{font-family:var(--body-face);font-size:.96rem;color:var(--ink)}
 .pal-item .sub{display:block;font-size:.78rem;color:var(--ink-4);margin-top:.1rem}
 .pal-item .body{flex:1;min-width:0}
@@ -569,20 +605,22 @@ details.callout .details-body{padding:0 var(--s4) var(--s3)}
 .prefs-box h2{margin:0 0 var(--s1);font-size:1.25rem}
 .prefs-note{font-family:var(--sans);font-size:.78rem;color:var(--ink-4);margin:0 0 var(--s4)}
 .prefs fieldset{border:0;padding:0;margin:0 0 var(--s4)}
-.prefs legend{font-family:var(--sans);font-size:.66rem;letter-spacing:.13em;text-transform:uppercase;color:var(--ink-4);font-weight:600;margin-bottom:var(--s2)}
+.prefs legend{font-family:var(--sans);font-size:.74rem;letter-spacing:.11em;text-transform:uppercase;color:var(--ink-4);font-weight:600;margin-bottom:var(--s2)}
 .seg{display:flex;gap:.3rem;flex-wrap:wrap}
 .seg button{
   flex:1 1 auto;padding:.45rem .6rem;border-radius:var(--r1);border:1px solid var(--line);
   background:var(--paper-3);cursor:pointer;font-family:var(--sans);font-size:.84rem;min-height:38px;
 }
 .seg button:hover{border-color:var(--gold-2)}
-.seg button[aria-pressed="true"]{background:var(--gold);border-color:var(--gold);color:var(--gold-ink);font-weight:600}
+.seg button[aria-checked="true"],.seg button[aria-pressed="true"]{
+  background:var(--gold);border-color:var(--gold);color:var(--gold-ink);font-weight:600;
+}
 .seg [data-pref="size"][data-value="1"]{font-size:.74rem}
 .seg [data-pref="size"][data-value="2"]{font-size:.9rem}
 .seg [data-pref="size"][data-value="3"]{font-size:1.08rem}
 .seg [data-pref="size"][data-value="4"]{font-size:1.28rem}
 .check{display:flex;gap:.55rem;align-items:center;font-family:var(--sans);font-size:.88rem;padding:.3rem 0;cursor:pointer}
-.check input{width:1.05em;height:1.05em;accent-color:var(--gold)}
+.check input{width:24px;height:24px;accent-color:var(--gold);flex:0 0 auto}
 .prefs-actions{display:flex;gap:var(--s2);justify-content:flex-end;margin-top:var(--s5)}
 .keys{width:100%;border-collapse:collapse;font-family:var(--sans);font-size:.86rem}
 .keys td{padding:.4rem .3rem;border-bottom:1px solid var(--line);color:var(--ink-2)}
@@ -643,3 +681,97 @@ details.callout .details-body{padding:0 var(--s4) var(--s3)}
   *,*::before,*::after{transition:none!important;animation:none!important}
   html{scroll-behavior:auto}
 }
+
+
+/* ---------------- accessibility layer ---------------- */
+
+/* WCAG 1.4.11 asks for 3:1 on the boundary of anything you can operate.
+   Decorative hairlines are exempt, so only real controls get --line-strong. */
+.btn,.icon-btn,.searchtrigger,.seg button,.chip-btn,
+input[type="text"],input[type="search"],input[type="number"],
+select,textarea,.palette-head input{
+  border-color:var(--line-strong);
+}
+input[type="checkbox"],input[type="radio"]{accent-color:var(--accent)}
+
+/* A visible focus ring that clears 3:1 against both the control and the page. */
+:focus-visible{
+  outline:3px solid var(--accent);
+  outline-offset:2px;
+  border-radius:var(--r1);
+}
+.btn:focus-visible,.icon-btn:focus-visible,.seg button:focus-visible{
+  outline:3px solid var(--accent);outline-offset:3px;
+}
+
+/* "Opens in a new tab" is off by default and revealed by the preference,
+   so screen-reader users can have it without cluttering the visual page. */
+.newtab-hint{
+  position:absolute;width:1px;height:1px;margin:-1px;padding:0;
+  overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0;
+}
+:root[data-newtab="on"] .newtab-hint{
+  position:static;width:auto;height:auto;margin:0;clip:auto;
+  white-space:normal;font-size:.82em;color:var(--ink-3);
+}
+
+/* Reading ruler: highlights the block under the pointer for people who lose
+   their place in long text. Deliberately subtle. */
+:root[data-ruler="on"] .prose p:hover,
+:root[data-ruler="on"] .prose li:hover,
+:root[data-ruler="on"] .prose td:hover{
+  background:var(--accent-soft);
+  box-shadow:-.5rem 0 0 var(--accent-soft),.5rem 0 0 var(--accent-soft);
+}
+
+/* The reduce-animation preference, and the OS setting, get the same treatment. */
+:root[data-motion="reduce"] *,
+:root[data-motion="reduce"] *::before,
+:root[data-motion="reduce"] *::after{
+  animation-duration:.001ms !important;
+  animation-iteration-count:1 !important;
+  transition-duration:.001ms !important;
+  scroll-behavior:auto !important;
+}
+
+/* Users who ask the OS for more contrast get firmer borders and no dim text. */
+@media (prefers-contrast: more){
+  :root{--ink-3:var(--ink-2); --ink-4:var(--ink-2); --ink-faint:var(--ink-3); --line:var(--line-strong);}
+  .card,.callout,.btn,.icon-btn,.seg button{border-width:2px}
+  .prose a{text-decoration-thickness:2px}
+}
+
+/* Windows High Contrast / forced-colors: let the OS palette win, but keep the
+   structure legible by restoring borders that were carrying meaning. */
+@media (forced-colors: active){
+  .card,.callout,.chip,.btn,.icon-btn,.seg button,.tasklist label{
+    border:1px solid CanvasText;
+  }
+  .bar>i,.ring circle{forced-color-adjust:none}
+  :focus-visible{outline:3px solid Highlight;outline-offset:2px}
+  .side-link[aria-current="page"]{border:2px solid Highlight}
+}
+
+/* Support 200% zoom and 320px viewports without a horizontal scrollbar
+   (WCAG 1.4.10 reflow). Long strings are the usual culprit. */
+.prose,.card,.callout,.side-link,.pal-item{overflow-wrap:break-word}
+.prose pre,.table-wrap{max-width:100%}
+
+/* WCAG 1.4.12 text spacing: nothing may clip when users override spacing. */
+.chip,.btn,.side-link,.card h3,.pal-item .title{overflow:visible;text-overflow:clip}
+
+
+/* Glossary cards: the related-module links are a list of controls, not inline
+   prose, so they need the 24px minimum target rather than the inline exception. */
+.gterm-card .term-mods{
+  display:flex;flex-wrap:wrap;gap:.15rem .5rem;margin-top:var(--s2);
+  font-family:var(--sans);font-size:.78rem;
+}
+.gterm-card .term-mods a{
+  display:inline-flex;align-items:center;min-height:24px;
+  color:var(--accent);text-decoration:underline;text-underline-offset:3px;
+}
+.gterm-card .term-mods a:hover{color:var(--gold)}
+
+/* Hall name on the progress page. */
+.hall-prog b a{display:inline-flex;align-items:center;min-height:24px}

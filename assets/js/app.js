@@ -25,9 +25,19 @@
     }).join('') + '</nav>';
   }
 
+  /* Emit both accent variants and let CSS pick per theme (see .hall-scope).
+     Returns the class and style attributes together, so callers stay unchanged. */
   function hallStyle(hall) {
-    var a = window.Data.hallAccent(hall);
-    return a ? ' style="--hall:' + attr(a) + ';--accent:' + attr(a) + '"' : '';
+    if (!hall || !hall.accent) return '';
+    var lo = hall.accent, hi = hall.accentDark || hall.accent;
+    return ' class="hall-scope" style="--hall-lo:' + attr(lo) + ';--hall-hi:' + attr(hi) + '"';
+  }
+
+  /* Same, for elements that already carry a class attribute. */
+  function hallVars(hall) {
+    if (!hall || !hall.accent) return '';
+    var lo = hall.accent, hi = hall.accentDark || hall.accent;
+    return ' style="--hall-lo:' + attr(lo) + ';--hall-hi:' + attr(hi) + '"';
   }
 
   function plural(n, one, many) { return n + ' ' + (n === 1 ? one : (many || one + 's')); }
@@ -46,7 +56,7 @@
     var done = window.Store.isDone(key);
     var marked = window.Store.isMarked(key);
     var eyebrow = opts.hideHall ? ((mod.tags && mod.tags[0]) || mod.level) : hall.title;
-    return '<a class="card card-hall' + (done ? ' done' : '') + '" href="#/module/' + key + '"' + hallStyle(hall) + '>' +
+    return '<a class="card card-hall hall-scope' + (done ? ' done' : '') + '" href="#/module/' + key + '"' + hallVars(hall) + '>' +
       (done ? '<span class="doneflag" aria-hidden="true">✓</span>' : (marked ? '<span class="doneflag" aria-hidden="true">★</span>' : '')) +
       '<span class="num">' + esc(eyebrow) + '</span>' +
       '<h3>' + esc(mod.title) + '</h3>' +
@@ -62,7 +72,7 @@
     var done = hall.modules.filter(function (m) { return progress[hall.id + '/' + m.id]; }).length;
     var pct = Math.round(done / hall.modules.length * 100);
     var mins = hall.modules.reduce(function (a, m) { return a + m.minutes; }, 0);
-    return '<a class="card card-hall" href="#/hall/' + hall.id + '"' + hallStyle(hall) + '>' +
+    return '<a class="card card-hall hall-scope" href="#/hall/' + hall.id + '"' + hallVars(hall) + '>' +
       '<span class="num">Hall ' + esc(hall.glyph) + '</span>' +
       '<h3>' + esc(hall.title) + '</h3>' +
       '<p>' + esc(hall.tagline) + '</p>' +
@@ -210,6 +220,7 @@
       '<div class="tagrow">' + Object.keys(levels).map(function (l) {
         return '<span class="chip chip-' + esc(l) + '">' + levels[l] + ' ' + esc(l) + '</span>';
       }).join('') + '</div>' +
+      '<h2 class="sr-only">Modules in this hall</h2>' +
       '<div class="grid grid-2">' + h.modules.map(function (m) {
         return moduleCard(D.byKey[h.id + '/' + m.id], { hideHall: true });
       }).join('') + '</div>' +
@@ -515,6 +526,7 @@
       '<h1>Pathways</h1>' +
       '<p class="lede">A hall is a subject. A pathway is a situation. Pick the one that matches where you ' +
       'actually are and work down the list — they are ordered for triage, not for tidiness.</p>' +
+      '<h2 class="sr-only">All pathways</h2>' +
       '<div class="grid grid-2">' + D.curriculum.pathways.map(pathwayCard).join('') + '</div>';
   }
 
@@ -533,7 +545,7 @@
       '<ol class="steps">' + p.steps.map(function (k) {
         var r = D.byKey[k];
         if (!r) return '';
-        return '<li class="' + (window.Store.isDone(k) ? 'done' : '') + '"' + hallStyle(r.hall) + '>' +
+        return '<li class="hall-scope ' + (window.Store.isDone(k) ? 'done' : '') + '"' + hallVars(r.hall) + '>' +
           '<a href="#/module/' + k + '"><b>' + esc(r.mod.title) + '</b>' +
           '<p>' + esc(r.hall.title) + ' · ' + r.mod.minutes + ' min — ' + esc(r.mod.summary) + '</p></a>' +
           (r.mod.oneThing ? '<p class="muted" style="font-size:.85rem;margin-top:.3rem">→ ' + esc(r.mod.oneThing) + '</p>' : '') +
@@ -596,14 +608,17 @@
         groups[L].map(function (t) {
           var hall = D.hallById[t.hall];
           var isFocus = focus && t.term.toLowerCase() === focus.toLowerCase();
-          return '<dl class="gterm-card" id="term-' + window.MD.slug(t.term) + '"' + hallStyle(hall) +
+          return '<dl class="gterm-card hall-scope" id="term-' + window.MD.slug(t.term) + '"' + hallVars(hall) +
             (isFocus ? ' style="border-color:var(--gold)"' : '') + '>' +
             '<dt>' + esc(t.term) + '</dt>' +
             '<dd>' + esc(t.definition) + '</dd>' +
-            '<span class="src">' + (hall ? esc(hall.title) : '') +
-            ((t.modules || []).length ? ' · ' + t.modules.filter(function (k) { return D.byKey[k]; }).map(function (k) {
-              return '<a href="#/module/' + k + '">' + esc(D.byKey[k].mod.title) + '</a>';
-            }).join(', ') : '') + '</span></dl>';
+            '<span class="src">' + (hall ? esc(hall.title) : '') + '</span>' +
+            ((t.modules || []).length
+              ? '<span class="term-mods">' + t.modules.filter(function (k) { return D.byKey[k]; })
+                  .map(function (k) {
+                    return '<a href="#/module/' + k + '">' + esc(D.byKey[k].mod.title) + '</a>';
+                  }).join('') + '</span>'
+              : '') + '</dl>';
         }).join('') + '</div>';
     });
 
@@ -645,11 +660,12 @@
       '<h1>Checklists</h1>' +
       '<p class="lede">Tickable, printable, and saved in this browser. The ones that matter most are the ones ' +
       'you work through on the day — move-in day, the first hour after a scam, the four documents.</p>' +
+      '<h2 class="sr-only">All checklists</h2>' +
       '<div class="grid grid-2">' + D.checklists.map(function (c) {
         var hall = D.hallById[c.hall];
         var ticked = window.Store.checks.countFor(c.id);
         var pct = Math.round(ticked / c.items.length * 100);
-        return '<a class="card card-hall" href="#/checklist/' + c.id + '"' + hallStyle(hall) + '>' +
+        return '<a class="card card-hall hall-scope" href="#/checklist/' + c.id + '"' + hallVars(hall) + '>' +
           '<span class="num">' + (hall ? esc(hall.title) : 'Checklist') + '</span>' +
           '<h3>' + esc(c.title) + '</h3><p>' + esc(c.blurb) + '</p>' +
           '<div class="bar" aria-hidden="true"><i style="width:' + pct + '%"></i></div>' +
@@ -737,7 +753,7 @@
       html += '<div class="section-head"><h2>' + esc(kinds[kind]) + '</h2></div><div class="grid grid-2">' +
         byKind[kind].map(function (t) {
           var hall = D.hallById[t.hall];
-          return '<a class="card card-hall" href="#/template/' + t.id + '"' + hallStyle(hall) + '>' +
+          return '<a class="card card-hall hall-scope" href="#/template/' + t.id + '"' + hallVars(hall) + '>' +
             '<span class="num">' + (hall ? esc(hall.title) : esc(t.kind)) + '</span>' +
             '<h3>' + esc(t.title) + '</h3><p>' + esc(t.when) + '</p></a>';
         }).join('') + '</div>';
@@ -866,12 +882,13 @@
 
     D.curriculum.halls.forEach(function (h) {
       if (!byHall[h.id]) return;
-      html += '<div class="section-head"' + hallStyle(h) + '><h2>' + esc(h.title) + '</h2></div>' +
+      html += '<div class="section-head hall-scope"' + hallVars(h) + '><h2>' + esc(h.title) + '</h2></div>' +
         '<div class="grid grid-2">' + byHall[h.id].map(function (r) {
           var title = r.url
-            ? '<a href="' + attr(r.url) + '" target="_blank" rel="noopener noreferrer">' + esc(r.title) + '</a>'
+            ? '<a href="' + attr(r.url) + '" target="_blank" rel="noopener noreferrer">' + esc(r.title) +
+              '<span class="newtab-hint"> (opens in a new tab)</span></a>'
             : esc(r.title);
-          return '<div class="card"' + hallStyle(h) + '>' +
+          return '<div class="card hall-scope"' + hallVars(h) + '>' +
             '<span class="num">' + esc(r.kind) + (r.cost === 'free' ? ' · free' : '') + '</span>' +
             '<h3>' + title + '</h3>' +
             (r.by ? '<p class="muted" style="font-size:.82rem;margin-bottom:.3rem">' + esc(r.by) + '</p>' : '') +
@@ -932,7 +949,8 @@
       }).join('') +
       '<p class="notice" style="margin-top:2rem">This page is deliberately plain and works without any of the ' +
       'library\'s other files. Numbers and services change — if you find one that is wrong or defunct, ' +
-      '<a href="' + attr(REPO) + '/issues" target="_blank" rel="noopener">report it as a safety issue</a> and it will be treated as urgent.</p>';
+      '<a href="' + attr(REPO) + '/issues" target="_blank" rel="noopener">report it as a safety issue' +
+      '<span class="newtab-hint"> (opens in a new tab)</span></a> and it will be treated as urgent.</p>';
   }
 
   /* ---------------- progress ---------------- */
@@ -980,7 +998,7 @@
     D.curriculum.halls.forEach(function (h) {
       var done = h.modules.filter(function (m) { return progress[h.id + '/' + m.id]; }).length;
       var hp = Math.round(done / h.modules.length * 100);
-      html += '<div class="hall-prog"' + hallStyle(h) + '><b><a href="#/hall/' + h.id + '">' + esc(h.title) + '</a></b>' +
+      html += '<div class="hall-prog hall-scope"' + hallVars(h) + '><b><a href="#/hall/' + h.id + '">' + esc(h.title) + '</a></b>' +
         '<div class="bar"><i style="width:' + hp + '%"></i></div>' +
         '<div class="prog-row"><span>' + done + ' / ' + h.modules.length + '</span><span>' + hp + '%</span></div></div>';
     });
