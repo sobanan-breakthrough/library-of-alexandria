@@ -88,6 +88,52 @@ For many households, the emissions financed by their pension exceed their entire
 - [ ] Find out your area's flood and heat risk
 - [ ] Do one collective thing: a consultation response, a group, a vote, your employer
 
+## Common questions
+
+
+**What is the single most effective thing I can do?**
+It depends on your circumstances, which is why calculating your own footprint first matters. For most people in wealthy countries, in rough order: fly less, drive less or electrify, insulate and change how you heat, eat less beef and lamb, and buy less stuff. Beyond the personal, the highest-leverage action is usually collective — voting, joining, pressuring an employer or a pension.
+
+**Do individual actions matter if big emitters exist?**
+They matter for three reasons that are not about your own tonnage: they shift social norms, which is well evidenced; they change what markets supply; and they make political action more credible. They are necessary and radically insufficient, and both halves of that sentence are important.
+
+**Is my pension really bigger than my household emissions?**
+Frequently, yes. Where a lifetime's savings are invested can be responsible for more emissions than everything else you do, and switching a workplace pension's fund choice or asking the scheme about its default is a few minutes' work with a disproportionate effect. Same for where you bank.
+
+**Should I buy an electric car?**
+If you need a car and yours is near end of life, generally yes — lifetime emissions are lower in almost every grid, and improve as grids decarbonise. Scrapping a working car early is usually worse than keeping it, because manufacturing dominates. Not owning a car beats both.
+
+**Are carbon offsets a con?**
+Quality varies enormously and many schemes have been shown not to deliver the claimed reductions, particularly avoided-deforestation credits. Treat offsetting as a last step after reduction, prefer permanent removal over avoidance, and never treat it as permission.
+
+**Is it too late?**
+No, and doomism is functionally equivalent to denial in its effect on action. Every tenth of a degree avoided reduces harm, adaptation reduces harm further, and the technologies needed for most of the reduction now exist and are cheaper than the alternatives. What is uncertain is politics, not physics.
+
+**How do I talk about this without being unbearable?**
+Talk about what you are doing rather than what others should, connect it to something the person already cares about — bills, health, their children, their street — and stay in relationship. Alarm without agency produces paralysis; specific local action does not.
+
+**How do I prepare for what is already coming?**
+Know your area's flood and heat risk, know what your home needs to survive a 40°C week and a power cut, check your insurance covers flood, and know where the local cool spaces and warm spaces are. Adaptation is not defeatism; it is what protects people while mitigation happens.
+
+## Myths worth killing
+
+
+- **"The climate has always changed."** True, and the current rate and cause are what matter. Past natural changes over millennia are not a reason to be relaxed about a comparable change over a century.
+- **"China / India will cancel out anything we do."** Emissions per person tell a very different story from national totals, as does cumulative historical responsibility, and every major emitter now has decarbonisation policy.
+- **"Renewables cannot power a grid."** Multiple grids now run for extended periods on very high renewable shares. The genuine hard problems are storage, industrial heat, aviation, shipping, cement and agriculture — not electricity generally.
+- **"Nuclear is the obvious answer" / "nuclear is off the table."** Both overstated. It is low-carbon, slow and expensive to build, and a reasonable part of many decarbonisation pathways.
+- **"It is all down to 100 companies."** That accounting attributes emissions to fossil fuel producers, which is useful for responsibility and misleading if read as meaning demand is irrelevant.
+- **"Personal carbon footprints were invented by oil companies to distract us."** The concept was indeed promoted by them, and individual action still matters. Both things are true.
+
+## When it goes wrong
+
+
+**You are anxious to the point of paralysis.** Climate anxiety is a reasonable response to a real threat, and it responds better to collective action than to more information. Join something local; agency is the treatment.
+
+**You have made changes and it feels pointless.** Track something visible — your energy use, your flights, your car mileage — so the effect is legible to you, and put a share of your effort into the collective lever where the multiplier is.
+
+**Someone in your life is hostile to the subject.** Drop the argument and keep the relationship. Nobody is argued out of an identity position, and the people who change usually do so through trusted others over time rather than in a debate.
+
 ## Go deeper
 
 - [IPCC reports — Summary for Policymakers](https://www.ipcc.ch/) — the authoritative synthesis; the summaries are readable.

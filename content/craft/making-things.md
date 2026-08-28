@@ -86,6 +86,49 @@ Same loop, same order, same lesson: the value is in the measuring and the dry ru
 - [ ] Write a three-line post-mortem
 - [ ] Build the same thing again
 
+## Common questions
+
+
+**How do I pick a first project?**
+Small enough to finish in a week, real enough that someone would use it, and boring enough that you are not protecting your ego. The point of the first one is to complete the loop — idea, build, contact with reality, revise — not to produce something impressive.
+
+**I have twenty unfinished projects. What is wrong with me?**
+Nothing unusual: starting is pleasurable and finishing is not. The fix is structural rather than motivational. Halve the scope twice, set a date, tell someone, and define "done" in writing before you begin. Then finish one thing badly to prove you can.
+
+**How do I know when to stop polishing?**
+When the next change would not alter the decision of whoever uses it. Write that test down beforehand, because in the moment perfectionism is indistinguishable from diligence. Done is a decision, not a state.
+
+**Should I plan or just start?**
+Plan proportionally to how well the domain is understood. For something novel, fast cheap prototypes beat long planning, because the plan is built on assumptions you have not tested. For something well understood with irreversible steps — pouring concrete, cutting expensive material — plan properly and measure twice.
+
+**How do I get better rather than just producing more?**
+Add feedback and reflection. A build log with what you tried and what failed, a post-mortem in three lines, and one honest critic. Volume without feedback plateaus quickly; volume with feedback compounds.
+
+**Everything I make is worse than what I admire.**
+That gap is the normal condition of anyone with developing taste, and it is what makes people quit in year one. Taste arrives before ability. The only route through is producing volume while continuing to look at good work.
+
+**Where do I get honest feedback?**
+Someone who knows the craft and has no stake in your feelings, asked a specific question: where did you lose interest, what was confusing, what would you cut. Communities of practice, forums, local groups and paid critique are all better than friends and family, who are structurally unable to be harsh.
+
+## Myths worth killing
+
+
+- **"Real makers do not need instructions."** Reading the manual and finding someone who already solved it is a skill, not a shortcut.
+- **"Buy the good tools first."** Buy the cheap ones, discover which you actually use, then upgrade those. Equipment is the most popular substitute for practice.
+- **"You should start over when it goes wrong."** Iterating on something flawed teaches more than a clean restart, and starting over repeatedly is a way of never finishing.
+- **"If I show it early they will steal it."** Almost nobody wants your unfinished idea. Execution is the scarce part, and early feedback is cheap.
+- **"It has to be original."** Nearly everything worth making is a recombination. Originality is a by-product, not an entry requirement.
+- **"Research first, then build."** Research indefinitely is comfortable and exposing nothing. Build something small and let it tell you what to research.
+
+## When it goes wrong
+
+
+**You are stuck and cannot see why.** Explain the problem out loud to someone who does not understand the domain. The act of articulating it locates the confusion, which is why this works even when they say nothing.
+
+**You broke something expensive.** Photograph it, stop, and price the repair against replacement before doing anything else. Most panic decisions after a mistake cost more than the mistake.
+
+**You finished and it is bad.** Good. Write the three-line post-mortem and build it again. The second attempt is where the actual learning lands, and almost nobody does it.
+
 ## Go deeper
 
 - *The Pragmatic Programmer*, Hunt & Thomas — nominally about software, actually about craft.

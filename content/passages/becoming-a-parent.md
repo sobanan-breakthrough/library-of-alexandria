@@ -101,6 +101,56 @@ The block structure is the whole trick: one person getting five unbroken hours i
 - [ ] Register with the health visiting service and plan to attend the checks
 - [ ] Agree how you will tell each other you are not coping
 
+## Common questions
+
+
+**What do we actually need to buy?**
+Far less than the lists suggest. A safe sleep space with a firm flat mattress, car seat if you drive, nappies, a few clothes in sizes ahead, feeding equipment for whichever route you take, and a sling or pram. Almost everything else can wait or be borrowed, and most of the specialist equipment sold to new parents solves no real problem.
+
+**How do we survive the sleep deprivation?**
+By planning it rather than improvising. Agree in advance who takes which wake, and give each parent one protected block where the other handles everything, including a weekend morning. Sleep in shifts rather than both being half-awake all night — this single decision does more for a first year than anything else.
+
+**Is it normal to not feel an immediate rush of love?**
+Yes, and it is common enough that not knowing it causes real distress. Bonding is often gradual over weeks. What builds attachment is ordinary responsiveness repeated — noticing, responding, repairing — not a moment of revelation.
+
+**Breast or bottle?**
+Breastfeeding has real benefits and is frequently much harder than anticipated; formula is safe and adequate. Skilled early support with latch and positioning changes outcomes far more than the decision itself, and guilt helps nobody. Ask for a feeding specialist rather than persevering alone in pain.
+
+**How do we protect our relationship?**
+Expect satisfaction to dip in the first year — that is the pattern, not a warning sign about your relationship. What protects it: an explicit division of the invisible work, a weekly fifteen-minute check-in, and one hour each per week genuinely off duty. Resentment about unequal load is the commonest fracture.
+
+**What are the money implications nobody mentions?**
+Leave pay is usually far below salary, childcare is frequently one of the largest household costs, and one parent's earnings and pension often take a long-term hit. Model it before the birth, check every entitlement — statutory pay, child benefit, childcare support, tax-free childcare schemes — and check both parents' pension contributions during leave.
+
+**How do we handle advice from family?**
+"Thanks, we are following the midwife on that one" covers most of it. Guidance has changed substantially in one generation, particularly on safer sleep, weaning and car seats, and grandparents are often working from genuinely outdated instructions. It is not a criticism of them.
+
+**When should we worry about development?**
+Milestone ranges are wide, and comparison with other babies is the fastest route to unnecessary anxiety. Do act promptly on: concerns about hearing or vision, loss of a skill previously acquired, no response to their name, no shared attention or pointing by the expected window, or a persistent feeling that something is wrong. Early assessment is much better than waiting.
+
+## Myths worth killing
+
+
+- **"Good babies sleep through."** Frequent waking is normal and biologically expected for months. Sleep is not a measure of parenting or of temperament.
+- **"You will spoil them by holding them."** Responsive care builds security. You cannot spoil an infant by responding.
+- **"Mothers are naturally better at this."** Competence comes from hours logged. The parent who does more becomes the expert, which is why splitting tasks from the start matters.
+- **"Baby-led / routine-led is the correct method."** Both work for some families. The strongest predictor of a manageable first year is parental sleep and support, not method.
+- **"Postnatal depression only affects mothers."** Fathers and non-birth partners are affected at significant rates and are screened far less often.
+- **"Talking about how hard it is means you are ungrateful."** Silence is what makes perinatal mental illness dangerous.
+
+## When it goes wrong
+
+
+**Feeding is not working and you are exhausted.** Get skilled help today rather than persevering — a midwife, health visitor, lactation consultant or a national feeding helpline. Most feeding problems are solvable with hands-on support and unsolvable with willpower.
+
+**One of you is not coping.** Perinatal mental illness is common, treatable, and consistently hidden. Tell the midwife, health visitor or GP the truth about how you are, not the socially acceptable version. Services are used to hearing it.
+
+**You are angry with the baby.** Extremely common, frightening to admit, and important to act on. Put the baby down somewhere safe, leave the room, and call someone. Never shake a baby. If you are at the edge, that is an emergency call, and making it is protective rather than incriminating.
+
+::: safety Urgent
+Thoughts of harming yourself or the baby; sudden confusion, hallucinations or grandiosity in the days after birth (possible postpartum psychosis, a medical emergency); or feeling unable to keep the baby safe — contact your midwife, GP or emergency services immediately. UK: [PANDAS](https://pandasfoundation.org.uk/), Samaritans **116 123**, and **NSPCC 0808 800 5000** for advice about a child's safety.
+:::
+
 ## Go deeper
 
 - [NHS — pregnancy and baby](https://www.nhs.uk/pregnancy/) — the authoritative free guidance, including safer sleep and feeding.

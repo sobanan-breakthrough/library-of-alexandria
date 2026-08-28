@@ -98,6 +98,49 @@ Eleven months of nothing, then four months of deliberate effort, and he has a Tu
 - [ ] Ask someone for a small favour, and accept one offered to you
 - [ ] Write the list: who lifts you, who drains you, who you have not called in a year
 
+## Common questions
+
+
+**I have moved city and know nobody. Where do I start?**
+Something that repeats weekly and involves the same faces: a class, a team, a choir, a volunteer shift, a place of worship, a running club, a community garden, a maker space. One-off events almost never produce friendships because friendship needs repetition, not novelty.
+
+**Is it weird to say "do you want to be friends"?**
+Slightly, and it works far more often than people expect. Adults are starved of directness about this. "I have enjoyed talking to you — do you want to get a coffee sometime?" is enough, and the awkwardness lasts seconds against a possible decade of friendship.
+
+**Everyone seems busy and my invitations get declined.**
+Expect roughly half to decline, and do not read it as rejection — adult calendars are genuinely full. What changes the odds: a specific time and place rather than "sometime", a standing recurring slot rather than a negotiated one, and asking again after a no. Persistence read as warmth is not the same as pressure.
+
+**How long does this actually take?**
+Longer than feels normal. Research suggests something like 50 hours together to move from acquaintance to casual friend, and several times that for close friendship. Most adult almost-friendships die of insufficient hours rather than incompatibility, which is why the recurring commitment matters more than the chemistry.
+
+**I have friends but I still feel lonely.**
+Loneliness is about the gap between the connection you have and the connection you want, so it is possible in a full social calendar. The usual missing ingredient is depth rather than volume: someone who knows the unflattering parts. That requires going first with a disclosure.
+
+**How do I end a friendship that drains me?**
+Most end by fading, which is acceptable. Where you need to be explicit — because they will pursue it — be kind, brief and non-negotiable, and do not build a case. "I do not have the capacity for this friendship at the moment" is complete. You do not owe a prosecution.
+
+**I am the one who always organises. It is exhausting.**
+It is, and groups without an organiser dissolve. Two things help: ask directly for someone else to take a turn, and reduce the ambition so the organising is cheap — a standing slot in the same place needs no planning at all.
+
+## Myths worth killing
+
+
+- **"Friendship should be effortless."** Proximity used to do the work; school and shared workplaces manufactured it. Removing those means it now takes deliberate effort, which is not the same as it being wrong.
+- **"Quality over quantity means I only need one or two people."** Weak ties have independent, measurable effects on wellbeing. The barista and the neighbour are not filler.
+- **"Online friends do not count."** They do, and for isolated, disabled or minority people they are often the primary source of understanding. What text cannot do well is maintain a body in a room when things go wrong.
+- **"Making friends after 30 is impossible."** It is slower and requires structure. The people in the class you have not joined feel exactly the same.
+- **"If they wanted to see me they would ask."** Everyone is waiting for someone else to send the message. Being the sender is a small cost with a large return.
+- **"A partner can be my whole social world."** It is a single point of failure for both of you, and a documented risk factor.
+
+## When it goes wrong
+
+
+**A close friendship has quietly died.** Try once, specifically and without accusation: "I have missed you — can we get a coffee?" If it does not revive, grieve it. Friendship loss is real bereavement and is culturally unacknowledged, which makes it lonelier.
+
+**You have been dropped after a life change.** Divorce, illness, bereavement and new parenthood all reliably thin a social circle, partly because people do not know what to say. It is rarely a verdict on you. Rebuild through the repeating-commitment route rather than trying to reanimate the old group.
+
+**You are isolated and cannot face any of this.** Start smaller than social: a regular walk on the same route at the same time, a library, a class where you do not have to talk. Familiarity precedes conversation. If low mood is the barrier rather than the circumstance, treat that first — see [Mental Health & Getting Help](#/module/mind/mental-health-and-getting-help).
+
 ## Go deeper
 
 - *Bowling Alone*, Robert Putnam — the structural story of vanishing community.

@@ -87,6 +87,49 @@ None of it required a life change. It required choosing, which is what the arith
 - [ ] Close one open loop you have been carrying
 - [ ] Write your will and a letter of wishes
 
+## Common questions
+
+
+**Is thinking about death not morbid?**
+It is one of the more reliably clarifying things a person can do, and it is nearly universal in older wisdom traditions for that reason. The consistent finding from people who work with the dying is that death-awareness shifts priorities in a predictable direction: towards relationships, contribution and presence, away from status and accumulation.
+
+**How do I stop feeling like time is running out?**
+Notice that urgency and priority are different. Panic produces motion; selection produces a life. Do the arithmetic once, pick two or three things for this season, and accept explicitly what you are not doing. The anxiety usually comes from an unacknowledged list of everything.
+
+**Where does the time actually go?**
+Track a week honestly. For most people the answer is sleep, work, commuting, caring, admin, and several hours a day of fragmented attention that leaves no trace. That last category is the one with the most available slack and the least visibility.
+
+**How do I make years feel less like they vanished?**
+Novelty, effort and attention stretch remembered time, which is why childhood summers felt long. That does not require a dramatic life — a new route, a new skill, a proper conversation, a place you have not been. Routine is efficient and it compresses memory.
+
+**How do I stop deferring the important thing?**
+Put it in the calendar before the demands arrive, not after. Pay yourself first in time, exactly as with money. Anything that waits for a gap will not get one.
+
+**What do people actually regret?**
+The pattern is consistent across accounts from palliative care: working too much, not staying in touch, not saying the true thing, not letting themselves be happy, and living someone else's expectations. Rarely: not achieving enough.
+
+**I have wasted years. Is it too late?**
+The arithmetic is the answer, not the reassurance. Do it: if you have decades, that is an enormous amount of weeks, and the only variable you control is what happens with them from now. Grieving the wasted time briefly is reasonable; using the present to keep grieving it is the actual waste.
+
+## Myths worth killing
+
+
+- **"There will be time later."** Later has other plans in it, and health is not guaranteed. The specific version — "I will visit more when things calm down" — is how people end up with a handful of visits left and no idea.
+- **"Productivity will buy me time."** Getting faster generates more demand. Selection buys time; efficiency does not.
+- **"You can have it all."** Every yes is thousands of noes. The alternative to sacrifice is not everything; it is nothing in particular.
+- **"Busy means important."** They are only loosely related and frequently inversely.
+- **"I will enjoy it once it is finished."** The next thing arrives immediately. This is the real thing, not preparation for it.
+- **"Multitasking gets more out of the day."** It gets more inputs into the day and less lived experience out of it.
+
+## When it goes wrong
+
+
+**You are panicking rather than choosing.** Mortality is meant to be a selection tool, not an accelerant. If it is producing frantic activity rather than clearer priorities, you are using it wrong. Pick two things and let the rest go, explicitly.
+
+**Someone you love is running out of time.** Increase the frequency rather than planning something grand. Say the true thing now — the gratitude, the admiration, the apology. Deathbed conversations are a bad plan and many people never get one.
+
+**You cannot stop thinking about it.** Persistent, distressing preoccupation with death is different from reflection on finitude and responds well to treatment. See [Mental Health & Getting Help](#/module/mind/mental-health-and-getting-help).
+
 ## Go deeper
 
 - *Four Thousand Weeks*, Oliver Burkeman — the best modern treatment of finitude.

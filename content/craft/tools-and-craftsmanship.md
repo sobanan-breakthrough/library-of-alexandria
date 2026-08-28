@@ -85,6 +85,49 @@ Hearing loss and lung damage are cumulative and permanent, and both arrive from 
 - [ ] Automate one repetitive task
 - [ ] Put a monthly tool check in the calendar
 
+## Common questions
+
+
+**What are the ten keyboard shortcuts worth learning first?**
+Undo, redo, copy, cut, paste, save, find, switch application, switch tab, and select-all — then the two or three specific to whatever you use most. Measured against a working life, this is one of the highest-return twenty minutes available.
+
+**How do I actually sharpen a knife?**
+A whetstone or a guided system, a consistent angle, light pressure, alternating sides, finishing with a honing rod. Ten minutes on video and one practice knife is enough to learn it, and it changes your relationship with every edged tool you own. A blunt knife causes more injuries than a sharp one because it slips.
+
+**Cheap tools or expensive?**
+Cheap for anything you use occasionally; quality for anything you use weekly or where failure is dangerous. The order matters: buy cheap, find out what you actually use, then upgrade those specific things.
+
+**What safety equipment is genuinely non-negotiable?**
+Eye protection for anything that can throw a fragment, hearing protection for power tools, a proper mask for dust and fumes, and gloves where snagging is not a risk. Hearing loss and lung damage are cumulative and irreversible, and they arrive from many short unprotected exposures rather than one dramatic event.
+
+**How do I stop losing tools?**
+A place for each thing and returning it there. A shadow board or a drawer insert makes the absence visible, which is the whole mechanism. The time cost of putting things back is always lower than the time cost of looking.
+
+**What is worth automating?**
+Anything you do identically more than a few times a week. A template, a macro, a keyboard expansion, a jig, a checklist. The skill of noticing repetition is more valuable than any specific automation.
+
+**Digital tools keep changing. What is worth learning deeply?**
+The things that have been stable for decades: a text editor, a spreadsheet, a file system, version control, the command line, and touch typing. Application-specific knowledge decays; those do not.
+
+## Myths worth killing
+
+
+- **"A craftsman never blames the tools."** They also never use bad ones twice. The saying is about excuses, not about tolerating rubbish.
+- **"Buying the pro version will make me better."** It will make you the same, with more money spent and more settings to misconfigure.
+- **"Reading the manual is for people who cannot work it out."** It is the fastest available route to the parts nobody works out.
+- **"Maintenance is a chore separate from the work."** It is part of the craft, it is cheaper than replacement, and neglected tools produce worse results.
+- **"I will just do this one quickly without the mask."** The five-minute job with no protection is when injuries and exposures happen.
+- **"My workflow is fine."** A workflow you dislike but tolerate is a tax you pay daily. An afternoon of setup usually pays back within a fortnight.
+
+## When it goes wrong
+
+
+**A tool is fighting you.** Stop and check three things: is it sharp, is it the right tool, and is the workpiece properly held. Force is almost always the wrong answer and is how both work and hands get damaged.
+
+**You have hurt yourself.** Stop for the day, even if it seems minor. Continuing after an injury with reduced attention is how the second, worse injury happens. See [First Aid & Emergencies](#/module/body/first-aid-and-emergencies).
+
+**You have inherited a mess of a workspace.** Clear one surface completely and keep it clear. Order propagates outward from a single maintained space more reliably than from a weekend blitz.
+
 ## Go deeper
 
 - [iFixit](https://www.ifixit.com/) — repair and maintenance guides, free.

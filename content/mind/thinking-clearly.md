@@ -99,6 +99,48 @@ Notice that none of this requires knowing anything about hair. It is the same se
 - [ ] Convert one news statistic into absolute numbers out of 1,000 people
 - [ ] Say "I don't know" once, deliberately, when you would normally guess
 
+## Common questions
+
+
+**How do I know when to trust an expert?**
+Ask three things: is this within their actual field, does their claim match the weight of evidence in that field, and what happens to them if they are wrong? Expertise is domain-specific and does not transfer — a brilliant physicist has no special authority on nutrition. Where a field has a strong consensus, an individual dissenter needs extraordinary evidence, not just credentials.
+
+**Is it not arrogant to assign percentages to my beliefs?**
+The opposite. Saying "70% confident" is a public admission that you might be wrong, and it lets you be scored later. Certainty is the arrogant option. The discipline of writing predictions down and checking them is the single fastest route to well-calibrated judgement.
+
+**How do I argue with someone who will not engage with evidence?**
+Usually you cannot, and usually the disagreement is not really about the evidence. Try locating the actual crux: "What would you need to see to change your mind?" If there is no answer, you are in a values or identity disagreement, and treating it as a factual one will fail. Sometimes the correct move is to stop.
+
+**Everyone says "do your own research". Is that good advice?**
+It is good advice and it is usually done badly. Real research means seeking out the strongest case against your position, reading primary sources, and noting what would falsify you. What it usually means in practice is searching until you find agreement. The test is whether your research has ever changed your conclusion.
+
+**How do I avoid being manipulated?**
+Watch for the mechanism rather than the content: manufactured urgency, flattery of your identity, an in-group under threat, a single villain explaining everything, and any argument that makes you feel more certain the more emotive it gets. Slow down on anything that arrives with pressure attached.
+
+**Is there a difference between being sceptical and being cynical?**
+A large one. Scepticism is proportioning belief to evidence, which means sometimes accepting things. Cynicism is a blanket prior that everything is corrupt, which requires no evidence and no updating — it is a way of feeling sophisticated while thinking less.
+
+## Myths worth killing
+
+
+- **"Smart people are harder to fool."** Intelligence often makes motivated reasoning *more* effective, because you can construct better justifications. Calibration, not IQ, is the protective factor.
+- **"Bias is something other people have."** Knowing the list of biases correlates with spotting them in others, not in yourself. The only reliable countermeasures are external: predictions on record, disagreeing colleagues, decision rules set in advance.
+- **"Correlation never implies causation."** It is evidence about causation, just weak on its own. The honest position is to ask what else could produce the pattern, not to dismiss all observational data.
+- **"There are two sides to every story."** There are usually many, and they are rarely of equal weight. False balance is its own distortion.
+- **"Extraordinary claims just need extraordinary passion."** They need extraordinary evidence. Confidence is free to produce.
+- **"Changing your mind is weakness."** It is the only observable evidence that you were reasoning rather than defending.
+
+## When it goes wrong
+
+
+**You realise you have been confidently wrong in public.** Say so, plainly, once, and move on. The reputational cost of a clean correction is far lower than people fear, and the cost of defending an untenable position is far higher.
+
+**You cannot tell which of two experts to believe.** Look for the meta-signals: who addresses the other's strongest argument, who publishes corrections, whose predictions have been checked, who profits. If it stays unresolved, "I don't know yet" is a legitimate and underused position.
+
+**You are stuck in an argument going nowhere.** Switch from claims to cruxes. "What is the one fact that, if it went the other way, would change your view?" If neither of you can answer, name that and stop.
+
+**You notice you only read things you agree with.** Add two credible sources that annoy you, and read them for the strongest point rather than the weakest. The goal is not balance for its own sake; it is knowing what the other case actually is.
+
 ## Go deeper
 
 - *Thinking, Fast and Slow*, Daniel Kahneman — the canonical account (note that some individual studies have since been contested; the framework holds).

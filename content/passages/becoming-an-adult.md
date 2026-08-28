@@ -106,6 +106,49 @@ That is a gap in the system, not a fact about your worth. Free advocacy exists a
 - [ ] Write your one-page emergency sheet and give a copy to someone
 - [ ] Find one specialist organisation for your situation
 
+## Common questions
+
+
+**What is the actual list of things to sort in the first year?**
+Register to vote, register with a GP and dentist, get your documents into one place, open a current account and a separate savings account, check your tax code on your first payslip, understand your workplace pension, get contents insurance if you have anything worth replacing, and find out what you are entitled to. That is most of it, and almost none of it is taught.
+
+**Nobody will tell me what my payslip means.**
+Then read it against [Tax & Payslips](#/module/money/tax-and-payslips) once, properly, and ask payroll about anything you cannot name. Being the person who checks their own payslip at 18 puts you ahead of most adults, and it catches real errors.
+
+**How do I build credit from nothing?**
+Be on the electoral register at your address, hold one account and use it responsibly, pay every bill on time by direct debit, and avoid multiple credit applications in a short window. A thin file is treated with suspicion, so a small amount of well-managed credit over a couple of years is genuinely useful. Avoid buy-now-pay-later, which is credit with a friendly interface.
+
+**I have no guarantor and cannot rent anywhere.**
+Common and genuinely unfair. Options that sometimes work: a rent guarantor service, paying several months in advance where lawful, a council or charity rent deposit scheme, a landlord who accepts a larger deposit, or a houseshare where the existing tenants hold the tenancy. Care leavers and estranged students have specific schemes — ask by name.
+
+**What should I do if I have to leave home suddenly?**
+Take documents, medication, phone, charger and any money you have. Contact the council's housing team the same day and say you are homeless or at risk — they have legal duties triggered by contact. Under-25s can call [The Mix](https://www.themix.org.uk/); Shelter's helpline is **0808 800 4444**. Sofa-surfing counts as homeless and it is worth registering as such early.
+
+**Everyone else seems to know how to be an adult.**
+They do not. Competence at this is entirely learnable and largely invisible, and the people who look fluent were usually taught by someone. That is precisely the gap this library exists to fill.
+
+**When do I stop being on my parents' everything?**
+It varies by system and by product — insurance, phone contracts, healthcare records, benefits, tax. Work through it deliberately rather than discovering it at a bad moment, and be aware that being financially entangled with family you do not trust is a specific risk worth untangling early.
+
+## Myths worth killing
+
+
+- **"You will feel like an adult at some point."** Almost nobody reports this. The feeling does not arrive; the competence does.
+- **"Asking for help means you have failed."** It is the central skill of adulthood, and the people who look most capable ask the most.
+- **"You have to have it worked out by 25."** Career paths are non-linear for most people now. Deciding late is normal; deciding never is the problem.
+- **"Credit cards are dangerous, avoid them."** Used carelessly, yes. A card paid in full monthly builds the file that gets you a tenancy and a mortgage, and adds purchase protections.
+- **"Renting is throwing money away."** It buys flexibility and someone else's maintenance liability. Whether buying is better is arithmetic and circumstance, not a moral fact.
+- **"Nobody checks."** Employers verify qualifications, landlords check references and credit, and insurers check declarations. Lies surface at the worst moment.
+
+## When it goes wrong
+
+
+**You have missed something official and it has escalated.** Contact them anyway, immediately, and ask about late applications, appeals and payment plans. Almost every system treats late engagement far better than silence.
+
+**You are being pressured for money by family.** This is more common than it is discussed, and it is a boundary problem with a financial shape. Separate accounts, no shared access, and a rehearsed sentence: "I can't do that." See [Boundaries & Consent](#/module/people/boundaries-and-consent).
+
+**You have no adult you can ask.** Then use the institutional ones, who are paid and obliged to help: Citizens Advice, a students' union adviser, a personal adviser if you are a care leaver, a GP, a librarian, a union rep. It is not the same as a parent and it is real help.
+
 ## Go deeper
 
 - [The Mix](https://www.themix.org.uk/) — free support and information for under-25s on everything in this module.

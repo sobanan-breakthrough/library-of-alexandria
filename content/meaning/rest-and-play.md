@@ -87,6 +87,52 @@ By month three it was the load-bearing hour of the week, and colleagues had lear
 - [ ] Recover one thing you loved at twelve
 - [ ] Notice guilt while resting, and name it rather than obeying it
 
+## Common questions
+
+
+**Why am I still tired after a weekend off?**
+Because you probably rested one kind of tiredness and not the one you had. Physical tiredness wants sleep; mental tiredness wants a walk without input; social tiredness wants solitude; sensory tiredness wants quiet and no screen. Scrolling in a dark room is sensory input, not sensory rest, which is why an evening of it restores nothing.
+
+**Is burnout the same as being tired?**
+No. Burnout is an occupational syndrome with three components — exhaustion, cynicism or detachment, and reduced efficacy — and it responds to changes in workload, control, reward, community, fairness and values rather than to a holiday. A week off treats the symptom and returns you to the cause.
+
+**How much rest do I actually need?**
+Enough that you are not borrowing from tomorrow, which for most people means daily unfilled time, a weekly protected stop, and periodic longer breaks. The recurring stop matters more than its length; a fixed weekly evening beats an annual fortnight.
+
+**I feel guilty resting. How do I stop?**
+Partly by reframing — rest is a requirement rather than a reward, and the evidence on recovery, consolidation and creative insight supports that. Partly by scheduling it, because a booked commitment is easier to defend than a preference. Guilt during rest cancels most of the benefit, which is a practical reason to address it rather than a moral one.
+
+**What counts as play for an adult?**
+Anything intrinsically motivated, absorbing, and not instrumental. The test is whether you would still do it if nobody ever knew. The moment it is optimised for output, it stops working.
+
+**I have no time to rest — two jobs, caring, kids.**
+Then the honest answer is that this is a structural problem and not a personal failing, and the advice has to shrink accordingly: ten minutes, a walk without headphones, sitting down to eat, one hour a week that someone else covers. Rest and leisure are unequally distributed, and pretending otherwise is a way of blaming people for their circumstances.
+
+**Should I take a proper holiday or lots of short breaks?**
+Both do different work, and the evidence favours frequency for recovery. What matters most is psychological detachment — not thinking about work — which requires shutting things down properly and writing tomorrow's first task before you stop.
+
+## Myths worth killing
+
+
+- **"Rest is earned."** It is a physiological requirement. Nobody argues you have to earn breathing.
+- **"I will rest when this is finished."** The next thing arrives immediately. The plan requires a gap that never comes.
+- **"Scrolling is relaxing."** It is stimulation, and it usually leaves you emptier than before.
+- **"Sleeping in is lazy."** Chronic sleep debt is the most common form of unpaid rest, and no leisure compensates for it. See [Sleep](#/module/body/sleep).
+- **"Being busy is a virtue."** It is a status signal that has been thoroughly detached from usefulness.
+- **"Boredom is a problem to solve."** Unfilled attention is where consolidation, planning and remote association happen. It is a feature.
+- **"Optimised rest is better rest."** Tracked, measured, scheduled recovery is another performance, and it defeats the point.
+
+## When it goes wrong
+
+
+**You collapse rather than rest.** Pushing to exhaustion and recovering just enough to push again is a cycle, not a strategy. Insert a small recurring stop before you need it; retroactive rest is always more expensive.
+
+**You cannot switch off.** Write tomorrow's first task down. The unfinished loop is what keeps the mind running, and externalising it is what releases it.
+
+**Your hobby has become a job.** Either accept it as work and find a new unmonetised thing, or deliberately protect a corner of it that no one sees.
+
+**You have nothing you enjoy.** Recover what you liked at twelve — drawing, football, building, reading, being outside. The answer is often still correct. If genuinely nothing appeals and that is new, treat it as a possible symptom rather than a preference.
+
 ## Go deeper
 
 - *Rest*, Alex Soojung-Kim Pang — the research on how serious workers actually rest.

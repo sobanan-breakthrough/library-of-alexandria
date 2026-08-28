@@ -98,6 +98,49 @@ Instead of defending: "That's an interesting way to see it." Then nothing. The p
 - [ ] If care is involved, get the division written down with your siblings
 - [ ] Have the practical conversation while everyone is well
 
+## Common questions
+
+
+**Do I have to keep seeing family who hurt me?**
+No. Obligation is cultural and moral rather than legal for adult relationships, and reduced contact is a valid setting between full contact and none. What you owe is your own decision, made deliberately rather than by default or by dread.
+
+**How do I stop being cast in the same role?**
+Change your own move. Decline the bait, ask a question instead of defending, leave the room, do not accept the job you always get given. Families are systems, and a system reorganises when one part behaves differently — usually after a period of pushback that feels like proof you were wrong.
+
+**My siblings do nothing and I do everything.**
+Name it explicitly and early, in writing, with a list. Divide by task, money and time rather than by vague willingness. Resentment accumulated silently for five years and then detonated is the standard failure, and it damages the caring as well as the relationship. See [Caring for Someone](#/module/passages/caring-for-someone).
+
+**My parents are ageing and will not discuss it.**
+Open with a practical, low-threat question rather than mortality: where do you keep the insurance documents, who is your doctor, what would you want if you could not stay at home. Most older people want the conversation and are waiting to be asked. See [Ageing & The End](#/module/passages/ageing-and-the-end).
+
+**How do I handle relatives whose politics are unbearable?**
+Decide in advance what is closed, say so once, and enforce it by leaving the topic rather than winning it. Nobody has ever been argued out of an identity across a dinner table. The choice is a relationship with limits or no relationship, and both are legitimate.
+
+**What if I do not want children and my family will not accept it?**
+It is not a negotiation and you do not need to justify it. One sentence, repeated without new material, and a willingness to end the conversation. Their disappointment is theirs to manage.
+
+**I am estranged and everyone treats it as a tragedy I caused.**
+Estrangement is usually the end of a long process rather than an event, and the person who leaves is usually the one who was hurt. You do not owe anyone the evidence. Support exists specifically for estranged adults, and it is not the same as reconciliation counselling.
+
+## Myths worth killing
+
+
+- **"Blood is thicker than water."** Frequently used to demand tolerance nobody would extend to a friend. Behaviour matters more than relatedness.
+- **"They did their best."** Sometimes true, and it does not cancel the effect. Both can be held at once without either erasing the other.
+- **"Forgiveness means restored access."** You can forgive and still change the terms. Reconciliation is a separate decision.
+- **"Cutting off is always the answer."** It is one tool. Reduced, boundaried contact is often more sustainable and less costly.
+- **"Chosen family is a consolation prize."** For many people, including those rejected for who they are, it is the functional family.
+- **"Time will sort it out."** Time plus avoidance preserves patterns almost perfectly, and tends to hand them to the next generation.
+
+## When it goes wrong
+
+
+**A crisis has forced everyone together.** Deal with the immediate practicalities first and explicitly defer the history: "We can have that conversation, and not this week." Crises are the worst possible venue for litigating the past.
+
+**You are the executor / the one holding the money.** Get everything in writing, keep records of every decision and expense, communicate proactively even when it is unwelcome, and get professional advice paid from the estate. Inheritance destroys more sibling relationships than almost anything else, and transparency is the only real protection.
+
+**You have realised you are repeating it with your own children.** Noticing is most of it, and an unforced apology to a child of any age is one of the most powerful things available to you. Family-systems therapy exists precisely for this and works.
+
 ## Go deeper
 
 - *Adult Children of Emotionally Immature Parents*, Lindsay Gibson — the most useful single book many people find on this.

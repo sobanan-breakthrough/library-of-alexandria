@@ -100,6 +100,49 @@ You know what your role is for and who depends on it, you have asked for feedbac
 - [ ] Feedback asked for, and acted on
 - [ ] Your hours and capacity stated honestly from the start
 
+## Common questions
+
+
+**What do I do in the first week?**
+Read your contract and probation terms, sort payroll and pension details, check your tax code on the first payslip, learn the systems while asking is expected, meet as many people as you can, and write everything down. Ask for a 30-day check-in if nobody offers one.
+
+**How do I ask questions without looking stupid?**
+Batch them, ask several at once, and show what you have already tried: "I have looked at the handbook and the shared drive — where does X live?" Never guess on anything affecting safety, money or a customer. Being asked twice is fine; needing to be told twice is what gets noticed.
+
+**What is the etiquette on hours, lunch and messaging?**
+Watch for a fortnight and then match, and ask directly rather than inferring: "What is normal here for finishing time?" The unwritten rules are the ones that cause the friction, and asking about them reads as conscientious rather than naive.
+
+**Everyone seems to know each other and I feel outside it.**
+Normal for the first two months. The fix is proximity and small repeated contact: eat where people eat, volunteer for the low-stakes social thing once, and learn names fast. You do not have to be everyone's friend; you have to be someone people are comfortable asking for help.
+
+**My manager is bad. What do I do?**
+Distinguish disorganised from harmful. For disorganised: manage upwards — short written summaries, confirmed priorities, deadlines proposed by you. For harmful — bullying, discrimination, unsafe practice — document with dates, use the formal route, and get a union or adviser involved early. See [Workplace Rights](#/module/work/workplace-rights).
+
+**How do I ask for training or progression?**
+Early and specifically. "What would I need to demonstrate to move to the next band, and can we review in six months?" Vague enthusiasm gets nothing; a dated, specific, evidenced request gets a conversation.
+
+**When is it too early to leave?**
+There is no honourable minimum, and short stints do need explaining later. If it is genuinely wrong — unsafe, misrepresented, or damaging your health — leaving early is the right call and one clean sentence covers it afterwards.
+
+## Myths worth killing
+
+
+- **"Keep your head down for the first year."** Reliability yes, invisibility no. People who ask good questions and write things down are noticed favourably.
+- **"You should say yes to everything."** Over-committing and then missing the thing that mattered is worse than a well-judged no.
+- **"Working late shows commitment."** Sometimes it shows poor prioritisation. What is visible and valued is delivering what you said by when you said.
+- **"Probation means no rights."** You have most statutory rights from day one.
+- **"Nobody reads work messaging."** Assume anything on a work system can be read by the employer, and that it may be disclosed in a dispute.
+- **"Hide your mistakes until you can fix them."** Early disclosure with a proposed fix builds trust. Concealment is the single fastest way to damage a new reputation.
+
+## When it goes wrong
+
+
+**You made a significant mistake.** Report it immediately, with what happened, the impact, and your proposed fix. Every experienced person has done this. The ones who are trusted are the ones who said so first.
+
+**You are drowning.** Say so in writing with specifics and a proposal: "I have A, B and C due Friday and capacity for two. Which should slip?" That is a competent request, not a complaint, and it moves the decision to where it belongs.
+
+**Three months in and it is clearly wrong.** Give it one honest conversation about what would need to change. Then start looking, quietly and without burning anything. Employment is easier to search from than unemployment.
+
 ## Go deeper
 
 - [Acas — starting a job](https://www.acas.org.uk/) — the formal framework, free (UK).

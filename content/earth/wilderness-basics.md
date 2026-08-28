@@ -99,6 +99,53 @@ At 5pm, in the dark, in cloud, with a hypothermic member and a dead phone, they 
 - [ ] Register for emergency SMS if your area has weak signal
 - [ ] Rehearse the STOP protocol out loud, so it is available when you are frightened
 
+## Common questions
+
+
+**What actually goes in a day pack?**
+Waterproof jacket and trousers, a warm insulating layer, hat and gloves, head torch with spare battery, whistle, water, more food than you plan to eat, a small first aid kit, a foil survival bag or bivvy, map and compass, sun protection, a fully charged phone and a power bank. That list weighs little and covers the great majority of days that go wrong.
+
+**How do I purify water in the field?**
+Boiling is the most reliable — a rolling boil is sufficient. A filter of appropriate pore size handles bacteria and protozoa but not viruses; chemical treatment handles most pathogens but needs contact time and tastes of it. Carry one method and know its limits. Clear, fast-flowing water high above habitation is lower risk, and no water source is guaranteed.
+
+**What are the actual signs of hypothermia?**
+Shivering first, then the pattern worth memorising: fumbling, stumbling, mumbling, grumbling. Then confusion and, dangerously, a loss of insight — people deny they are cold and resist help. Confusion is the point at which this is an emergency. Get them out of wind, insulate from the ground, replace wet layers, and give warm sweet drinks only if fully conscious.
+
+**And heat illness?**
+Heat exhaustion is heavy sweating, weakness, headache, nausea, cramps — move to shade, cool actively, rehydrate. Heat stroke is confusion, collapse, and skin that may be hot and dry, and it is a medical emergency: cool aggressively with whatever water you have, and call for help immediately.
+
+**How do I call for help with no signal?**
+Try anyway — emergency calls can use any network. Move higher if it is safe. Many countries have an emergency SMS service you must register for *in advance*, which works on weaker signal than a call. Six whistle blasts, repeated, and a torch at night. Stay put and visible.
+
+**Should I light a fire?**
+Only where it is legal and safe, and increasingly it is neither — wildfire risk has made open fires unlawful in many areas and seasons. A stove is more useful and far more reliable. If you do build one: clear ground, never on peat, and drown it completely before leaving.
+
+**Do I need to worry about animals?**
+In temperate Europe, barely — ticks are the real risk, and Lyme disease is worth knowing about. Check for ticks after every walk in long grass, remove them with a proper tool as soon as possible, and see a doctor if a spreading rash or flu-like illness follows. In other regions, the local advice about large animals genuinely matters.
+
+## Myths worth killing
+
+
+- **"You can drink from a clear stream."** Clarity says nothing about pathogens, and livestock upstream is common.
+- **"Alcohol warms you up."** It causes peripheral vasodilation, which loses core heat, and it impairs the judgement you need most.
+- **"Eat snow if you have no water."** It costs body heat to melt and can accelerate hypothermia. Melt it first if you can.
+- **"You should always keep moving to stay warm."** Only if you are going somewhere useful. Wandering while cold, wet and disorientated is how people are found a long way from where they were expected.
+- **"Cotton is fine in summer."** Wet cotton strips heat efficiently, and hypothermia is common at temperatures well above freezing when you add wind and rain.
+- **"Rescue is quick."** Rescue teams are usually volunteers who must be called out, assemble, and walk in. Assume hours, and be able to survive them.
+
+## When it goes wrong
+
+
+**You are lost.** STOP: Stop, Think, Observe, Plan. Sit down. Almost every bad outcome involves continuing to move while disorientated and tired. Establish your last certain position, then either return to it or navigate to something unmissable.
+
+**Someone is injured and cannot walk.** Insulate them from the ground immediately — the ground steals more heat than the air — get them out of the wind, then call for help with a grid reference or what3words if you have it. Do not split the group unless you must, and never send one person alone.
+
+**You are going to be out overnight unplanned.** Shelter and warmth before anything else: out of the wind, off the ground, into every layer you have and the survival bag. Conserve phone battery for one call. Signal at intervals. This is survivable with the kit above and dangerous without it.
+
+::: safety In an emergency outdoors
+UK: call **999**, ask for police, then mountain rescue or the coastguard. Register for **emergency SMS (999 texts)** before you need it. Always leave your route and expected return time with someone — this single free act is the most effective safety measure available.
+:::
+
 ## Go deeper
 
 - [Mountaineering Scotland — skills](https://www.mountaineering.scot/safety-and-skills) and [BMC — hill skills](https://www.thebmc.co.uk/) — free, authoritative.

@@ -98,6 +98,49 @@ The petition had 800 signatures and did nothing on its own. What worked was a na
 - [ ] Turn up where the decision is actually made
 - [ ] Record and celebrate the win, however partial
 
+## Common questions
+
+
+**Where do I start if I have never done this?**
+Find out who has the legal authority to give you what you want, and write the ask in one sentence. Everything else follows from those two things. If you cannot name the person who can say yes, you do not yet have a campaign — you have a grievance.
+
+**How many people do I actually need?**
+Fewer than you think for a local decision. A dozen organised residents who turn up to a planning or licensing committee, having read the papers, routinely change outcomes, because almost nobody else attends. National change needs orders of magnitude more, plus institutional allies.
+
+**Do petitions work?**
+Rarely on their own. Their value is building a contactable list and demonstrating scale. A petition with 5,000 signatures and no follow-up action is a mailing list; a petition that delivers 200 of those people to a meeting is leverage.
+
+**What is the escalation ladder?**
+Private request, public request, media and allies, institutional levers — regulator, ombudsman, councillor, legal challenge — then collective action, then economic or electoral pressure. Skipping to the top loses you the moral high ground and burns your leverage in the first week.
+
+**How do I get media coverage?**
+Give them a story rather than an issue: a specific person, a specific harm, a document nobody has seen, a deadline. Local media are far more accessible than national and often more effective for local decisions. Have a named spokesperson, two sentences, and a photograph.
+
+**How do I keep people involved?**
+Give everyone a small specific job at the first meeting, end every meeting with a decision, and mark wins publicly. People leave meetings that only discuss things. Involvement retains people far better than agreement does.
+
+**Will I get in trouble?**
+Know the law on protest, assembly and employment in your jurisdiction before you act, and know it accurately rather than from social media. Legal observers, a named contact, and knowing your rights on arrest cover most risk. If you are on a visa, have caring responsibilities, or are in a regulated profession, the calculus is genuinely different and worth thinking through in advance.
+
+## Myths worth killing
+
+
+- **"Awareness is the goal."** Attention that reaches no decision-maker is noise. Awareness is a means; a decision is the end.
+- **"Going viral changes policy."** Occasionally. Usually it changes nothing without an organised follow-through aimed at someone specific.
+- **"You need a charismatic leader."** You need three people who can each run a meeting. Founder-dependent campaigns die when the founder burns out.
+- **"Insiders sell out."** Insider and outsider strategies work together; most wins involve someone in the room and someone applying pressure outside it.
+- **"Purity first."** Alienating potential allies for internal purity shrinks your base, which is the one resource you have.
+- **"Nobody ever asks me because I have nothing to offer."** Almost nobody is asked. The ask is the mechanism, and most people say yes to something small and specific.
+
+## When it goes wrong
+
+
+**You lost the decision.** Ask what the next decision point is — appeals, review dates, the next budget cycle, the next election — and whether the process itself was lawful. Many campaigns win on the second attempt with the list they built on the first.
+
+**The group has fractured.** Usually about strategy or credit rather than aims. Return to the one-page plan: target, ask, next three actions. Written shared purpose survives personality conflict better than goodwill does.
+
+**You are the only one still doing it.** That is the point at which campaigns quietly end. Either recruit and delegate genuinely — including the parts you enjoy — or declare a stop, mark what was achieved, and rest. Neither is failure.
+
 ## Go deeper
 
 - *Rules for Radicals*, Saul Alinsky — the foundational text on tactics and power.

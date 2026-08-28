@@ -82,6 +82,48 @@ Twenty minutes. The alternative is not zero minutes — it is a bad hour in six 
 - [ ] A password manager installed
 - [ ] An annual review date set: insurance, energy, broadband, subscriptions, benefits, will
 
+## Common questions
+
+
+**Where do I even start with a pile of unopened post?**
+Open all of it in one sitting, sort into three piles — act now, keep, bin — and do not read anything properly on the first pass. Then handle the "act now" pile by deadline order. The dread is nearly always worse than the contents, and the contents get worse the longer they wait.
+
+**What should I actually keep, and for how long?**
+Tax records six years; payslips and annual statements six years; property and mortgage documents while you own it plus six; insurance while active plus any claim history; receipts for the life of a warranty or expensive item; utility bills a year; anything connected to a dispute, indefinitely. Digital copies are fine for almost everything.
+
+**How do I keep track of deadlines?**
+One calendar, everything in it, with a reminder two weeks before. The highest-value entries are the ones nobody chases you about: insurance and tenancy renewals, passport and visa expiry, MOT and vehicle tax, benefit reviews, and any appeal window — which are usually short and absolute.
+
+**Is it safe to keep everything on my phone?**
+As the primary copy, no. Keep an offline copy of essential identity documents and a paper note of where things are. Being locked out of an email account can mean being locked out of your identity, so protect that account hardest. See [Digital Safety & Privacy](#/module/civic/digital-safety-and-privacy).
+
+**How do I stop overpaying on renewals?**
+Diarise every renewal a month ahead and treat auto-renewal as a price rise, which it usually is for existing customers. Insurance, broadband, energy and mobile are the big four. One hour a year is frequently the best-paid hour in a household budget.
+
+**I have ADHD / I am chronically ill and none of this sticks.**
+Then design for the bad days, not the good ones. Fewer categories, one physical inbox, automatic payments for everything possible, calendar reminders rather than memory, and a trusted person who knows where the file is. Reduce the number of decisions rather than trying harder.
+
+**Do I need to keep paper at all?**
+A little. Identity documents, wills, property deeds where they exist, and a printed note of accounts and where things are kept. Everything else can be scanned, named consistently, and backed up in two places.
+
+## Myths worth killing
+
+
+- **"Ignoring it buys time."** It converts a letter into a fine, a fine into enforcement, and a manageable problem into a credit-file problem.
+- **"Official letters are always right."** Errors are common in tax codes, benefit decisions, parking notices and utility bills. Many decisions have a short appeal window and a high overturn rate.
+- **"I will remember."** Nobody does. The system exists so you do not have to.
+- **"Scanning everything is the system."** A folder of unnamed scans is a second pile. Naming convention plus one location is the system.
+- **"One person can handle the household admin."** Until they are ill or gone, and nobody else can access anything. Both adults should know where the file is and how to get in.
+
+## When it goes wrong
+
+
+**You have missed a deadline.** Contact them immediately anyway. Late engagement is treated far better than none, and many bodies have a discretion to accept late applications with a reason. Ask specifically whether a late appeal or a review is possible.
+
+**You cannot find a critical document.** Most can be replaced: birth certificates, passports, tax records, tenancy copies, bank statements. Start with whoever issued it. Build the replacement time into whatever deadline you are facing and tell the other party you have applied.
+
+**A letter is threatening enforcement.** Do not ignore it and do not panic-pay. Get free advice the same week — the threat is frequently overstated, and where it is not, early contact is what secures a payment plan. See [Debt & Credit](#/module/money/debt-and-credit).
+
 ## Go deeper
 
 - [Citizens Advice](https://www.citizensadvice.org.uk/) — free help with almost any official letter or process (UK).

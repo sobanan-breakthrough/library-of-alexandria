@@ -94,6 +94,44 @@ A new starter is put on an emergency tax code because a P45 arrived late. They o
 - [ ] Look for unclaimed reliefs: uniform, professional fees, working from home
 - [ ] Save every payslip and annual statement somewhere you will find them
 
+## Common questions
+
+
+**My tax code changed and my pay dropped. What do I do?**
+Check the code against your circumstances on the tax authority's site or app, because a wrong code is the commonest cause of overpaying. Codes marked emergency, or applied when you start a job without the right paperwork, frequently overcharge. Overpayments are refundable, usually for several past years, and you claim them rather than being sent them.
+
+**Is a pay rise ever not worth taking?**
+Almost never, and the "I would lose money" belief is nearly always wrong, because higher rates apply only to the income above each threshold. The genuine edge cases are specific cliff-edges: losing a means-tested benefit, crossing a childcare-support threshold, or a band where an allowance is withdrawn. Check the specific rule rather than assuming.
+
+**Should I opt out of the workplace pension to take home more?**
+Very rarely. You give up the employer contribution and the tax relief, which together often mean each £1 you would have taken home costs you £2 or more of eventual pension. If cashflow is genuinely impossible, reduce rather than opt out, and set a date to reverse it.
+
+**Can my employer deduct money for a till shortfall or a broken item?**
+Usually only where a contractual term or a statute permits it, and never in a way that takes you below the minimum wage for most workers. Unlawful deductions are recoverable, and the deadline to claim is short. See [Workplace Rights](#/module/work/workplace-rights).
+
+**I have a second job / side income. What do I need to do?**
+Two employments are handled through your tax code, and the second is often taxed at a flat rate that turns out wrong — check it. Self-employed income above a small threshold usually requires registering and filing a return. Undeclared cash income is the tax authority's problem and eventually yours, with interest and penalties.
+
+**What can I actually claim back?**
+Depends on the system, but commonly: work expenses you paid yourself, uniform and tool costs, professional subscriptions, mileage in your own vehicle for work travel, a working-from-home allowance where one exists, and tax relief on charitable giving and pension contributions. Keep receipts; claims are usually retrospective.
+
+**I have had a letter saying I owe tax and I cannot pay it.**
+Contact them early, before the deadline. Payment plans are routine and are far easier to arrange before enforcement starts. Interest accrues but penalties for engaging are much lower than for silence.
+
+## Myths worth killing
+
+
+- **"Tax is too complicated to understand."** The structure — gross pay, deductions, an annual reconciliation — is simple. The complexity lives in edge cases most people never touch.
+- **"Payroll is always right."** It is software plus a human, both fallible, and errors run in the employer's favour more often than yours.
+- **"Cash in hand is a good deal."** No payslip means no sick pay, no holiday pay, no pension, no evidence of income for a tenancy or mortgage, no protection if you are hurt — and the liability may still be yours.
+- **"An accountant is only for rich people."** For anyone self-employed, a competent accountant usually pays for themselves in claimed deductions and avoided penalties.
+- **"Refunds arrive automatically."** Sometimes. Often not. Nobody is checking on your behalf.
+
+## Where this differs by country
+
+
+Everything numerical in this module is UK-specific and dated; the *structure* is near-universal. Find, for your country: the tax authority's own website, how your identifier works, whether employers withhold at source or you file yourself, the thresholds and rates, whether social insurance contributions build entitlement you should check for gaps, and what free advice exists for low incomes. Treat commercial tax-refund websites with suspicion — many charge a large percentage of a refund you could claim free in twenty minutes.
+
 ## Go deeper
 
 - [GOV.UK — income tax and payslips](https://www.gov.uk/browse/tax) — official, free, includes tax code checkers.

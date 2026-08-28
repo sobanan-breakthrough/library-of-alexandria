@@ -111,6 +111,54 @@ Prepare these once and reshape them for almost any question.
 - [ ] Route, name, time and printed CV sorted the night before
 - [ ] Thank-you email drafted in advance
 
+## Common questions
+
+
+**How much should I tailor each application?**
+Enough that a reader can see the match without effort, which usually means rewriting the top third and the cover letter and leaving the history alone. A master CV plus a targeted top section is the efficient compromise.
+
+**What is the actual answer to "tell me about yourself"?**
+Ninety seconds, three beats: where you are now and what you do, the two most relevant things you have done, and why this role specifically. Not a biography, not childhood, not a list of hobbies. Rehearse it until it sounds unrehearsed.
+
+**And "what is your greatest weakness"?**
+A real one, with the work you have done on it, and no humblebrag. "I under-communicate when I am under pressure — I now send a Friday summary whether or not anyone asked, because a manager told me she was guessing." Fake answers are transparent and cost you credibility.
+
+**They asked about salary expectations first. What do I say?**
+Deflect once, then give a researched range with a source: "I would rather understand the scope first — what is the band for this role?" If pressed, "Based on comparable roles I have seen at £X–£Y, I would be looking in that range." In several jurisdictions employers may not ask your current salary; in some they must publish the band.
+
+**What do I ask them?**
+Three questions about the work: what does success look like at six months, what does the team find hardest right now, and how are decisions made. Then one about process: what are the next steps and when. Never open with holiday or hours; ask those once an offer exists.
+
+**How do I handle a competency question when I have no example?**
+Use the nearest true analogue and say so. "I have not managed a team formally. The closest is when I coordinated four volunteers on X — here is what I did." Never invent. Interviewers probe, and a fabricated example collapses within two follow-up questions.
+
+**Video interviews — what actually matters?**
+Camera at eye level, light on your face rather than behind you, a plain background, tested audio, and something to look at near the lens so you are not reading your own face. Have your notes off-camera. Log in five minutes early and have a phone number for them in case the platform fails.
+
+**Is it worth following up after rejection?**
+Yes. A short, gracious note asking for one piece of specific feedback gets a reply often enough to be worth it, and it occasionally produces the next role when a second vacancy opens. It is the cheapest coaching available.
+
+## Myths worth killing
+
+
+- **"Confidence is what they are assessing."** They are assessing evidence and fit. Nervous and specific beats smooth and vague.
+- **"You must never say you do not know."** "I do not know — here is how I would find out" is a strong answer in most technical and professional settings.
+- **"Long answers show depth."** Rambling reads as disorganised. Answer, evidence, stop. Silence afterwards is theirs to fill.
+- **"You should always say you are a perfectionist."** Interviewers have heard it thousands of times and score it as evasion.
+- **"A creative CV stands out."** Graphics, columns and tables get mangled by parsers, and in most sectors novelty reads as a lack of judgement.
+- **"They can tell how much you want it."** They can tell how much you have prepared, which is the version of wanting it that they can actually observe.
+
+## When it goes wrong
+
+
+**You froze in the interview.** Say so and reset: "Can I come back to that? I want to give you a real example." Interviewers do not mind, and recovering well is itself a signal. Afterwards, write the answer you wish you had given — it will be there next time.
+
+**You got asked something discriminatory.** Questions about pregnancy plans, marital status, religion, disability unrelated to the role, or age are unlawful in many places. You can deflect to the underlying concern — "If you are asking about availability, I am available for the full shift pattern" — and you can decline. Note it down; you may want to complain, and it is also useful information about the employer.
+
+**You lied and got the job.** Correct it now rather than later. Verified dishonesty is a dismissal ground and can void a contract, and the discovery risk only grows.
+
+**You accepted verbally and the written terms are worse.** The written terms are what count. Raise the discrepancy in writing, immediately and factually, before you resign anything.
+
 ## Go deeper
 
 - [National Careers Service — interviews](https://nationalcareers.service.gov.uk/careers-advice) — free templates and guidance (UK).

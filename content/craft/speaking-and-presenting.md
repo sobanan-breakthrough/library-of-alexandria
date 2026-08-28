@@ -88,6 +88,49 @@ You can say your key message in one sentence, you rehearse aloud, you finish on 
 - [ ] Prepare answers to the three hardest questions, including one "I don't know"
 - [ ] Record yourself once, and watch it
 
+## Common questions
+
+
+**I am terrified. What actually helps in the moment?**
+A long slow exhale before you start, feet planted, and your first line learned by heart so automaticity carries you through the peak. Reframe the arousal as excitement rather than fear — it is largely the same physiological state and the relabelling measurably improves performance. Nerves fade within the first minute if you keep going.
+
+**Should I memorise or improvise?**
+Learn the structure, the first line and the last line; improvise the middle. Fully memorised scripts collapse badly when you are interrupted or lose your place, and they sound recited.
+
+**How many slides for twenty minutes?**
+Fewer than you think, and the count matters less than one idea per slide with large text. If your slides can be read as a document, you have written a document and are now reading it aloud, which is the commonest failure in professional presenting.
+
+**What do I do about questions I cannot answer?**
+"I do not know — I will find out and come back to you by Friday." It is a strong answer in almost every professional setting, and far better than an invented one. Prepare for the three hardest questions in advance and you will rarely need it.
+
+**How do I handle a hostile question?**
+Acknowledge, answer the legitimate part, do not accept a false premise, and do not get drawn into a second round. "That is a fair concern about cost. The figure is X, and here is why." If someone is grandstanding rather than asking, offer to continue afterwards and move on.
+
+**Nobody looks engaged. What do I do?**
+Change something physical: pause, move, ask a question, or shorten. A room reads as flat for many reasons that are not about you — the hour, the temperature, the previous speaker. Do not accelerate, which is the instinct and makes it worse.
+
+**Is it worth recording myself?**
+Once. It is unpleasant and unusually informative, revealing filler words, pace and posture that no amount of self-monitoring catches. Then stop, because watching yourself repeatedly becomes its own anxiety.
+
+## Myths worth killing
+
+
+- **"Picture them naked / imagine friendly faces."** Distraction techniques that mostly add cognitive load. Preparation and breathing do the work.
+- **"Never read from notes."** Notes are fine and reassuring. Reading every word is the problem.
+- **"You must not use filler words."** Everyone does. A pause is better, and hunting them mid-sentence makes you worse.
+- **"More detail proves expertise."** Detail beyond what the audience can hold reads as poor judgement. Expertise shows in what you leave out.
+- **"Charisma is innate."** Most of what reads as charisma is structure, pacing, eye contact and rehearsal.
+- **"You should apologise for nerves."** They had not noticed. Now they will watch for it.
+
+## When it goes wrong
+
+
+**You lost your place.** Stop, look at your notes, and say "let me pick that up again". Two seconds of visible calm reads far better than a scramble.
+
+**The technology failed.** Have the talk in your head and one printed copy. If slides die, say "I will talk you through it" and continue — audiences are forgiving about equipment and unforgiving about panic.
+
+**You overran badly.** Cut to your final point and land it. Never speed up to fit everything in; the audience remembers the ending, not the material you skipped.
+
 ## Go deeper
 
 - *Talk Like TED*, Carmine Gallo — patterns from the most-watched talks.

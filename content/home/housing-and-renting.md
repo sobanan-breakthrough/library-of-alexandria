@@ -111,6 +111,48 @@ The landlord refused. The tenant raised a free dispute with the deposit protecti
 - [ ] Diarise the end of the fixed term, three months ahead
 - [ ] Save your national housing advice line in your phone
 
+## Common questions
+
+
+**The landlord will not do repairs. What is the escalation?**
+Report in writing with photographs and a date. Follow up with a deadline. Then contact the council's environmental health team, who can inspect and serve notice — this is the step most tenants never take and it is the one with teeth. Keep every message. Do not withhold rent: it creates arrears and grounds for eviction, and it weakens an otherwise strong position.
+
+**Can they enter without telling me?**
+Generally no. Most tenancies require reasonable notice — commonly 24 hours — and entry at a reasonable time, except in a genuine emergency. Repeated unannounced entry can amount to harassment, which is a criminal offence in some jurisdictions.
+
+**They are keeping my deposit. What can I do?**
+If it is in a statutory protection scheme, use the scheme's free dispute resolution, which decides on evidence rather than assertion. This is why dated move-in photographs matter more than anything else you do. If the deposit was never protected when it should have been, the landlord may owe you a penalty of several times the deposit.
+
+**What is the difference between a section 21 and a section 8 notice?**
+In England, historically: a section 21 was a no-fault notice requiring no reason, and a section 8 alleges a specific ground such as arrears. Reform legislation has been changing this, so check the current position. In both cases a notice is not an eviction — the landlord must then get a court order, and only court-appointed enforcement agents can remove you.
+
+**Can I be evicted for complaining?**
+Retaliatory eviction after a disrepair complaint is restricted in some jurisdictions, and a landlord who has not provided required safety documents may be unable to use the no-fault route at all. Complaining in writing is what creates the record that protects you.
+
+**Mould keeps coming back and they say it is my fault.**
+Most household mould is condensation, driven by moisture, cold surfaces and inadequate ventilation — which is frequently a building problem: no extractor fans, single glazing, cold bridging, broken heating. "Open a window" is not a lawful discharge of a repairing obligation where the building is the cause. Environmental health can determine which it is.
+
+**My housemate has left and stopped paying.**
+On a joint tenancy you are jointly liable for the whole rent, which surprises people every year. Get advice quickly, talk to the landlord about a replacement, and check whether the tenancy can be varied. This is the main reason to know a housemate's finances before signing.
+
+**I am being made homeless. What do I do first?**
+Contact the council's housing team the same day, before you leave — many places have legal prevention duties that are triggered by early contact and are much weaker once you are already homeless. Do not leave voluntarily before taking advice; leaving can remove your rights to help.
+
+## Myths worth killing
+
+
+- **"A landlord can evict me in two weeks."** A notice period is not an eviction. Only a court order enforced by court-appointed agents can remove you, and that takes months.
+- **"Verbal tenancies are not real."** They are legally binding. They are simply harder to prove.
+- **"If I signed it, it is enforceable."** Unfair and unlawful terms appear in tenancy agreements routinely and are not enforceable merely because you signed.
+- **"The agent works for me."** Letting agents are paid by the landlord.
+- **"Withholding rent is leverage."** It is the fastest way to convert a disrepair case into an arrears case.
+- **"Lodgers and licensees have no rights."** Fewer, but not none, and your actual legal status depends on the facts rather than the label on the paperwork.
+
+## Where this differs by country
+
+
+This is England-focused and dated 2026, and housing law differs sharply even within the UK — Scotland and Wales have materially stronger tenant protections. Find out for where you live: whether deposits must be protected and how, what notice periods and grounds apply, whether there is rent control or rent-increase limits, what the repairing obligation covers, which body inspects disrepair, whether letting fees are banned, and what homelessness duty the local authority owes you. UK: [Shelter](https://england.shelter.org.uk/) **0808 800 4444**, Shelter Scotland, Shelter Cymru, Housing Rights NI.
+
 ## Go deeper
 
 - [Shelter](https://england.shelter.org.uk/) — the definitive free guidance on every housing situation (England).

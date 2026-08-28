@@ -90,6 +90,54 @@ Rough guidance for a temperate northern-hemisphere climate. Adjust to your own f
 - [ ] Start a growing diary: what you sowed, when, what happened
 - [ ] Find your nearest community garden or allotment waiting list
 
+## Common questions
+
+
+**I have a windowsill and no garden. What can I actually grow?**
+Herbs — basil, mint, chives, parsley — and cut-and-come-again salad leaves, which give weeks of harvest from one sowing. Spring onions and radishes work in a deep pot. Anything that fruits (tomatoes, chillies) needs six hours of direct sun, so it depends which way the window faces.
+
+**How do I know if I have enough light?**
+Watch the spot for a day and count hours of direct sun. Six or more means you can attempt fruiting crops; three to five suits leaves, herbs and roots; less than three means leafy greens in summer and not much else. No amount of care compensates for a dark corner, and this is the single commonest reason beginners fail.
+
+**How often should I water?**
+Push a finger in to the second knuckle. Dry means water thoroughly until it runs from the bottom; damp means wait. Watering little and often produces shallow roots and weak plants, and overwatering kills more houseplants and seedlings than drought does.
+
+**Do I need to buy compost every year?**
+No, and making your own is the single best thing you can do for growing. Roughly equal green waste (peelings, grass, coffee grounds) and brown waste (cardboard, dry leaves, paper), kept damp and turned occasionally. Avoid meat, dairy and cooked food in an open heap. A small bin or a worm bin works on a balcony.
+
+**Should I avoid peat?**
+Yes. Peat extraction releases carbon from bogs that took millennia to form and destroys rare habitat, and it is being phased out for retail sale in several countries. Peat-free composts have improved considerably; they hold water differently, so water a little more attentively at first.
+
+**What is the cheapest way to start?**
+Seeds rather than plants, saved yogurt pots and takeaway trays with holes punched in, one bag of compost, and a windowsill. Many councils and community gardens give away compost or run seed swaps. A packet of salad seed costs less than one supermarket bag and produces many.
+
+**Everything I plant dies. What am I missing?**
+Usually one of four things: not enough light, overwatering, sowing at the wrong time for your frost dates, or transplanting seedlings too young. Fix light first, then watering. And accept that everyone kills plants — that is the curriculum, not the failure.
+
+**Is it worth growing food to save money?**
+Marginally for staples, considerably for herbs, salad and soft fruit — the things that are expensive per gram and deteriorate fast in transit. The stronger returns are the ones that are harder to price: better food, time outdoors, and one of the better-evidenced activities for mental health.
+
+## Myths worth killing
+
+
+- **"You need a garden."** A windowsill, a balcony, a doorstep, a community plot or a shared allotment all work.
+- **"Green fingers are innate."** It is knowledge and attention: light, water, timing, soil. All learnable and mostly written down.
+- **"Organic means no pesticides."** It means restricted inputs under a standard, not none.
+- **"More fertiliser means more growth."** Over-feeding produces weak, sappy growth that pests prefer, and runs off into watercourses. Build soil instead.
+- **"You should clear all the weeds and dead material."** Some cover protects soil, retains moisture and shelters predators. Bare soil in winter is a loss.
+- **"Slugs need pellets."** Barriers, evening patrols, encouraging birds, hedgehogs and beetles, and accepting a share of losses all work. Metaldehyde pellets are banned in several places for good reason.
+
+## When it goes wrong
+
+
+**Leaves are yellowing.** Most often overwatering, then nutrient shortage, then not enough light. Check the soil moisture before feeding anything.
+
+**Something is eating everything.** Look at night with a torch — most damage is slugs and snails. Holes with a slime trail, notched leaf edges (weevils), or curled tips with sticky residue (aphids) each point somewhere different. Identify before treating.
+
+**Your seedlings are tall, pale and floppy.** Not enough light, sown too early. Move them to the brightest place, reduce warmth, and next year sow later — two weeks early loses more crops than two weeks late.
+
+**You have a glut and it is going to waste.** Sow small amounts every few weeks rather than everything at once. For this year: freeze, pickle, or give it away — a glut given to neighbours is how growing communities start.
+
 ## Go deeper
 
 - [RHS — grow your own](https://www.rhs.org.uk/vegetables) — free, reliable, region-specific advice.

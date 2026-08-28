@@ -92,6 +92,50 @@ Precision is the whole skill. When people say "stressed" or "angry" they are usu
 - [ ] Agree the 90-second rule with yourself for messages and money
 - [ ] Ask someone "do you want thoughts, or do you want me to just listen?"
 
+## Common questions
+
+
+**Is it healthy to cry, or is it losing control?**
+Crying is a normal regulatory response, not a failure of one. Suppressing emotional expression has measurable physiological costs. The thing worth developing is not the absence of tears but the ability to feel strongly and still choose your next action.
+
+**What is the difference between regulation and suppression?**
+Suppression is holding the expression in while the internal state continues, and it costs cognitive resources and raises physiological load. Regulation is changing the state — by naming it, altering your breathing, reframing the situation, or changing your circumstances. Suppression rebounds; regulation resolves.
+
+**How do I stop overthinking at night?**
+Rumination is a habit of retelling rather than a problem-solving process, and it thrives in the dark with no competing input. What helps: writing the worry and the next concrete action on paper before bed, getting out of bed if you have been circling for twenty minutes, and treating 2am as a time when your judgement is genuinely unreliable rather than unusually clear.
+
+**Is anger a bad emotion?**
+No. Anger is information about a boundary being crossed or a value being violated, and it powers a great deal of necessary change. What causes damage is unregulated *expression* — and, less obviously, chronic suppressed anger, which tends to leak as contempt or turn inward.
+
+**Does venting help?**
+Not usually in the form people mean. Repeatedly rehearsing a grievance tends to amplify it. What helps is being heard once, accurately, and then moving to what you will do. Physical discharge — a hard walk — does more for the body than another retelling.
+
+**I do not seem to feel much at all.**
+Emotional numbness is a real state, not an absence of a problem. It is common in depression, after trauma, under sustained stress, and as a side effect of some medication. Start with naming the flatness itself and take it to a clinician rather than waiting for it to lift.
+
+**My reactions seem much bigger than other people's.**
+Sensitivity is partly constitutional and partly learned, and a history of unpredictability or danger reliably produces a faster alarm. That is an explanation, not a life sentence: the skills here work, and trauma-informed therapy works better where the alarm was installed early.
+
+## Myths worth killing
+
+
+- **"Emotions are irrational."** They are fast appraisals with a physical component. Frequently right about what matters, often wrong about the details, and never safely ignored.
+- **"You should not feel this way."** Feelings are not opinions to be corrected. What can be examined is the story attached to them.
+- **"Positive thinking fixes it."** Forced positivity suppresses the signal without addressing the cause, and reads to others as inauthentic. Accurate reframing is different from cheerfulness.
+- **"Time heals everything."** Time plus processing heals a great deal. Time plus avoidance preserves things remarkably well.
+- **"Talking about it makes it worse."** Structured talking with someone competent reliably helps. Unstructured rumination with someone who fuels it can make things worse — which is what people are usually remembering.
+
+## When it goes wrong
+
+
+**You said something you cannot take back.** Repair fast, specifically, without a "but": name what you did, acknowledge the impact, do not explain your reasons yet, and change the behaviour. See [Conflict & Repair](#/module/people/conflict-and-repair).
+
+**You are flooded and cannot think.** Stop the conversation with a stated return: "I am too heated to be fair. Thirty minutes, then I want to finish this." Then move your body and slow your exhale. Do not negotiate anything until arousal drops.
+
+**You are regulating with drink, food, spending or scrolling.** All four work, quickly, and all four teach your nervous system that the feeling is intolerable. Substitute something with a similar speed — cold water, a walk, phoning someone — before trying to remove the crutch.
+
+**It is not shifting at all.** Persistent low mood, anxiety or numbness for weeks, or any thought of harming yourself, is a health matter rather than a regulation-skills matter. See [Mental Health & Getting Help](#/module/mind/mental-health-and-getting-help).
+
 ## Go deeper
 
 - *Permission to Feel*, Marc Brackett — emotional literacy, from the researcher who built the schools programme.

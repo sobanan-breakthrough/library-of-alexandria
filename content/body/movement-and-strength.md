@@ -82,6 +82,48 @@ Nothing in that sequence requires a gym, and every step is "slightly more than l
 - [ ] Anchor a daily walk to something you already do
 - [ ] Write one line per session in a log — date, movement, reps
 
+## Common questions
+
+
+**I have not exercised in years and I am intimidated. Where do I actually start?**
+Walking, today, for ten minutes. Then twice a week add six bodyweight movements — a squat to a chair, a hip hinge holding something light, a push against a wall or the floor, a pull on anything you can hang from or row, a carry of shopping, and a plank or dead hang. Two sets of each. That is a complete programme, it costs nothing, and it will make you stronger for months before you need a gym.
+
+**Do I need a gym?**
+No. You need progressive resistance, which a gym makes convenient. Bodyweight progressions, a couple of adjustable dumbbells, resistance bands, or heavy household objects all work. The barrier for most people is not equipment, it is a repeatable slot in the week.
+
+**Is cardio or weights better?**
+They do different jobs and the evidence supports both. Aerobic work buys cardiovascular and metabolic health; resistance work buys muscle, bone density, insulin sensitivity and the strength that keeps you independent later. If you can only do one, resistance training becomes more important with age, and walking is the cheapest aerobic base there is.
+
+**How sore should I be?**
+Soreness is a poor measure of anything. It reflects novelty more than effectiveness, fades as you adapt, and is not required for progress. Pain that is sharp, joint-centred, or worse the next day is a signal to back off; general muscle ache that eases with movement is normal.
+
+**How much protein do I need if I am lifting?**
+Roughly 1.4–2.0 g per kilogram of bodyweight per day is the range with reasonable evidence for people training seriously. Most people managing to eat enough total food get most of the way there. Timing matters far less than the daily total.
+
+**I have a bad back or knee. Should I avoid loading it?**
+Usually the opposite, but get it assessed first. For most non-specific back pain, graded loading and movement outperform rest, and prolonged rest makes things worse. That is a general statement, not a diagnosis — a physiotherapist is the right person to tell you which movements to start with and which to leave alone for now.
+
+## Myths worth killing
+
+
+- **"No pain, no gain."** Discomfort under effort is expected. Pain is information you should act on.
+- **"Lifting weights makes women bulky."** Muscle grows slowly and requires deliberate surplus. What resistance training reliably produces is strength, bone density and shape, not accidental mass.
+- **"You can target fat loss in one area."** Spot reduction does not work. You can strengthen a region; where fat comes off is not under local control.
+- **"Stretching before exercise prevents injury."** Static stretching before activity does not reduce injury risk and can briefly reduce power. Warm up by moving; save long holds for after or a separate session.
+- **"It is too late for me."** Resistance training builds strength and muscle in people in their eighties and nineties. Starting late produces large gains precisely because there is so much to recover.
+- **"You need to sweat for an hour."** Three ten-minute blocks give most of the benefit of one thirty-minute block, and the difference between something and nothing dwarfs the difference between good and optimal.
+
+## When it goes wrong
+
+
+**You stopped for three weeks and feel like a failure.** Stopping is part of every training life. Restart at 60% of your previous volume for a fortnight; you will be back within a month. The only failure mode that matters is treating a gap as a verdict.
+
+**You are training hard and getting worse.** Check sleep, food and total life stress before adding more training. Progress is the adaptation to load, and adaptation is paid for outside the session.
+
+**Something hurts.** Stop that movement, not all movement. Keep training everything else while you get the painful thing looked at — total rest costs you the fitness that protects the joint.
+
+**You have no time.** Ten minutes, twice a week, permanently, beats an hour-long plan you abandon in March. Attach it to something you already do rather than finding a new slot.
+
 ## Go deeper
 
 - [WHO — Physical activity](https://www.who.int/news-room/fact-sheets/detail/physical-activity) — the global guideline and the evidence behind it.

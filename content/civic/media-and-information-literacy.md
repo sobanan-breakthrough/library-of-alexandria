@@ -83,6 +83,49 @@ Total: about four minutes, one of them spent on the abstract. The conclusion is 
 - [ ] Publicly correct something you shared and got wrong
 - [ ] Find the corrections page of your main news source
 
+## Common questions
+
+
+**How do I check something quickly?**
+Open a new tab and search the claim plus "fact check", then search the outlet's name to see what others say about it. That is lateral reading, it takes ninety seconds, and it is what distinguishes professional fact-checkers from everyone else. Do not evaluate a source by staring harder at the source.
+
+**How do I spot an AI-generated image or video?**
+Increasingly you cannot from the pixels, and the tells that existed last year are already gone. Use provenance instead: who published it first, where else does it appear, does any established outlet carry it, does a reverse image search find an older original. Treat "it looks real" as worthless evidence.
+
+**Everyone says the media is biased. Who should I read?**
+Assume every outlet has a perspective and a business model, then read two or three credible ones with different priors on the same story. What you are looking for is the facts they all report — that is usually the solid core — and the framing they differ on, which tells you where the judgement lies.
+
+**Is Wikipedia trustworthy?**
+For established topics, it is a good starting point and unusually transparent about its own disputes — read the talk page and the citations. For contested current events, active political figures and anything with a commercial interest, treat it as a lead rather than a source, and follow the footnotes.
+
+**How do I talk to a relative who believes something false?**
+Not by winning. Ridicule and evidence dumps entrench people, because the belief is usually attached to identity and belonging. What has some evidence behind it: staying in relationship, asking how they came to that view, asking what would change their mind, and offering a way to update without humiliation. Frequently the right goal is keeping the relationship intact so a change becomes possible later.
+
+**What are the signs a story is engineered to be shared?**
+A spike of moral outrage, a single villain who explains everything, an in-group under threat, urgency, a number with no denominator, and no named source. Feel the spike, then wait 24 hours. Early reporting on chaotic events is reliably wrong in specifics.
+
+**Should I share something if I am not sure?**
+No. Sharing to condemn spreads it identically, and screenshots have no provenance. If it matters, verify first; if it does not matter, you have lost nothing.
+
+## Myths worth killing
+
+
+- **"I can tell when I am being manipulated."** Effective manipulation feels like reaching your own conclusion. Everyone believes they are the exception.
+- **"Mainstream media lies, so I trust independent sources."** Institutional journalism has editors, corrections and libel exposure. Independent sources vary from excellent to entirely unaccountable — judge each by its error-correction, not its label.
+- **"Doing my own research beats trusting experts."** Reading widely is good. It is not a substitute for a field's error-correction machinery, and confident amateurs are the easiest people to mislead.
+- **"A padlock, a .org domain or a professional design signals reliability."** None of them signal anything about accuracy.
+- **"If it is trending it must matter."** Trending measures engagement, which optimises for outrage and novelty rather than importance.
+- **"Corrections mean an outlet is unreliable."** The opposite: outlets that never appear to be wrong are the ones not checking.
+
+## When it goes wrong
+
+
+**You shared something false.** Correct it publicly in the same place, once, without a long defence. This is the single most useful thing anyone does for their own information hygiene, and it is rare enough to be noticed.
+
+**You cannot resolve who is right.** Say "I don't know yet" and stop. Suspended judgement is a legitimate destination and is far more useful than a coin-flip conviction.
+
+**You have realised your whole information diet agrees with you.** Add two sources that irritate you and read them for their strongest argument. Then notice which of your beliefs you have never seen challenged.
+
 ## Go deeper
 
 - [Full Fact](https://fullfact.org/) and [Snopes](https://www.snopes.com/) — independent fact-checking.

@@ -87,6 +87,49 @@ Write what would honestly be said about you now. Then what you would want said. 
 - [ ] Set one regular contribution commitment to someone other than yourself
 - [ ] Diarise a review in three months
 
+## Common questions
+
+
+**What if I do not have a passion?**
+Most people do not, and the expectation that you should is a modern and fairly cruel invention. Interest is largely built by competence: get slightly good at something useful, notice which parts hold your attention, and do more of those. Purpose assembles from that, rather than arriving as a revelation.
+
+**How do I find out what my values actually are?**
+Look at last month's discretionary time and money. That is your revealed value set, and it is frequently uncomfortable next to your stated one. The gap is not a moral failure; it is the agenda.
+
+**Is it selfish to want a meaningful life when I have bills to pay?**
+No, and the framing is backwards. Purpose does not require scale or money — raising a child well, keeping a neighbourhood decent, doing honest work, being reliably kind all qualify. What costs money is the version sold by people whose purpose is selling it.
+
+**My job is meaningless. Should I leave?**
+Maybe, and check the cheaper options first: whether meaning can come from the craft rather than the mission, from the people, or from something outside work entirely. Plenty of people sustain a good life with a job that pays for it and a purpose located elsewhere. That is a legitimate arrangement, not a failure.
+
+**How do I decide between two good options?**
+Write both futures out in detail, then notice which one you keep adding to. Also apply the ten-year test — which will you regret not trying — and the reversibility test, because a reversible choice deserves less deliberation than an irreversible one.
+
+**I achieved the thing and feel nothing.**
+Extremely common and worth taking seriously rather than pathologising. Achievement delivers status, which is not meaning; meaning tends to be relational and ongoing. The useful question is not "what next" but "who was that for".
+
+**Everything feels pointless.**
+If that is a philosophical position, it is worth arguing with. If it is a pervasive flatness that has lasted weeks, has taken the pleasure out of things you used to enjoy, and is not shifting, that is a health question first. See [Mental Health & Getting Help](#/module/mind/mental-health-and-getting-help).
+
+## Myths worth killing
+
+
+- **"Everyone has one true calling."** There is no evidence for this and considerable evidence that people build several meaningful lives in sequence.
+- **"Find yourself first, then act."** Action generates the information. Introspection alone tends to produce elaborate theories about a person who has not been tested.
+- **"Follow your passion."** Reliably advises people to abandon developing competence for a feeling. Follow curiosity, build skill, and let passion follow.
+- **"Purpose must be big."** Scale is not the measure. A small, consistent contribution to specific people is what most people describe at the end.
+- **"If it were my purpose it would feel easy."** Meaningful work is frequently the hardest work. Ease is a poor signal.
+- **"You can decide your values without doing anything."** Values you have never paid a cost for are preferences.
+
+## When it goes wrong
+
+
+**You have been chasing someone else's ambition.** Usually a parent's, a culture's, or a feed's. Naming whose it is is most of the work. Then run one small experiment in a direction that is yours and see what happens to your attention.
+
+**A life stage has ended — the job, the caring, the children leaving.** Purpose reconstruction after a role ends is a normal task, not a crisis, and it takes months rather than a weekend. Volunteer, learn something, and expect the first few attempts to be wrong.
+
+**You are paralysed by wanting to choose correctly.** Set a decision deadline and pick. Most of these choices are reversible, and the cost of a year of deliberation exceeds the cost of a wrong turn you correct in six months.
+
 ## Go deeper
 
 - *Man's Search for Meaning*, Viktor Frankl — the foundational account of meaning under extremity.

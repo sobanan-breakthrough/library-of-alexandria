@@ -76,6 +76,47 @@ By day 14 the pattern usually holds without effort. If it does not, the problem 
 - [ ] Decide the 30-minute landing strip: what you will actually do, in order
 - [ ] Write tomorrow's first task on paper, so your brain can stop holding it
 
+## Common questions
+
+
+**I sleep five hours and feel fine. Am I one of the rare short sleepers?**
+Almost certainly not. True short sleepers are a very small fraction of the population, and the defining feature is that they wake refreshed with no daytime sleepiness and no caffeine dependence. The catch is that chronic sleep restriction degrades your ability to judge your own impairment, so "I feel fine" is exactly what a sleep-deprived brain reports. A fair test: on a week with no alarm, do you sleep substantially longer? If yes, you were running a debt.
+
+**Is it bad to nap?**
+Naps are useful and normal. Keep them under about 25 minutes and before mid-afternoon, and they top you up without stealing that night's sleep pressure. A 90-minute nap at 6pm will wreck your bedtime. If you suddenly need daily naps when you did not before, that is worth mentioning to a doctor.
+
+**I work nights. What can I actually do?**
+Shift work is genuinely hard on the body and the honest answer is that you are managing damage, not eliminating it. What helps: keep your sleep schedule as consistent as your rota allows, wear sunglasses on the commute home so morning light does not reset your clock, make the bedroom properly dark, guard a fixed sleep block that housemates and family respect, and treat caffeine as a tool with a cut-off rather than a habit. Rotating forwards (days → evenings → nights) is easier to adapt to than rotating backwards.
+
+**Should I use a sleep tracker?**
+Only if it makes you act differently. Trackers are reasonable at estimating time asleep and poor at staging sleep. There is a documented pattern of people becoming anxious about their scores and sleeping worse as a result. If you already know your sleep is short, you do not need a device to confirm it — you need an earlier bedtime.
+
+**What about sleeping tablets?**
+Prescription hypnotics work in the short term and carry tolerance, dependence and next-day impairment. That is why guidelines put **CBT-I** — cognitive behavioural therapy for insomnia — ahead of medication for long-term insomnia. Over-the-counter antihistamine sleep aids cause sedation rather than normal sleep and lose effect within days. If you are already on tablets, do not stop abruptly; talk to the prescriber.
+
+**My partner snores and I cannot sleep. Whose problem is this?**
+Both of yours, and possibly a medical one. Loud snoring with pauses in breathing, gasping, or waking unrefreshed points to sleep apnoea, which is common, treatable, and genuinely dangerous untreated — it raises cardiovascular risk and causes daytime sleepiness that kills people on roads. Separate bedrooms are a legitimate short-term fix and not a marital failure. Getting them assessed is the actual fix.
+
+## Myths worth killing
+
+
+- **"You can catch up at the weekend."** You can repay some sleep debt, but a long lie-in also shifts your clock later, which makes Monday worse. Frequency beats intensity.
+- **"Alcohol helps me sleep."** It shortens the time to unconsciousness and then fragments the second half of the night and suppresses REM. You wake at 4am because the sedative has worn off.
+- **"Everyone needs eight hours."** Adult need is a range, roughly 7–9 hours, and it varies between people. The target is waking rested, not hitting a number.
+- **"Blue light is the main problem with phones in bed."** Screen light matters less than the content. Feeds are engineered to be arousing; a paper book at the same brightness does not keep you up.
+- **"Older people need less sleep."** Need changes little; the *ability* to sleep in one consolidated block declines. Fragmented sleep in later life is common but not something to accept without checking for treatable causes.
+
+## When it goes wrong
+
+
+**You cannot fall asleep.** Get up. Sit somewhere dim and dull until you feel sleepy, then return. Lying awake trains your brain that bed is a place for being awake, which is the mechanism that turns a bad fortnight into chronic insomnia.
+
+**You fall asleep fine but wake at 3am.** Common, and often driven by alcohol, a warm room, a full bladder, stress, or waking naturally between cycles and then panicking about the clock. Turn the clock away. Do not check the time — knowing it converts a normal waking into a countdown.
+
+**You have been sleeping badly for months.** This is the point to stop self-managing and ask for CBT-I. It is the recommended first-line treatment, works for most people, and is available in some places as a free digital programme without a referral.
+
+**Everything is fine except you cannot get up.** Usually a clock problem, not a willpower problem. Anchor the wake time, get bright light within an hour, and let bedtime move earlier on its own. Two weeks of consistency does more than any alarm strategy.
+
 ## Go deeper
 
 - [NHS — Sleep and tiredness](https://www.nhs.uk/live-well/sleep-and-tiredness/) — free, plain-language, clinically reviewed.

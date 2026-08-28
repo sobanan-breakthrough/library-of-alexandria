@@ -72,6 +72,49 @@ A parent returning to work: the household budget you ran on a fifth of the incom
 - [ ] Find one person better than you who will give you honest feedback
 - [ ] Write down what you learned outside paid work, and count it
 
+## Common questions
+
+
+**I work in something unglamorous. What is my portfolio?**
+Evidence of the same shape as anyone else's: a problem, what you did, what changed. A cleaner can photograph a before and after and state the time taken. A carer can describe a difficult situation handled well, anonymised. A warehouse worker can show a process they redesigned and the error rate before and after. The medium is flexible; the structure is not.
+
+**Do certificates matter at all?**
+They matter where they are a licence to practise — gas, electrical, nursing, HGV, food hygiene, teaching, security — and much less where they are a course completion. A certificate proves attendance; work proves capability. Where a regulated ticket is required, get the ticket; otherwise, prefer building something.
+
+**How do I get experience when everyone wants experience?**
+Manufacture it. Do the work at small scale for a real user: a friend's business, a local charity, an open-source project, a community group, your current employer's neglected corner. It counts if it is real, produced an outcome, and someone will vouch for it. This is also the fastest route to a reference.
+
+**Is unpaid work ever acceptable?**
+Sometimes, tightly bounded, and often not lawful. A short, clearly educational placement or genuine volunteering for a charity differs from doing a worker's job for free. If you are doing set hours, under direction, on work the organisation depends on, that is usually employment with a minimum wage attached. See [Workplace Rights](#/module/work/workplace-rights).
+
+**How do I know which skill to learn next?**
+Read thirty adverts for the job you want and count words. The skill that appears most often and that you lack is your answer. Do that rather than choosing from a course catalogue, and re-run it annually.
+
+**AI can do the thing I was going to learn. What now?**
+Learn the layer these tools are worst at: judgement about what should be built, verification of whether output is correct, accountability for the result, physical work, and everything that depends on trust with a specific person. Being the person who can check the machine is more durable than being the person who produced what it now produces. See [AI Literacy](#/module/systems/ai-literacy).
+
+**I have lots of skills and no idea how to present them.**
+Pick one target role and ruthlessly discard everything that does not serve it. A focused claim beats a complete inventory. You can keep the rest for a different application.
+
+## Myths worth killing
+
+
+- **"Talent decides."** Deliberate practice with feedback decides most of the variance in most trades. Talent affects the early slope, not the ceiling.
+- **"You need a degree."** For some professions, legally yes. For a great many jobs it is a filter employers are actively loosening, and demonstrable work is a credible substitute.
+- **"More courses will make me ready."** Perpetual preparation is a comfortable way to avoid exposure. Ship something small instead.
+- **"Transferable skills are enough to claim."** Only with an example attached. "Good communicator" is noise; "wrote the shift handover process used by 14 staff" is a claim.
+- **"Your portfolio has to look designed."** It has to be legible and true. A clear document beats an unfinished website.
+- **"Nobody will care about work I did for free."** They care what you can do. The payment status of the practice is not the point.
+
+## When it goes wrong
+
+
+**You have built things and still get no interviews.** The problem is likely presentation, not substance: the evidence is not visible in the first thirty seconds of your CV, or not phrased in the employer's language. Put the strongest proof in the top third and mirror the advert's words.
+
+**You cannot get a reference.** Use whoever can speak to your work — a client, a colleague, a volunteer coordinator, a tutor, a supervisor from a previous role. Character references are acceptable in many processes. If a former employer will only confirm dates, say so up front rather than letting it look evasive.
+
+**Your skills have decayed after time out.** Name it and show the refresh: a recent small project, an updated certification, a month of deliberate practice. Employers discount old experience heavily and recent evidence heavily in your favour.
+
 ## Go deeper
 
 - [freeCodeCamp](https://www.freecodecamp.org/) and [The Odin Project](https://www.theodinproject.com/) — free, project-based technical curricula.

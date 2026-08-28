@@ -77,6 +77,49 @@ Song 29 was not the product of talent arriving. It was the product of twenty-eig
 - [ ] Find one critic and ask them a specific question
 - [ ] Take one walk with no input, every day
 
+## Common questions
+
+
+**How do I have ideas on demand?**
+You do not, and you do not need to. Set up the conditions and the ideas arrive as a by-product: broad input from outside your field, a capture system so nothing is lost, unfilled time for incubation, and a scheduled slot where you show up whether or not you feel like it. Volume plus feedback beats waiting for inspiration.
+
+**What is deliberate practice, specifically?**
+Working at the edge of your ability, on a defined sub-skill, with immediate feedback, repeated. Not playing the whole piece again — the four bars you keep fumbling, slowly, until they are clean. Ordinary repetition plateaus; this does not.
+
+**How much should I practise?**
+Consistently rather than heroically. Daily short sessions outperform weekly long ones for skill acquisition, because sleep consolidates between them. Fifteen focused minutes daily beats three hours on a Sunday.
+
+**Is it cheating to copy?**
+Every tradition teaches by imitation. Copy openly to understand the mechanism, attribute where relevant, then diverge. What is not acceptable is passing someone's work off as yours; what is entirely normal is reproducing a passage to learn how it was built.
+
+**How do I know if I am improving?**
+Keep the work. Six months of dated output is the only honest measure, and it also disproves the feeling of stasis that makes people quit. Add one specific thing you are working on improving, so progress is a claim you can test.
+
+**Should I monetise my hobby?**
+Be careful. Introducing payment reliably changes the activity, and for many people it removes the only thing they did purely for its own sake. If you do, protect a corner that stays unmonetised. See [Rest & Play](#/module/meaning/rest-and-play).
+
+**Where do I find the time?**
+By deciding what it replaces, which is the honest version of the question. Fifteen minutes exists in almost every life; it is usually currently occupied by a feed. If it genuinely does not exist — caring, two jobs, illness — then the answer is a smaller unit and no guilt, not more discipline.
+
+## Myths worth killing
+
+
+- **"Wait for inspiration."** Professionals work on a schedule and inspiration arrives during the work, not before it.
+- **"Creativity is a fixed trait."** It responds to volume, constraint, feedback and structure like other skills.
+- **"Constraints kill creativity."** Unlimited possibility is paralysing. A limit forces the decisions that make a piece.
+- **"Ten thousand hours."** The original research was about deliberate practice in narrow domains, not accumulated time. Unstructured hours plateau.
+- **"You need long uninterrupted stretches."** They help for some work, and daily short sessions build skill faster than rare long ones.
+- **"Being blocked means something is wrong with you."** Usually it means the unit is too large, the standard is too high for a first pass, or you are trying to generate and judge simultaneously.
+
+## When it goes wrong
+
+
+**You cannot start.** Separate generating from judging. Set a timer, produce deliberately bad work, and forbid yourself from editing until it stops. The block is nearly always the internal critic arriving too early.
+
+**You have lost interest in something you loved.** Check whether you monetised it, whether you added an audience, or whether you are simply tired. All three are reversible; the third one first.
+
+**You compare yourself to people ahead of you and stop.** Compare to your own dated work from six months ago. That is the only comparison with information in it.
+
 ## Go deeper
 
 - *The War of Art*, Steven Pressfield — on resistance, brief and bracing.

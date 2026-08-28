@@ -86,6 +86,49 @@ A fraud detection system that is "99% accurate" flagging rare fraud. A security 
 - [ ] Work out the doubling time of your own debt or savings with the rule of 70
 - [ ] Find the median as well as the mean for one figure that matters to you
 
+## Common questions
+
+
+**A screening test came back positive. How worried should I be?**
+Ask for the numbers, because base rates dominate. If a condition affects 1 in 1,000 people and a test is 99% accurate, then out of a million people you get about 1,000 true positives and about 10,000 false ones — so a positive result means roughly a 9% chance of having it. That is why screening programmes have second-stage tests, and why "99% accurate" is nearly meaningless on its own.
+
+**A drug "cuts your risk by 50%". Is that good?**
+Unknowable until you see the absolute numbers. Halving a risk from 4 in 10,000 to 2 in 10,000 is a genuine but tiny benefit; halving it from 40% to 20% is enormous. Relative figures are used in press releases precisely because they sound larger. Ask for the absolute risk and the number needed to treat.
+
+**How do I do a rough estimate of something I know nothing about?**
+Break it into factors you can guess within a factor of ten and multiply. How many piano tuners in a city: population, households with pianos, tunings per year, tunings per tuner per day, working days. You will land within an order of magnitude, which is usually enough to tell whether a claim is plausible.
+
+**What does "statistically significant" actually mean?**
+That the data would be unlikely if there were no real effect, at a conventional threshold. It says nothing about the size of the effect or whether it matters. A trivial difference in a huge sample can be significant; a large difference in a small sample may not be. Look for the effect size and the confidence interval.
+
+**How big does a sample need to be?**
+It depends on the effect you are trying to detect, but the intuition worth carrying is that the most extreme results always come from the smallest samples. A school of 30 pupils will top and bottom the league tables for statistical reasons alone.
+
+**What is the single most common trick in a chart?**
+A truncated vertical axis, which turns a 2% change into a cliff. After that: dual axes chosen to make two lines appear related, cumulative totals presented as if they were rates, and no denominator anywhere.
+
+**Averages keep misleading me. What should I ask for?**
+The median and the spread. Mean income, mean house price and mean waiting time are all dragged by extremes. "Average" without a stated definition is a warning sign.
+
+## Myths worth killing
+
+
+- **"Numbers do not lie."** Numbers are selected, framed and scaled by people. The arithmetic is honest; the presentation frequently is not.
+- **"Correlation never implies causation."** It is weak evidence about causation, not zero. The honest question is what else could produce the pattern.
+- **"A big sample means a good study."** A large biased sample is a precisely measured wrong answer.
+- **"Precision means accuracy."** "£4,283.71 per household" is not more reliable for having pennies in it.
+- **"My experience is data."** It is a sample of one, chosen non-randomly by the fact that it happened to you.
+- **"Anecdotes are worthless."** They are excellent for generating hypotheses and terrible for testing them.
+
+## When it goes wrong
+
+
+**You cannot follow the maths in a claim.** Reduce it to "out of 1,000 people, how many?" Almost every risk statistic becomes clear in that format, and if it cannot be expressed that way, ask why.
+
+**Two studies disagree.** Look for a systematic review, which is the field's own attempt to weigh them. Then check sample sizes, populations and who funded each.
+
+**You have realised a decision you made was based on a misread number.** Change it. The sunk cost of a bad decision is not a reason to continue, and revisiting is the whole point of getting better at this.
+
 ## Go deeper
 
 - *The Art of Statistics*, David Spiegelhalter — the best general-audience book on this, by a statistician who cares about public understanding.

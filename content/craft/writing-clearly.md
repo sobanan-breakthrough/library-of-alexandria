@@ -96,6 +96,49 @@ Photographs and the thermostat reading are attached."
 - [ ] Replace one abstraction with a number
 - [ ] If it is difficult or angry, sleep on it before sending
 
+## Common questions
+
+
+**How do I start when I am staring at a blank page?**
+Write the purpose sentence first: "After reading this, the reader will ___." Then write badly and fast, on purpose, to the end. First drafts exist to get the material out; trying to write well on the first pass is the main cause of blank pages.
+
+**How long should it be?**
+As long as the reader needs and no longer. For most professional writing, one page is generous and the point belongs in the first paragraph. If you cannot say what it is for in a sentence, the length is not the problem.
+
+**What is the single most effective edit?**
+Read it aloud. Every awkward sentence, missing breath and buried point becomes audible. After that: cut a quarter, put the conclusion first, and replace nominalisations — "conduct an investigation" becomes "investigate".
+
+**Is passive voice always wrong?**
+No. It is right when the actor is unknown, irrelevant, or deliberately de-emphasised — "the samples were contaminated" is fine. It is wrong when it hides who acted, which is often precisely why it was chosen. Notice which you are doing.
+
+**How do I write something difficult — a complaint, a resignation, bad news?**
+Facts, chronologically, with dates. No adjectives about the other party. State what you want and by when. Then leave it overnight and cut every sentence written for your own satisfaction rather than the reader's decision. Anger in writing reads as unreliability, which loses you the argument.
+
+**Should I use AI to draft?**
+It is genuinely useful for structure, alternatives and a first pass at something you will heavily rewrite. The risk is that it produces competent, empty prose that you stop noticing is empty, and that writing is how you find out whether you understood. Use it as a foil, not a ghost. See [AI Literacy](#/module/systems/ai-literacy).
+
+**My English is not first-language and I get judged for it.**
+The core advice here works harder for you, not less: short sentences, active voice, concrete nouns, one idea per paragraph. That register is clearer than the ornate style many native writers mistake for competence. And unfairly, being explicit about structure — headings, numbered points — buys you credibility.
+
+## Myths worth killing
+
+
+- **"Big words show intelligence."** Specialists write more plainly than imitators. Ornate prose reads as insecurity.
+- **"Never split an infinitive / start with 'but'."** Invented rules. Both are fine and often clearer.
+- **"Good writers write fluently first time."** They rewrite. What you read as effortless is usually a fifth draft.
+- **"Writing is a talent."** It is a trained skill with a well-documented method, and the method is mostly editing.
+- **"Say it three different ways to be sure."** Say it once, clearly. Repetition signals that you did not trust the first attempt.
+- **"Formal means better."** Formality without clarity is the standard failure of institutional writing, and it costs organisations real money in misunderstanding.
+
+## When it goes wrong
+
+
+**Nobody acts on your emails.** The ask is buried or absent. Put the request in the first line, with a deadline, and make the subject line the summary rather than a topic.
+
+**You have written 2,000 words and lost the thread.** Write the one-sentence purpose now, then delete anything that does not serve it. Usually a third goes and the piece improves.
+
+**You sent something angry.** Follow up briefly and without grovelling: "That came out sharper than I intended — the substance stands, the tone does not." Then adopt the rule: write it, send it tomorrow.
+
 ## Go deeper
 
 - *On Writing Well*, William Zinsser — the best single book on non-fiction prose.

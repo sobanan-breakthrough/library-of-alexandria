@@ -121,6 +121,53 @@ Put the phone down and look up. "Say that again — I was reading." That is the 
 - [ ] Protect one recurring thing together with no admin in it
 - [ ] Repair something within 24 hours instead of letting it sit
 
+## Common questions
+
+
+**How do I know if this is right?**
+Better questions than "do I feel certain": can we run a difficult conversation and come out intact, do they treat service staff and their family well, is the invisible labour shared, do they take responsibility without being cornered, and do I like who I am around them? Certainty is a poor signal; conflict conduct is a good one.
+
+**We want different things — children, city, religion. Can that work?**
+Sometimes, if the difference is named early and honestly resolved rather than deferred with the hope that the other person will change. What does not work is treating a fundamental incompatibility as a project. Have those conversations before it becomes expensive to discover.
+
+**The passion has gone. Is it over?**
+The intense early phase is neurochemically distinct and time-limited in essentially all relationships. What follows is built rather than felt: attention, novelty, kindness in ordinary moments, and turning towards small bids. If what is missing is effort, that is fixable. If what is missing is respect, that is different.
+
+**Should we go to counselling?**
+Earlier than most people do. Couples typically present about six years after problems start, which is a long time for patterns to set. Counselling is not an admission of failure, and it is not a last resort. It is also not appropriate where there is abuse.
+
+**How should we handle money?**
+Explicitly, and early. Disclose earnings and debts, agree what is joint and what is personal and unquestioned, and set a figure above which you consult each other. Where incomes differ a lot, proportional contribution is usually fairer than equal split. Financial control — restricting access to money, monitoring spending, forbidding work — is abuse, not budgeting.
+
+**We have no sex life and cannot talk about it.**
+Extremely common and rarely spontaneous to fix. Desire is often responsive rather than spontaneous, fluctuates with stress, health, medication and sleep, and mismatch is normal. What makes it corrosive is silence. A specific, low-stakes, non-bedroom conversation, or a sex-positive therapist, is the route.
+
+**How do I leave well?**
+Slowly and practically, if you can. Take advice on housing, money and any children before announcing, understand what you are entitled to, and get your documents and finances accessible. Be honest and not cruel, do not litigate the history, and expect to grieve even a relationship you chose to end.
+
+## Myths worth killing
+
+
+- **"You complete me."** A partner who is your only source of meaning, friendship and regulation is carrying an impossible load, and it is a known route to both resentment and isolation.
+- **"Jealousy proves love."** It proves insecurity, and monitoring, checking and controlling contact are abuse rather than affection.
+- **"Never talk about exes / money / feelings early on."** These are exactly the conversations that reveal compatibility while it is still cheap to discover.
+- **"Having a child will bring us closer."** Relationship satisfaction typically dips in the first year. A child amplifies whatever the relationship already is.
+- **"Big gestures matter most."** Decades of research point at the small stuff: whether you look up when they speak.
+- **"If it is hard, it is wrong."** Effortless is the early phase. Sustained partnership is maintenance, and that is not the same as suffering.
+
+## When it goes wrong
+
+
+**Something has been said that cannot be unsaid.** Repair fast and specifically, and accept that trust rebuilds on evidence over time rather than on a good apology. See [Conflict & Repair](#/module/people/conflict-and-repair).
+
+**You have grown apart quietly.** This is the commonest way long partnerships end — inattention, not betrayal. It is also the most reversible if caught: a recurring protected time together, and a weekly check-in that names what each of you needs.
+
+**You are staying because leaving looks impossible.** Housing, money and children make leaving genuinely hard, and those are solvable problems with advice rather than reasons to stay. Talk to a housing service and a free legal adviser before you conclude you are trapped.
+
+::: safety Coercive control
+Monitoring your phone or location, controlling money, isolating you from family, threats, sexual coercion or violence are abuse and they escalate. Leaving is the most dangerous period, so plan it with specialist support rather than alone. UK: **0808 2000 247**. Elsewhere: [Find a Helpline](https://findahelpline.com/).
+:::
+
 ## Go deeper
 
 - *Hold Me Tight*, Sue Johnson — attachment-based, practical, widely used clinically.

@@ -95,6 +95,49 @@ Four questions, one reflection, one offer. No advice until it was asked for.
 - [ ] Summarise someone's position back to them before disagreeing
 - [ ] Follow up on one detail someone told you last week
 
+## Common questions
+
+
+**I run out of things to say. What do I actually ask?**
+Ask about the thing in front of you, then follow the answer rather than changing subject. "How did you end up here?" and "What is that like?" open almost anything. The failure is not a shortage of questions; it is treating each answer as a full stop instead of a door.
+
+**Small talk feels fake and I hate it.**
+Small talk is not the conversation; it is the handshake that makes the conversation possible. It exists to establish that you are safe and willing. Two or three exchanges of low stakes, then one slightly real question, is the whole move.
+
+**What do I say when someone tells me something terrible?**
+Less than you think. "I am so sorry. That sounds awful." Then stay, and let silence be. The impulse to fix, compare or find a silver lining is about your discomfort, not their need. "I do not know what to say, but I am here" is a genuinely good sentence.
+
+**How do I stop interrupting?**
+Count to three after they stop. It feels absurdly long and is roughly normal. If you are interrupting because you will lose the thought, write one word down — the note frees you to listen.
+
+**Someone dominates every conversation. What can I do?**
+Name the structure rather than the person: "I want to hear from people who have not spoken yet." In one-to-one settings, ask a closed question and then wait, or say plainly, "Can I finish the thought?" Consistency does more than force.
+
+**I am autistic / socially anxious and this advice does not fit me.**
+Then take the parts that do. The mechanics here — second questions, reflecting back, asking before advising — are learnable and do not require reading between lines. What you should not accept is the framing that neurotypical conversational style is the correct one; masking is expensive, and disclosing what you need ("I process better if I can think before answering") is legitimate.
+
+**How do I get out of a conversation politely?**
+Signal, thank, exit: "I need to go and find X — it has been good to talk to you." Warmth plus a reason plus movement. Lingering apologetically is worse for both of you.
+
+## Myths worth killing
+
+
+- **"Good conversationalists are interesting."** They are interested. The most memorable people in a room are usually the ones asking second questions.
+- **"Matching their story shows empathy."** It reliably reads as competition. Hold your story until they are finished, and often do not tell it.
+- **"Advice is help."** Unrequested advice tells someone their experience was a prompt for your expertise. Ask first.
+- **"Silence means it is going badly."** Silence is where the real sentence usually arrives.
+- **"You should always maintain eye contact."** Norms vary hugely by culture and neurotype, and sustained staring is not warmth. Match the person.
+- **"Listening is passive."** It is the most effortful thing in the exchange when done properly.
+
+## When it goes wrong
+
+
+**You realise you have been talking for ten minutes.** Stop and hand it back explicitly: "I have been going on — what about you?" Nobody minds the correction; they mind the absence of it.
+
+**You gave advice and it landed badly.** Repair it plainly: "I jumped to fixing. What would actually help?" Then be quiet.
+
+**You keep having conversations that stay shallow.** Someone has to go first. One slightly more honest disclosure than the situation requires, offered without pressure, is usually reciprocated. If it is not, that is information too.
+
 ## Go deeper
 
 - *You're Not Listening*, Kate Murphy — well-reported, immediately usable.

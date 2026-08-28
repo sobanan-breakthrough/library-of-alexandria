@@ -88,6 +88,49 @@ That page turns "the council cut my bus" into: two dates, four names, one budget
 - [ ] Join one collective body: union, tenants' association, resident group or party
 - [ ] Find out when the next budget consultation in your area closes
 
+## Common questions
+
+
+**Does voting actually change anything?**
+At national level your individual marginal influence is tiny, and turnout in aggregate changes which groups politicians design policy around — which is why policy tracks the preferences of high-turnout demographics closely. At local level, where turnout is often under a third, a small organised bloc genuinely decides outcomes. Vote, and treat it as the cheapest of several actions rather than the only one.
+
+**Who actually decides things where I live?**
+Usually a mix: elected councillors set policy and budgets, permanent officers make most operational decisions, and specific committees hold statutory powers over planning, licensing and children's services. Read one set of minutes and the structure becomes obvious in twenty minutes. That is genuinely the fastest civic education available.
+
+**How do lobbying and donations really work?**
+Mostly not as bribery. It works through access, drafting, and being the only party in the room with expertise and time — supplying the evidence, the wording and the officials who later move between government and industry. Concentrated interests beat diffuse ones because a cost of £2 to a million people is politically weightless and a gain of £2m to one firm funds a full-time operation.
+
+**Is a freedom of information request worth filing?**
+Often, yes. They are free, they take a set number of working days, and they produce documents that change the balance of an argument. Ask for something specific — minutes of a named meeting, correspondence between two named parties in a date range — rather than everything about a topic, which invites a cost refusal.
+
+**What is regulatory capture in plain terms?**
+The regulator comes to see the world through the industry's eyes, because that is who it talks to daily, who it recruits from, and who it may later work for. Rarely a conspiracy, usually a drift, and it explains a great deal of apparently inexplicable inaction.
+
+**How do I read a policy document without dying of boredom?**
+Read the summary, the impact assessment and the annexes, in that order, and ignore the middle. The impact assessment tells you who bears the cost, and the annexes contain the things nobody wanted in the summary.
+
+**Everything feels rigged. Why bother?**
+Because "rigged" is a mood, and specificity is a plan. Pick one decision, find the person with authority over it, find out when they decide, and turn up with others. Systems are much more porous at the local and committee level than the national narrative suggests.
+
+## Myths worth killing
+
+
+- **"The people on television have the power."** Visibility and authority are only loosely related. Officials, committee chairs, procurement leads and permanent staff decide far more.
+- **"Politicians are all the same."** Voting records, committee work and local casework differ enormously and are all public. The claim requires no evidence and produces no change, which is convenient for incumbents.
+- **"Bad outcomes mean bad people."** Most bad outcomes are incentives, inertia and diffusion of responsibility rather than intent.
+- **"Protest never works."** Sustained, organised, strategically targeted campaigns have an evidenced record. Single symbolic events mostly do not, which is a different claim.
+- **"Being right is enough."** Organisation is what converts being right into an outcome.
+- **"Nothing can be found out."** Minutes, registers, budgets, contracts, declarations of interest and FOI make an enormous amount discoverable by anyone who looks.
+
+## When it goes wrong
+
+
+**Your consultation response was ignored.** Consultations are frequently procedural. The leverage is elsewhere: the councillor who sits on the committee, the statutory duty that was not discharged, the journalist who wants the documents, the judicial review deadline if a process was unlawful. Ask what the decision-maker is actually obliged to consider.
+
+**You have been stonewalled.** Escalate formally — internal review, then the information commissioner or ombudsman. Keep it factual and dated. Bodies that ignore individuals often respond quickly to regulators.
+
+**You are burning out on it.** Campaigning without a defined win is exhausting by design. Narrow to a single achievable ask, share the work so no one person is load-bearing, and mark the small victories. See [Organising & Advocacy](#/module/civic/organising-and-advocacy).
+
 ## Go deeper
 
 - [WriteToThem](https://www.writetothem.com/) and [TheyWorkForYou](https://www.theyworkforyou.com/) — free tools for contacting and tracking representatives (UK).

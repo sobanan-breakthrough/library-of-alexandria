@@ -98,6 +98,53 @@ Two things worth noticing. The escalation was information about the pattern, not
 - [ ] Notice your tells: the resentful yes, the stomach drop, the over-apology
 - [ ] Practise saying "thanks for telling me" when someone declines you
 
+## Common questions
+
+
+**How do I say no without an excuse?**
+"I can't do that." Full stop. Explanations invite negotiation and signal the no is provisional. If you want warmth, add care rather than justification: "I can't, and I hope it goes well."
+
+**I feel guilty every time. Does that stop?**
+It reduces. Guilt after enforcing a boundary is expected, especially if you were raised to be endlessly accommodating, and it is not evidence you did something wrong. Sit with it rather than resolving it by conceding — conceding is what teaches you that the guilt is a verdict.
+
+**They keep pushing after I have said no.**
+Repeat the same sentence without new material. Adding reasons gives them something to argue with. If pushing continues, name it: "I have answered. Asking again is not going to change it." Escalating pressure after a no is information about them, and sometimes a safety signal.
+
+**What does consent actually look like in practice?**
+Asked for, current, specific, freely given, and revocable. "Is this okay?" "Do you want to?" "Do you want to stop?" It is the seeker's job to check, not the other person's job to resist. Silence, freezing, drunkenness and sleep are not consent, and prior consent is not present consent.
+
+**What if I froze and did not say no?**
+Freezing is an involuntary trauma response and it is extremely common. It is not consent, and it is not your failure. If something happened to you, support is available whether or not you want to report, and you do not have to have decided.
+
+**How do I set boundaries with my family?**
+Decide the terms before the visit — how long, where you sleep, which topics are closed, when you leave — and hold them without a debate. Change your own behaviour rather than trying to change theirs; systems shift when one part does. See [Family & Care](#/module/people/family-and-care).
+
+**How do I receive a no well?**
+"Thanks for telling me," and then stop. No sulking, no re-asking, no persistence reframed as devotion, no cost imposed for the refusal. How you take a no determines whether people can be honest with you.
+
+## Myths worth killing
+
+
+- **"Boundaries are selfish."** They are what makes sustained closeness possible. People with no boundaries do not become more loving; they become resentful and unreliable.
+- **"A boundary is a rule for the other person."** It is a statement about your own behaviour and its consequence. "You must never shout" is a demand; "I will leave the room if there is shouting" is a boundary.
+- **"If I explain well enough they will agree."** They do not need to agree. Their agreement is not the mechanism.
+- **"Persistence is romantic."** Repeated asking after a no is pressure. The film industry taught otherwise and it was wrong.
+- **"Family is exempt."** It is not.
+- **"Consent is a one-off conversation."** It is ongoing and specific to each act and each occasion.
+
+## When it goes wrong
+
+
+**You said yes and regret it.** You can change your mind. "I said yes and I have realised I can't" costs less than the resentment of following through. Do it early and once.
+
+**You set a boundary and they escalated.** Escalation is a serious signal. Reduce contact, tell someone, and if there is any threat or intimidation, treat it as a safety matter rather than a communication problem.
+
+**You have no boundaries and no idea where to start.** Start with the small and low-stakes: decline one invitation, say "let me check and come back to you" once a day, and notice the resentful yes when it happens. Capacity builds from repetition, not resolve.
+
+::: safety If your no is not being respected
+Escalating pressure, following, threats, sharing images without consent, or any sexual contact without consent are crimes in most jurisdictions. UK: Rape Crisis **0808 500 2222**; National Domestic Abuse Helpline **0808 2000 247**. Elsewhere: [Find a Helpline](https://findahelpline.com/). Support does not require you to report.
+:::
+
 ## Go deeper
 
 - *Set Boundaries, Find Peace*, Nedra Glover Tawwab — practical scripts.

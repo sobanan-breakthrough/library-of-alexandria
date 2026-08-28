@@ -104,6 +104,48 @@ Good Samaritan protections exist across most jurisdictions, and in the UK the So
 - [ ] Learn the compression rhythm with a song at 100–120 bpm
 - [ ] Teach one other person the DR ABC sequence
 
+## Common questions
+
+
+**What if I break their ribs doing CPR?**
+Rib fractures happen and they heal. A person in cardiac arrest is clinically dead; the realistic alternatives are imperfect compressions or no compressions. Survival falls roughly ten per cent for every minute without CPR and defibrillation. Do it.
+
+**Am I legally protected if I help and it goes wrong?**
+In most jurisdictions, yes, in some form — either a Good Samaritan statute or a general legal expectation that a bystander acting reasonably and in good faith is not liable. Nobody in the UK has been successfully sued for reasonable first aid. Refusing to act because of legal fear is the greater risk.
+
+**Do I have to do rescue breaths?**
+Compression-only CPR is acceptable for untrained bystanders and adults, and is far better than nothing. For children, infants, and drowning or choking arrests, breaths matter more because the cause is usually a lack of oxygen rather than a heart rhythm problem. If you are unwilling or unable, compress.
+
+**How do I use a defibrillator if I have never seen one?**
+Open it and follow the voice. Modern AEDs analyse the rhythm and refuse to shock a heart that does not need it, so you cannot shock someone by mistake. Bare the chest, place the pads as pictured, stand clear when told, resume compressions immediately after.
+
+**What is actually in a useful first aid kit?**
+Gloves, several large absorbent dressings, a roll of tape, two triangular bandages, a foil survival blanket, tweezers, blunt scissors, plasters in a few sizes, a resuscitation face shield, and a torch. Add any personal medication — an inhaler, an adrenaline auto-injector — and check dates once a year. Skip the branded kits full of tiny plasters and no dressings.
+
+**Someone is having a panic attack. What do I do?**
+Stay, speak slowly, keep it short: "You are safe, this will pass, breathe out slowly with me." Long exhalations help. Do not use a paper bag. If there is chest pain, this is a first episode, or anything makes you doubt it is panic, treat it as a possible cardiac event and call for help.
+
+## Myths worth killing
+
+
+- **"Put someone having a seizure on their side immediately and hold them down."** Never restrain, and never put anything in the mouth. Protect the head, clear hard objects, time it, and turn them on their side *after* the convulsions stop.
+- **"Tilt the head back for a nosebleed."** Lean forward and pinch the soft part of the nose for ten minutes. Tilting back sends blood into the throat.
+- **"Butter, ice or toothpaste on a burn."** Cool running water for twenty minutes, then cover loosely with cling film. Nothing else.
+- **"Suck out the venom / apply a tourniquet for a snake bite."** No. Keep the limb still and below heart level, and get medical help.
+- **"You can tell a broken bone from the pain."** You cannot. If you suspect a fracture, immobilise and get it imaged.
+- **"Give them a hot drink to warm them up."** For anyone seriously cold, alcohol is dangerous and hot drinks are secondary — insulate them from the ground, get them out of the wind, and use warm dry layers.
+
+## When it goes wrong
+
+
+**You froze.** Extremely common, and the reason to rehearse. The counter is a fixed opening sequence you do not have to think about: shout for help, point at one specific person and give them a job, then start DR ABC. Naming an individual defeats the diffusion of responsibility that leaves everyone watching.
+
+**Nobody is calling.** Do not say "somebody call an ambulance". Say "you, in the blue coat, call 999 now and come back and tell me you have done it."
+
+**You are alone with a collapsed adult.** Call emergency services on speakerphone, then start compressions. Do not leave to look for an AED unless one is genuinely within seconds.
+
+**Afterwards you feel wrecked.** Attending an emergency is a psychological event even when it goes well, and especially when it does not. Talk to someone. Ambulance services and employers often have debriefing available, and asking for it is normal rather than weak.
+
 ## Go deeper
 
 - [British Red Cross — First aid](https://www.redcross.org.uk/first-aid) — free step-by-step guides and courses.

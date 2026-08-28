@@ -101,6 +101,56 @@ You cannot hold this alone, and you are not supposed to. Involve services, tell 
 - [ ] Give a copy of it to someone you trust
 - [ ] Learn the direct question, and practise saying it out loud once
 
+## Common questions
+
+
+**How do I know if this is depression or just a bad patch?**
+The useful markers are duration, intensity and impairment. Weeks rather than days; a flatness or dread that does not lift with good news; and it is stopping you working, relating or looking after yourself. Loss of interest in everything you normally enjoy is a particularly strong signal. You do not need to meet a threshold to ask for help.
+
+**What actually happens when I tell a doctor?**
+A conversation, usually with some standard questions and a scored questionnaire, then a discussion of options: talking therapy, medication, or both, plus practical things like a fit note. They are not looking for a reason to hospitalise you. Involuntary admission is rare and reserved for immediate danger.
+
+**Does medication change who I am?**
+Antidepressants do not produce artificial happiness. Where they work, people typically describe the floor being raised — the same person, less flattened. Side effects are common in the first weeks and often settle. Roughly a third of people find the first one unhelpful and do better on a different drug, so a poor first try is information rather than a verdict.
+
+**Which therapy should I ask for?**
+Match it to the problem rather than the fashion. CBT has the broadest evidence base for anxiety and depression; EMDR and trauma-focused CBT for PTSD; DBT for chronic self-harm and emotional instability; specialist protocols for OCD and eating disorders. If a therapist is not helping after a fair trial, changing therapist is legitimate and common.
+
+**I cannot afford therapy and the waiting list is a year.**
+Ask about every parallel route: self-referral services, group programmes, guided digital CBT, charity and community counselling on sliding scales, student clinics, employer schemes, and university services. Group therapy has good evidence and shorter waits. None of this is a lesser option and the waiting list is not the only door.
+
+**Someone told me they are suicidal. What do I say?**
+Ask directly — "Are you thinking about killing yourself?" — because asking does not plant the idea and does reduce isolation. Then listen without rushing to fix, do not promise secrecy about safety, help them contact a crisis line or service, remove or reduce access to means if you can, and stay while they make the call. Then tell someone yourself; you should not hold this alone.
+
+**They refused help. Now what?**
+You cannot compel an adult with capacity, and you can keep the door open: stay in contact, be specific about what you will do ("I will drive you"), and know the emergency route if the risk becomes immediate. Look after yourself too — supporting someone unwell is genuinely depleting and there are carer services for exactly this.
+
+## Myths worth killing
+
+
+- **"Asking about suicide plants the idea."** Well studied, and false. Direct questions are protective.
+- **"People who talk about it are attention-seeking."** Most people who die by suicide gave some indication first. Treat every disclosure as real.
+- **"It is a chemical imbalance you just correct."** The serotonin-deficiency story is a simplification the evidence does not support. Medication can still work; the mechanism is more complex than the slogan.
+- **"Antidepressants are addictive."** They are not addictive in the sense of craving and escalation, but stopping abruptly can cause genuinely unpleasant discontinuation effects. Taper with the prescriber.
+- **"Therapy is just paying someone to listen."** Structured therapies are specific protocols with measurable outcomes, closer to physiotherapy than to conversation.
+- **"You have to hit rock bottom first."** There is no threshold to cross. Early help is easier, cheaper and more effective.
+- **"Strong people cope alone."** Isolation is a risk factor, not a strength. The strongest available move is telling one person the truth.
+
+## When it goes wrong
+
+
+**You were turned away or told to come back.** Ask what specifically would change the decision, ask for it in writing, and go back — ideally to a different clinician — with a two-week symptom and sleep diary. Assessment thresholds are often about capacity rather than your need, and documented persistence works.
+
+**Someone is in immediate danger.** Emergency services. Do not drive them yourself if there is any risk in the car, do not leave them alone, and remove access to means where you safely can.
+
+**You have relapsed after doing everything right.** Relapse is a feature of these illnesses, not evidence that treatment failed or that you wasted the work. Re-entry is usually faster than the first time. Dig out the safety plan you wrote when you were well; this is what it was for.
+
+**You are the one holding everyone up.** Carers of people with mental illness have their own entitlements, including an assessment of their own needs in many places. Use them. See [Caring for Someone](#/module/passages/caring-for-someone).
+
+::: safety If you are in crisis
+UK & Ireland: **Samaritans 116 123**, free, 24 hours, no referral. Text **SHOUT to 85258**. US: **988**. Elsewhere: [Find a Helpline](https://findahelpline.com/). You do not have to be certain, articulate, or "bad enough" to call. If you have taken something or harmed yourself, that is an ambulance, now.
+:::
+
 ## Go deeper
 
 - [Mind](https://www.mind.org.uk/) — plain-language information on every condition, treatment and right (UK).

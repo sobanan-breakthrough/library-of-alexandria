@@ -103,6 +103,52 @@ Billable days left: roughly **160**, not 260. To clear the equivalent of £34,00
 - [ ] Set up a pension and pay into it monthly
 - [ ] Decide your deposit and payment terms, and put them on every quote
 
+## Common questions
+
+
+**What do I actually have to register, and when?**
+Depends on the country, but generally: register as self-employed or incorporate, register for sales tax once you cross a threshold, keep records from day one, and file an annual return. There is usually a deadline tied to when you started trading, and penalties for late registration. Check the tax authority's own site rather than a blog.
+
+**Sole trader or a limited company?**
+A company adds administration, filing obligations and cost, and gives limited liability and sometimes tax efficiency at higher profits. Below a modest profit level the admin usually outweighs the benefit. This is a genuinely situation-specific decision and one of the few worth paying an accountant an hour for.
+
+**How do I price my work?**
+Start from your real cost base, not your hopes. Total the year's business costs, your target take-home, tax, pension, holiday and sick allowance, then divide by the *billable* days you will realistically achieve — which is usually 120–160, not 220, once admin, marketing and gaps are counted. That produces your minimum day rate. Then check it against what the market pays.
+
+**A client is refusing to pay. What are the steps?**
+Chase on day one after the due date, politely and in writing. Then a formal reminder citing the contract and any statutory late-payment interest. Then a letter before action with a deadline. Then small claims, which is designed for use without a lawyer. Most invoices are paid at step two or three, and the willingness to reach step four is what makes the earlier steps work.
+
+**Do I need insurance?**
+Almost certainly. Public liability if anyone visits or you work on their premises, professional indemnity if you give advice or produce work others rely on, tools and equipment cover, and employers' liability the moment you have staff. Some clients and most trades will not engage you without it, and some is legally required.
+
+**How do I stop feast and famine?**
+Market while you are busy, which is the discipline nobody keeps. Also: retainers rather than one-off projects where possible, deposits up front, a cash buffer of three to six months of personal costs plus a business buffer, and staggered project starts. The month you stop selling is the month two months from now that empties.
+
+**What about pension and sick pay?**
+You are the pension scheme and the sick pay scheme. Set up a personal pension with an automatic monthly contribution and treat it as a fixed cost, not a leftover. Price sick days and holiday into your rate. Income protection insurance is worth pricing if your household depends on your earnings.
+
+**IR35, deemed employment, contractor status — should I worry?**
+If you work through your own company for a single client in a way that looks like employment, many jurisdictions now have rules that reclassify it for tax, and the liability can fall on the client or on you depending on the regime. If most of your income comes from one client, get advice specifically about this.
+
+## Myths worth killing
+
+
+- **"Turnover is my income."** Turnover minus costs minus tax minus pension minus unpaid time is your income, and it is a much smaller number.
+- **"Being busy means it is working."** Busy at an unprofitable rate is how people work themselves into exhaustion and still cannot pay the tax bill.
+- **"I will do the books at the end of the year."** Reconstructing twelve months in January is miserable and costs real money in missed deductions.
+- **"Contracts are for big jobs."** The small friendly job with no written scope is where the disputes come from.
+- **"Charging less will win the work."** It wins price-sensitive clients who are the hardest to serve, and it makes raising prices with them nearly impossible.
+- **"I am my own boss so I have no rights."** Late payment legislation, unfair contract terms, and possible worker status may all apply regardless of your label.
+
+## When it goes wrong
+
+
+**You have spent the tax money.** Contact the tax authority before the deadline and ask for a payment plan; they are routine and far cheaper than silence. Then fix the structure: a separate tax account with a standing order on every payment received, so the money is never yours to spend.
+
+**One client is 80% of your income and they have left.** Treat it as the predictable event it was. Cut costs to the bare-bones budget, spend the first fortnight entirely on pipeline rather than delivery, and set a rule about maximum client concentration for the rebuild.
+
+**You are burnt out and cannot stop.** There is no sick pay, which is exactly why the buffer and the priced-in holiday matter. Short term: tell clients you have limited capacity, deliver the minimum viable version, and take the days. The alternative is a longer, more expensive stop later.
+
 ## Go deeper
 
 - [GOV.UK — set up as self-employed](https://www.gov.uk/set-up-self-employed) — registration and obligations.

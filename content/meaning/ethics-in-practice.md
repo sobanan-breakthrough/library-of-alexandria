@@ -87,6 +87,49 @@ You can state your reasoning in a form you would publish, you can name the cost 
 - [ ] Get one outside view from someone who will disagree
 - [ ] Practise on something small this week
 
+## Common questions
+
+
+**How do I decide when both options are wrong?**
+Run the three lenses: which outcome is best overall, whose rights or duties are engaged, and what would a person I respect do. Then name the cost you are accepting, out loud. Most real dilemmas do not have a clean answer, and the mark of doing it well is knowing precisely what you gave up.
+
+**What do I do if my employer asks me to do something I think is wrong?**
+Establish the facts, then escalate internally in writing, starting with your line manager and using any formal route — compliance, ethics line, grievance. If it is illegal or dangerous, whistleblowing protections may apply, and they usually depend on following the right route, so get advice before going external. Keep copies somewhere personal.
+
+**Is it wrong to buy from a company I disapprove of?**
+It is a small contribution to something you object to, which is different from being the cause of it. Consumer choice is a weak lever and collective and regulatory action is a strong one. Do the individual thing where it is cheap, and put the real effort where the leverage is. Purity that changes nothing is not a superior position.
+
+**How much am I obliged to give or do?**
+Nobody has a clean answer, and the two failure modes are obvious: nothing, and destroying yourself. Sustainable decency — a fixed share, a regular commitment, a defined role — beats a burst of heroism followed by collapse. Pick a level you can hold for a decade.
+
+**Do intentions matter or only outcomes?**
+Both, for different purposes. Intentions matter for judging character and for what someone is likely to do next. Outcomes matter for the people affected. The common error is judging others by outcomes and yourself by intentions.
+
+**How do I know if I am rationalising?**
+The publicity test: would you be content for your reasoning to be read by the person most affected? And the reversal test: would you accept this if the roles were assigned at random? Hidden reasoning is the most reliable warning sign there is.
+
+**What about small dishonesty — expenses, sick days, a favourable error?**
+It matters more than the amount, because character is built in low stakes and spent in high ones. Almost nobody chooses a large wrong; they accept a series of small ones, each defensible relative to the last.
+
+## Myths worth killing
+
+
+- **"Ethics is subjective, so anything goes."** Reasonable disagreement about hard cases does not imply that all positions are equal. Almost nobody actually believes gratuitous cruelty is merely a preference.
+- **"If it is legal it is fine."** Law is a floor, usually behind, and frequently written by the people it constrains.
+- **"Following orders settles it."** It has never been accepted as a complete answer, and in many jurisdictions it is not a legal defence.
+- **"Good people do not face dilemmas."** They face more of them, because they notice.
+- **"One good deed buys latitude."** Moral licensing is well documented and is worth watching for in yourself.
+- **"Thinking about it is the work."** Analysis is comfortable. Acting when it costs something is the work.
+
+## When it goes wrong
+
+
+**You did the wrong thing.** Name it specifically, to whoever was affected, without a justification attached. Then change the conditions that made it easy — because the situation, more than character, predicts repetition.
+
+**You raised it and were punished.** Document everything with dates, get advice about whether protections apply, and be realistic about the cost. Sometimes the honest answer is that you were right and it cost you, and that both of those are true.
+
+**You are complicit in something you cannot change.** Do the available proportionate thing rather than nothing or everything: internal objection on the record, support for those affected, and a decision about how long you will stay. Naming your own position honestly is not the same as fixing it, and it is not nothing.
+
 ## Go deeper
 
 - [Stanford Encyclopedia of Philosophy — ethics](https://plato.stanford.edu/) — free and rigorous on every framework here.

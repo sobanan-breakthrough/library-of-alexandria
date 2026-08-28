@@ -104,6 +104,53 @@ The second version has a soft start-up, one issue only, a repair attempt accepte
 - [ ] Repair within 24 hours, even partially
 - [ ] Write the difficult message tonight and send it tomorrow
 
+## Common questions
+
+
+**How do I raise something without starting a fight?**
+Soft start-up, specific event, your feeling, your need, one request. "When the bins were left again on Tuesday, I felt taken for granted, because I need this to be shared. Could we agree a rota?" No "always", no "never", no mind-reading, and not in front of an audience.
+
+**They get defensive whatever I do.**
+Check whether the opening was actually specific and blameless, then check the timing. If both were fine, the defensiveness is theirs, and the useful move is to state the impact once, calmly, and not chase it. Repeating the argument louder trains them to brace.
+
+**What if I am the one who gets flooded?**
+Learn your physical tells and use a stated pause with a return time: "I am too heated to be fair. Thirty minutes, then I want to finish this." The commitment to come back is what stops a pause becoming abandonment, which is the difference between regulation and stonewalling.
+
+**How do I apologise properly?**
+Name what you did, acknowledge the impact without justifying it, no "but", and say what you will do differently. "I dismissed you in front of your sister. That was humiliating and I can see why you are angry. I will not do it again, and I will say something to her." Anything containing "but I only did it because" is a request to be forgiven for your discomfort.
+
+**They apologised and nothing changed.**
+Then it was a de-escalation tactic rather than a repair. Say so, once, specifically: "I appreciated the apology, and the thing itself has happened twice since." Repeated apology without change is its own pattern, and at some point the honest question is what you will do about it rather than how to phrase it better.
+
+**We have the same argument every few months forever.**
+Many long-term disagreements are perpetual rather than solvable — they sit on a real difference in temperament or values. The goal shifts from resolution to management with humour and respect. Trying to win a perpetual conflict is what turns it corrosive.
+
+**Is it ever right to just let it go?**
+Yes, often. The test is whether it will still be alive in a week. Resentment you can genuinely release is cheaper than a conversation; resentment you claim to have released and then reference for years is far more expensive.
+
+## Myths worth killing
+
+
+- **"Couples who love each other do not fight."** Frequency of conflict predicts very little. How it is conducted and whether it is repaired predicts a great deal.
+- **"Getting it all out clears the air."** Rehearsing anger tends to amplify it. Being heard once, accurately, is what actually settles it.
+- **"Never go to bed angry."** Sometimes exhaustion is the whole problem. A stated pause overnight with a commitment to resume beats a 2am escalation.
+- **"'I feel that you are dismissive' is an I-statement."** It is an accusation in a feelings costume. The feeling is the part after "I feel"; the rest is a claim about them.
+- **"Winning the argument is the point."** With someone you live or work with, the relationship is the point and the argument is a means.
+- **"Silence is the mature option."** Withdrawal used as punishment is stonewalling, is legible, and corrodes faster than shouting.
+
+## When it goes wrong
+
+
+**It escalated and things were said.** Repair within 24 hours, even partially. The duration of the rupture does more damage than its intensity. Lead with your own part, not theirs.
+
+**You are always the one repairing.** Name the pattern outside a fight, once, without a tally: "I notice I am usually the one who comes back afterwards. I need that to be shared." If nothing changes over months, that is data about the relationship rather than a technique problem.
+
+**A third party is being recruited.** Decline the coalition. "I am not going to discuss this without them in the room" is uncomfortable and correct, and it protects everyone including you.
+
+::: safety This is about conflict, not abuse
+None of this applies to intimidation, threats, monitoring, financial control, sexual coercion or violence. Those are not disagreements to negotiate, and better communication does not fix them. UK: **National Domestic Abuse Helpline 0808 2000 247**, 24 hours; Men's Advice Line 0808 8010 327. Elsewhere: [Find a Helpline](https://findahelpline.com/).
+:::
+
 ## Go deeper
 
 - *Difficult Conversations*, Stone, Patton & Heen (Harvard Negotiation Project) — the best single book on this.

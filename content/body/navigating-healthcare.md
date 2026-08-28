@@ -91,6 +91,49 @@ Nothing here required medical knowledge. It required specificity, one number, an
 - [ ] Plan to ask the three safety questions before you leave
 - [ ] Note the name of whoever you spoke to, and the date
 
+## Common questions
+
+
+**I feel like I am wasting their time.**
+Nearly everyone who is later diagnosed with something serious says this. Clinicians would rather see ten people with nothing wrong than miss one. "I am probably fine but this is new and it is worrying me" is a legitimate opening sentence and it will not annoy anyone.
+
+**How do I get a longer appointment?**
+Ask when you book. Most systems have double appointments for complex problems, and reception can allocate one if you say you have several issues or something that needs examining. It is not a favour; it is how the rota is designed to work.
+
+**What if I disagree with the diagnosis?**
+Say so, specifically and without hostility: "That does not fit with X — what else could cause this?" You can ask for a second opinion, and in most systems you can ask for a referral or for the reasoning to be recorded. If a symptom persists or changes, going back is not being difficult; new information is a clinical reason to reconsider.
+
+**Can I bring someone with me?**
+Yes, and you should for anything serious. A second listener remembers more, notices what you did not ask, and changes the dynamic in the room. You can also ask for a chaperone for any intimate examination, and for an interpreter rather than relying on a family member.
+
+**How do I complain without it affecting my care?**
+Complaints are handled separately from clinical care and it is unlawful to treat you worse for making one. Start with the practice or hospital's own procedure in writing, keep it factual and chronological, say what outcome you want, and escalate to the ombudsman if it is not resolved. Advocacy services exist for exactly this and are free.
+
+**Everything comes back normal but I still feel ill.**
+That is a real and common situation, and it is not the same as nothing being wrong. Ask directly: what has been ruled out, what remains on the list, what would change the plan, and is there a specialist who sees this pattern? Keeping a symptom diary with dates, triggers and severity turns "I feel awful" into evidence a clinician can work with.
+
+## Myths worth killing
+
+
+- **"Being polite and undemanding gets better care."** Being clear gets better care. Under-reporting severity to be agreeable is a documented route to being triaged too low.
+- **"A normal test means it is in my head."** It means that test was normal. Tests have false negatives, and many conditions have no single test.
+- **"I should not look things up."** Reading beforehand helps if you use good sources and bring questions rather than conclusions. Say what you have read; it saves time.
+- **"They can see all my records."** Often they cannot. Different systems, hospitals and countries do not always share. Carry your own one-page summary.
+- **"If it were serious they would have called."** Results systems fail. If you were told you would hear by a date and you have not, chase it. That is your job, unfairly, and it catches real errors.
+
+## When it goes wrong
+
+
+**You were dismissed.** Write down what you said, what they said, and the date, while it is fresh. Then go back — ideally to a different clinician — with the record. Documented persistence is the single most effective tool a patient has, and it matters most for the groups most often disbelieved: women, people of colour, disabled people, fat people, and anyone with a history of mental illness attached to their notes.
+
+**The waiting list is unbearable.** Ask what to do if it worsens, ask to be added to a cancellation list, ask whether another site has a shorter wait, and ask what you can do in the meantime. Also check whether a different route exists — some services take self-referrals.
+
+**Something was missed.** You are entitled to your records, to an explanation, and to have the error investigated. Ask for the incident to be logged, not just apologised for; logging is what changes systems.
+
+::: note Your records
+In many countries you have a legal right of access to your own health data, usually free and within a set number of days. Requesting them is routine and does not need a reason. Reading them also catches errors — wrong allergies and wrong medication lists are common and dangerous.
+:::
+
 ## Go deeper
 
 - [NHS — Health A to Z](https://www.nhs.uk/conditions/) — symptom-by-symptom, clinically reviewed.

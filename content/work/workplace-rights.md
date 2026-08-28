@@ -102,6 +102,48 @@ Outcome in cases like this is usually a refund at step 3 or 6, without a tribuna
 - [ ] Your union, or the free advice line for your country
 - [ ] Where you keep your own copies of payslips, rotas and correspondence
 
+## Common questions
+
+
+**My contract says I am self-employed. Does that settle it?**
+No. Status is determined by the facts of the relationship — control, substitution, mutuality of obligation, integration into the business — not by the label. Many people labelled self-employed are legally workers with rights to minimum wage, paid holiday and protection from discrimination, and tribunals have repeatedly found so.
+
+**Zero hours — do I get holiday pay?**
+Yes, if you are a worker, accrued in proportion to hours worked. You also get rest breaks, minimum wage, protection from discrimination, and payslips. What you generally do not get is guaranteed work, and in some places you can now request a predictable pattern after a qualifying period.
+
+**Can they change my hours, pay or duties?**
+Not unilaterally, unless the contract permits it or you agree. Employers do it anyway, and the risk is that continuing to work under the new terms without objecting can be read as acceptance. Object in writing, promptly, while continuing to work "under protest", and get advice.
+
+**What counts as constructive dismissal?**
+A fundamental breach of contract by the employer that leaves you no reasonable option but to resign — sustained bullying, unilateral pay cuts, failure to address serious grievances. It is genuinely hard to win, the clock is short, and resigning first weakens your position badly. **Get advice before you resign, not after.**
+
+**I am being bullied. Is that illegal?**
+Bullying itself is not a standalone claim in every jurisdiction, but the surrounding facts often are: harassment related to a protected characteristic, a health and safety breach, a breach of the duty of trust and confidence, or a personal injury claim where it has damaged your health. Keep a dated log, use the grievance procedure, and involve a union or adviser early.
+
+**Can I be sacked while off sick?**
+Yes, in defined circumstances and following a fair procedure, but disability protections may require reasonable adjustments first, and dismissal for a reason connected to a disability can be unlawful discrimination. Long-term sickness dismissals are heavily procedure-dependent, which is where employers most often go wrong.
+
+**They want me to sign a settlement agreement.**
+Do not sign without independent legal advice, which the employer is normally required to contribute towards. Read what you are giving up, check whether it silences you about wrongdoing, and check the tax treatment of the payment. You can negotiate; the first offer is rarely the last.
+
+**How long do I have to bring a claim?**
+Very short. In the UK, generally three months less one day from the act complained of, and you must contact the conciliation service first. Missing it ends a good claim entirely. Diarise the date the moment something happens.
+
+## Myths worth killing
+
+
+- **"You have no rights in the first two years."** You have most of them from day one — minimum wage, holiday, breaks, payslips, discrimination protection, whistleblowing protection. Ordinary unfair dismissal is the main one with a service requirement, and several dismissals are automatically unfair with no qualifying period at all.
+- **"Probation means they can do anything."** Probation is a contractual convenience, not a rights-free zone.
+- **"A verbal agreement is worthless."** It can be a binding contractual term. It is simply harder to prove, which is why you follow every conversation with an email summarising it.
+- **"Raising a grievance will get me sacked."** Retaliation for asserting a statutory right is itself unlawful and strengthens your position. It happens anyway, which is why documentation matters.
+- **"Tribunals are for lawyers."** They are designed to be used by individuals, and free advice and representation exist.
+- **"Unions are only for factories."** Union density is now highest in professional and public sector work, and individual representation in a disciplinary is one of the clearest returns on a subscription there is.
+
+## Where this differs by country
+
+
+This module is UK-based and dated 2026. Every country has a statutory floor and an enforcement route, and they differ enormously — at-will employment in most US states removes much of the dismissal protection described here, while several EU states offer considerably more. Find, for where you work: the minimum wage and how it varies by age, statutory paid leave, notice periods, the protected characteristics, the body that enforces pay and safety, the conciliation service, the tribunal or labour court time limits, and whether a union covers your sector. Start with the government's own employment pages, then a union, then a free advice service.
+
 ## Go deeper
 
 - [Acas](https://www.acas.org.uk/) — free, impartial, authoritative; the required first step for tribunal claims (UK).

@@ -112,6 +112,56 @@ She had been waiting to be asked. In ninety minutes:
 - [ ] Get hearing and sight tested, and use the aids
 - [ ] Train strength and balance, starting now
 
+## Common questions
+
+
+**How do I start this conversation with my parents?**
+Not with mortality. Start practical and specific: where do you keep the insurance documents, who is your doctor, what would you want if you could not manage the stairs. Most older people want the conversation and are waiting to be asked. Doing it over a task — sorting paperwork, a car journey — is easier than sitting down formally.
+
+**Do I need a solicitor for a will?**
+For simple affairs, a well-made will kit or an online service with proper witnessing is usually adequate. Use a solicitor where there is property abroad, a business, a blended family, someone likely to contest, or anyone who may lack capacity. Ambiguous DIY wording is a leading cause of family disputes, and the cost of getting it wrong exceeds the fee.
+
+**What actually happens without a will?**
+Statutory rules decide, and they frequently do not match what people would have chosen — unmarried partners often receive nothing regardless of how long they lived together, and step-children may be excluded. It also takes longer and costs more.
+
+**Power of attorney — what are the two types and when?**
+One for property and financial affairs, one for health and welfare. Both must be made while the person has capacity, and in many places you can register them directly with the government at lower cost than through a solicitor. Do it in your fifties or on any diagnosis, not at the crisis — afterwards it becomes a slow court application.
+
+**What is an advance decision worth?**
+A legally binding refusal of specified treatments, where valid and applicable, plus an advance statement of wishes and preferences that guides decisions without binding them. Together they are the main way to keep a say once you cannot speak. Tell your family and your GP that they exist and where they are kept.
+
+**Will care costs take the house?**
+Depends heavily on jurisdiction, the type of care, and who else lives there. Means-testing rules are complex and deliberately so. Get independent advice before selling assets, gifting money or transferring property — "deprivation of assets" rules are strict and retrospective, and well-meaning family transfers frequently backfire.
+
+**What does palliative care actually do?**
+Treats symptoms and supports quality of life, and can run alongside active treatment rather than replacing it. It is not the same as giving up, and in some conditions it is associated with living longer as well as better. Referral is often available far earlier than families realise.
+
+**How do I make dying at home possible?**
+It needs planning: a care package, equipment, medication available in the home, a named contact for out-of-hours, and someone able to be there. Most people say they would prefer it and most do not achieve it, almost always because the arrangements were not made in advance. Ask the GP or palliative team directly what would need to be in place.
+
+## Myths worth killing
+
+
+- **"Making a will invites bad luck."** Not making one guarantees a worse outcome for the people you leave.
+- **"My spouse automatically inherits and can act for me."** Frequently untrue, and almost never true for unmarried partners. Marriage does not confer authority over someone's healthcare decisions either.
+- **"Talking about dying will upset them."** The silence is usually the greater burden, and it leaves relatives guessing under pressure and blaming each other afterwards.
+- **"Old age means inevitable frailty."** A great deal of what is attributed to ageing is deconditioning, untreated hearing and sight loss, medication side effects and isolation — all of which are addressable.
+- **"Hospice means the last few days."** Many hospice services support people for months, and support families as well as patients.
+- **"They can hear nothing at the end."** Hearing is often thought to persist. Talking to someone dying, and saying the things that matter, is not futile.
+
+## When it goes wrong
+
+
+**Capacity has been lost and there is no power of attorney.** Apply for deputyship or the local equivalent, expect it to be slow and costly, and ask the bank about interim arrangements for essential bills. Meanwhile, best-interests decisions are made by professionals with family consulted rather than in charge.
+
+**The family is fighting over the estate.** Get everything in writing, communicate proactively even when it is unwelcome, keep records of every decision and expense, and use a professional paid from the estate as a neutral party. Transparency is the only real protection, and inheritance destroys more sibling relationships than almost anything else.
+
+**You were not there when they died.** Extremely common and a particular kind of grief. It is not a failure of love, and the timing of a death is not something anyone controls. See [Grief & Loss](#/module/meaning/grief-and-loss).
+
+::: note Free help
+[Age UK](https://www.ageuk.org.uk/) on care, benefits and ageing. [Compassion in Dying](https://compassionindying.org.uk/) for free advance decision forms. [Marie Curie](https://www.mariecurie.org.uk/) and [Hospice UK](https://www.hospiceuk.org/) for end of life care and family support. [GOV.UK](https://www.gov.uk/power-of-attorney) to make an LPA directly.
+:::
+
 ## Go deeper
 
 - *Being Mortal*, Atul Gawande — the essential book on medicine, ageing and what matters at the end.

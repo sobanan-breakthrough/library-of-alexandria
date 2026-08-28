@@ -93,6 +93,52 @@ Lasting power of attorney must be made while the person has capacity. And a bene
 - [ ] Book respite in the diary before you need it
 - [ ] Go to one peer group
 
+## Common questions
+
+
+**Am I a carer if it is just my mum and I still work?**
+Yes. If someone could not manage without your regular unpaid help, you are a carer, whatever your relationship and however much else you do. Using the word on forms and to professionals is what unlocks assessments, benefits and support — most people never do, which is why most support goes unclaimed.
+
+**What is a carer's assessment and how do I get one?**
+A separate assessment of *your* needs, distinct from the needs assessment of the person you care for. In many systems you have a legal right to one. Request it in writing from the local authority or equivalent, keep the date and the name, and follow up — these requests are frequently lost rather than refused.
+
+**What am I entitled to financially?**
+Depends on the system, but commonly: a carer's allowance or credit subject to hours and earnings limits, disability benefits for the person cared for, a local tax reduction, and pension credits for time spent caring. Also check the person you care for is claiming everything they are entitled to, since that often matters more than your own allowance. Get free help with the forms; the refusal-then-overturn-on-appeal rate is high.
+
+**How do I get my siblings to help?**
+Ask specifically, in writing, with a list — tasks, money, and time — rather than hoping someone volunteers. Vague appeals produce vague responses. If they will not, decide what you will actually do rather than absorbing it silently for years and detonating later.
+
+**What happens if I get ill?**
+This is the question to answer before you need to. Write an emergency plan: who to call, what the person needs daily, medication and doses, key contacts, and where the documents are. Many areas run a formal carer's emergency card scheme. Give a copy to a named person.
+
+**How do I get a break?**
+Ask about respite explicitly during the carer's assessment, and book it regularly rather than waiting for crisis. Options vary: day services, sitting services, short-stay residential, carer's grants, and volunteer befriending. Carer breakdown harms the person cared for too, which is the argument to make if you are told it is not a priority.
+
+**They refuse help and it is unsafe.**
+Adults with capacity can make unwise decisions, which is genuinely hard to live with. What you can do: raise a safeguarding concern if there is risk of harm or neglect, ask for a capacity assessment if you doubt they understand the decision, and get advice about power of attorney or deputyship. Do not carry the risk alone and undocumented.
+
+**Nobody tells me anything because of confidentiality.**
+Ask the person to give explicit consent for information to be shared with you and have it recorded. Where they lack capacity, ask about your status as an appropriate person to consult. Confidentiality is often cited more broadly than the rules require.
+
+## Myths worth killing
+
+
+- **"Real carers do it full-time."** Most carers work, study or care for more than one person. There is no threshold.
+- **"Family should just cope."** Unpaid carers hold up health and social care systems everywhere, and the support that exists was created because that is not sustainable.
+- **"Asking for help means I am failing them."** Carer breakdown is the commonest reason a caring arrangement ends. Sustainability is part of the care.
+- **"Power of attorney can wait."** It must be made while the person has capacity. Afterwards it becomes a slow, expensive court process.
+- **"A refusal is final."** Benefit and assessment decisions are frequently overturned on review or appeal, and the deadlines are short.
+- **"I will get my own life back afterwards."** Caring often lasts years and reshapes finances, pension and career. Protecting some of your own life now is not selfish; it is the only version that works.
+
+## When it goes wrong
+
+
+**You are at breaking point.** Say those words to a professional — GP, social worker, carers' centre. It is recognised language that triggers a response. A carer in crisis is an urgent situation, not a complaint.
+
+**A hospital wants to discharge them and it is not safe.** You can say you are unable to provide the care being assumed, and in many systems there is a duty to assess before discharge. Put it in writing, name what you cannot do, and ask for the discharge assessment. "Unable" is a legitimate and important word.
+
+**You are grieving someone still alive.** Anticipatory grief in degenerative illness is real and rarely acknowledged. Carer support groups understand it in a way most friends cannot. See [Grief & Loss](#/module/meaning/grief-and-loss).
+
 ## Go deeper
 
 - [Carers UK](https://www.carersuk.org/) — rights, benefits, a free helpline, and local support.

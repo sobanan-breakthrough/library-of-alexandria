@@ -101,6 +101,53 @@ UK: [Cruse Bereavement Support](https://www.cruse.org.uk/) 0808 808 1677; [Sands
 - [ ] Tell one person exactly what you need, because they will not guess
 - [ ] Find a peer group of people who have been through the same thing
 
+## Common questions
+
+
+**How long does grief last?**
+There is no schedule, and the expectation of one is one of the crueller things we do to grieving people. The intensity usually changes shape over months and years rather than resolving. Waves arriving without warning years later are normal, not a relapse.
+
+**Is what I am feeling normal?**
+Almost certainly, and the range is far wider than people expect: numbness, rage, relief, guilt, physical illness, forgetfulness, inability to cry, laughing at the funeral, and searching for them in crowds. Relief and complicated feelings about the dead are especially common where the relationship was difficult, and they are not a betrayal.
+
+**What do I say to someone who is grieving?**
+"I am so sorry. I do not know what to say, but I am here." Then say the dead person's name, and listen. Avoid "at least", "everything happens for a reason", "they are in a better place", and any sentence beginning "you should be". Then do something specific — bring food, drive them, handle a form — rather than saying "let me know if you need anything".
+
+**When should I stop checking in?**
+Much later than you think. Most support evaporates after about three weeks, which is roughly when it starts being needed. Diarise the anniversary and send a message a year later. Almost nobody does this and it is remembered permanently.
+
+**I am grieving something that is not a death.**
+Divorce, estrangement, infertility, redundancy, migration, a diagnosis, a lost future, a lost capability. All of these produce genuine grief, and having no social permission for it — disenfranchised grief — makes it harder rather than lesser. Name it as grief; that alone helps.
+
+**Should I get rid of their things?**
+On no timetable but your own, and not in the first weeks if you can avoid it. There is no correct amount to keep. Many people find continuing something the person cared about more sustaining than either shrine-making or clearance.
+
+**When is grief a health problem?**
+When it remains intensely disabling many months on — unable to function, unable to accept the death, life entirely organised around the loss. That is recognised clinically as prolonged grief disorder and it is treatable. Also seek help for any thoughts of ending your life, which are not uncommon in acute grief and must be taken seriously.
+
+## Myths worth killing
+
+
+- **"There are five stages."** Kübler-Ross described observations of dying patients, not a sequence grievers pass through. The staged model has no good evidence and makes people feel they are grieving incorrectly.
+- **"Time heals."** Time plus processing helps. Time plus avoidance preserves things remarkably well.
+- **"Being strong means not crying."** Composure is not absence of grief, and performing it for everyone else is how people end up grieving nowhere.
+- **"Talking about them upsets people."** The silence is usually worse — it reads as the person being erased.
+- **"You need closure."** A tidy ending is rarely available. Continuing bonds — an ongoing relationship with the person you lost — is normal and healthy, not unresolved.
+- **"Grief is only for death."** See above.
+
+## When it goes wrong
+
+
+**You are functioning and everyone assumes you are fine.** Tell one person the truth. High-functioning grief is common and lonely, and the assumption of recovery is one of its main costs.
+
+**You are drinking or working to avoid it.** Both work, briefly, and both extend the process. Substituting something with a similar effect — walking, company, writing — is easier than removing the crutch outright.
+
+**Someone else's grief is frightening you.** You do not have to fix it and you cannot. Turn up, keep turning up, and do practical things. If they mention wanting to die, ask directly and involve services.
+
+::: safety Support
+UK: [Cruse](https://www.cruse.org.uk/) **0808 808 1677**; [Sands](https://www.sands.org.uk/) for pregnancy and baby loss; [Winston's Wish](https://www.winstonswish.org/) for bereaved children; [Samaritans](https://www.samaritans.org/) **116 123** at any hour. Elsewhere: [Find a Helpline](https://findahelpline.com/).
+:::
+
 ## Go deeper
 
 - *It's OK That You're Not OK*, Megan Devine — the best book on grief written for grievers rather than about them.

@@ -82,6 +82,51 @@ It means fraud. Without exception. Add: pressure to act today, a friend who has 
 - [ ] Write your five-line investment policy and store it where you will find it
 - [ ] Diarise one annual review, and nothing more frequent
 
+## Common questions
+
+
+**How much do I need to start?**
+Whatever you can automate. Many platforms accept small monthly amounts, and at the start the habit and the time horizon matter more than the sum. Ten years of small contributions beats one year of large ones, because the compounding clock is the scarce resource.
+
+**Is now a bad time to invest?**
+Nobody knows, including the people paid to say so. Regular automatic contributions remove the question, because you buy at a range of prices rather than betting on one. The evidence on trying to time entry is consistently discouraging, and the cost of sitting in cash for years while waiting for clarity is real.
+
+**What is wrong with picking individual shares?**
+Nothing, with money you can afford to lose entirely. The problem is concentration: a single company can go to zero for reasons no amount of research would reveal, and most professional active managers fail to beat a broad index after fees. If you enjoy it, cap it at a small share of your total and keep the core boring.
+
+**Index funds, ETFs, what is the difference?**
+An index fund tracks a market; an ETF is a wrapper that trades like a share. Both can hold the same index. What matters far more than the label: what it tracks, how broad it is, and the ongoing charge figure. A globally diversified fund at a low charge inside a tax wrapper is the default the evidence best supports for a long horizon.
+
+**Is my pension an investment?**
+Yes, and usually your largest. Most people never look at what it is invested in or what it costs. Check the fund choice, check the ongoing charge, and check whether the default lifestyling profile matches when you actually intend to retire.
+
+**What about crypto?**
+Treat it as speculation, not investment: no cashflow, no earnings, price driven entirely by what the next buyer will pay. If you want exposure, size it as money you can lose completely, never borrow to buy it, and be aware that the sector has an unusually high base rate of fraud, failed custodians and pump-and-dump schemes.
+
+**Should I pay for a financial adviser?**
+For complex situations — retirement drawdown, inheritance, divorce, business sale — good advice is worth real money. For "I want to invest monthly into a global tracker", it usually is not. Understand how they are paid: a percentage of assets every year compounds against you, and a one-off fixed fee for a specific piece of work is often better value.
+
+## Myths worth killing
+
+
+- **"Investing is gambling."** Buying a broad slice of thousands of profit-making companies for decades is not a coin flip. Buying one stock on a tip is closer to one.
+- **"You need to watch the markets."** Watching increases the temptation to act, and acting is what usually costs you. Annual review is plenty.
+- **"Cash is safe."** Nominally, yes. In purchasing power, cash loses to inflation reliably over long periods.
+- **"Past performance shows which fund to pick."** Regulators require the warning because the relationship is weak. Persistent outperformance is rare and hard to identify in advance.
+- **"Higher fees buy better management."** Fees are one of the few reliable predictors of net returns, and the relationship is negative.
+- **"I am too old for this."** Time horizon changes the asset mix, not the principle. A 60-year-old may still be investing for a 30-year retirement.
+
+## When it goes wrong
+
+
+**The market drops 30% and you cannot sleep.** Read the investment policy you wrote when calm — this is precisely what it was for. Then check whether your allocation is honestly matched to your risk tolerance; a mix you can hold through a crash beats a theoretically optimal one you abandon at the bottom.
+
+**You realise you have been paying 1.8% a year.** Work out the compounded cost over your remaining horizon, then move to something cheaper — checking exit fees and any tax consequence first. Do not let embarrassment keep you in it.
+
+**You lost money on something speculative.** Stop, do not double down to get it back, and write down what the actual decision process was. The recovery narrative is how a small loss becomes a large one.
+
+**You have been scammed.** Contact your bank immediately, report it to the national fraud body, and stop all contact. Be alert to "recovery" scams that target victims a second time. See [Scams & Consumer Rights](#/module/money/scams-and-consumer-rights).
+
 ## Go deeper
 
 - [MoneyHelper — saving and investing](https://www.moneyhelper.org.uk/en/savings) — impartial and free.

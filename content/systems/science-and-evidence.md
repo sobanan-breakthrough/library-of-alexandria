@@ -86,6 +86,49 @@ Neither "vitamin D works" nor "it is useless" is the finding. The finding is a c
 - [ ] Look up one paper's funding and conflict-of-interest statement
 - [ ] Change your mind about something in public, and say why
 
+## Common questions
+
+
+**How do I read a paper in ten minutes?**
+Title, abstract, then straight to methods: who was studied, how many, what was the comparison, how long, and what was actually measured. Then the results tables rather than the discussion, then the funding and conflicts statement at the end. The discussion is where authors are most optimistic.
+
+**What is the difference between a surrogate and a real outcome?**
+A surrogate is a marker — cholesterol, tumour size, a blood test. A real outcome is what the patient cares about — living longer, feeling better, avoiding a heart attack. Many interventions improve the marker and do nothing for the outcome, and some make it worse. Always ask which was measured.
+
+**Why do nutrition studies keep contradicting each other?**
+Because most are observational, diets are hard to measure, people who eat differently differ in many other ways, and effect sizes are small relative to the noise. That is why single studies should shift your belief slightly and systematic reviews should shift it a lot.
+
+**What is p-hacking?**
+Running many analyses and reporting the ones that reached significance, usually without malicious intent. It produces a literature full of findings that will not replicate. Pre-registration — stating the analysis before collecting data — is the main defence, and its presence is a good sign.
+
+**Is peer review a guarantee?**
+No. It is a filter that catches some errors and misses many, performed unpaid by a few busy people. Its absence in a preprint matters; its presence is not proof.
+
+**How much should industry funding worry me?**
+It should raise your scrutiny, not end the conversation. On average, industry-funded trials report more favourable results, through choice of comparator, dose, outcome and which studies get published. Read the methods with that in mind.
+
+**Where can I find good evidence for free?**
+Cochrane for systematic reviews with plain-language summaries, PubMed for abstracts, your national clinical guidance body, and increasingly open-access versions of most papers. Many university libraries offer public reading access, and authors will usually email you a copy if you ask.
+
+## Myths worth killing
+
+
+- **"Science says…"** Science is a process, not an oracle, and it rarely speaks with one voice on anything recent.
+- **"It has not been proven."** Science does not deliver proof; it delivers increasingly well-tested explanations. Demanding proof is usually a way of refusing evidence.
+- **"A theory is just a guess."** In science, a theory is an explanatory framework supported by large bodies of evidence.
+- **"If it worked in mice it will work in people."** The great majority of promising animal results fail in human trials.
+- **"Natural experiments and observational data are worthless."** They are how we learned about smoking. They are weaker at establishing causation, not useless.
+- **"The replication crisis means nothing is real."** It means the field is auditing itself, which is what distinguishes it from things that never check.
+
+## When it goes wrong
+
+
+**A headline contradicts what you were told last year.** Find the study, check whether it is one small paper against a large body of evidence, and check whether the headline matches the paper's own conclusion. Usually it does not.
+
+**Your doctor's advice conflicts with something you read.** Bring the paper, ask specifically how it applies to you, and expect a reasonable answer about why individual circumstances differ from trial populations. A clinician who engages with the question is a good sign.
+
+**You believed something for years that turns out to be wrong.** Say so out loud once. Publicly updating is the practice this whole module is teaching, and it is far rarer than the theory.
+
 ## Go deeper
 
 - *Bad Science*, Ben Goldacre — how evidence is distorted, entertainingly and rigorously.

@@ -100,6 +100,49 @@ The skill here is not compass work. It is having made the decision before condit
 - [ ] Predict tomorrow's weather from tonight's sky, then check
 - [ ] Set a turnaround time in writing, and leave a route card
 
+## Common questions
+
+
+**What do I actually read in a mountain forecast?**
+Four numbers: wind speed and direction at the summit including gusts, cloud base (which tells you whether you will see anything), freezing level, and the timing of precipitation. A general town forecast is close to useless in hills, because wind speeds at altitude are frequently double the valley figure and cloud base decides whether navigation is easy or serious.
+
+**How do I take a bearing, in plain steps?**
+Put the compass edge on the map from where you are to where you are going, direction-of-travel arrow pointing the way. Rotate the housing until the orienting lines are parallel with the map's grid north lines. Read the bearing. Then hold the compass level, turn your body until the needle sits in the orienting arrow, and walk in the direction of the travel arrow.
+
+**Do I need to worry about magnetic declination?**
+For local walking with short legs, it is a small correction and often ignorable. Over long legs or in featureless terrain it matters, and it varies by location and drifts over years — current maps state it. Get in the habit of checking.
+
+**How do I estimate how long a route will take?**
+Naismith's rule as a base: about 4 km/h on the flat, plus roughly a minute for every 10 m of ascent. Then add for descent on rough ground, wind, weight, group size and rest. Most people underestimate by a third. Timing is also a navigation tool: if you have walked 20 minutes and expected to reach a wall in 12, you are off course.
+
+**Can I not just use a phone?**
+For most walks, yes, and it should not be your only system. Batteries fail in cold, screens fail in rain, and signal disappears. The deeper problem is that following a line on a screen teaches you nothing about the ground, so when it dies you have no mental model of where you are. Carry paper and know roughly where you are on it.
+
+**How do I find north without a compass?**
+In the northern hemisphere the sun is roughly south at local noon, and Polaris — found by extending the line of the Big Dipper's pointer stars about five times — sits above true north. In the southern hemisphere the Southern Cross points towards the pole. Shadow-stick and watch methods work with practice and are less accurate than people claim.
+
+**What does the sky tell me about the next few hours?**
+High wispy cirrus often precedes a front by a day. Cloud thickening and lowering steadily means rain approaching. Towering cumulus with a hard dark base means showers, hail or thunder — and if flash to thunder is under 30 seconds, the storm is close enough to get off ridges and away from water and lone trees.
+
+## Myths worth killing
+
+
+- **"Moss grows on the north side."** It grows where it is damp and shaded, which is often but not reliably north.
+- **"Red sky at night, shepherd's delight."** There is a real mechanism — clear western air letting the setting sun through, in mid-latitude westerly systems — and it is a weak signal, not a forecast.
+- **"You can outwalk bad weather."** Fronts move faster than people. Plan around them.
+- **"GPS is always accurate."** It degrades under tree cover, in valleys and against cliffs, and it will confidently show you a position that is 50 m out.
+- **"Rivers always lead to civilisation."** They lead downhill, sometimes into gorges and bogs. Useful as a handrail, not as a rule.
+- **"It is only a short walk, I do not need a map."** Most incidents happen on short walks in poor visibility close to home.
+
+## When it goes wrong
+
+
+**You are in cloud and unsure where you are.** Stop. Do not keep walking. Work out the last point you were certain of, how long you have walked since, and on what bearing. Then either return to that point or navigate carefully to a large catching feature you cannot miss.
+
+**The weather has turned.** Change the objective, not the safety margin. The commonest factor in serious incidents is continuing to the original plan after conditions changed.
+
+**It is getting dark and you are not down.** Head torch on before you need it, shorten the route to the fastest safe descent, and tell someone. Continuing in the dark on a route you cannot navigate is how a long day becomes a rescue.
+
 ## Go deeper
 
 - [Met Office — learn about weather](https://www.metoffice.gov.uk/weather/learn-about) — free, authoritative, with mountain and marine forecasts.

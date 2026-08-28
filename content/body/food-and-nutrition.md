@@ -86,6 +86,50 @@ That is one base cooked twice, one tray, one ten-minute meal, and one assembly. 
 - [ ] Work out your rough protein target and check one day against it
 - [ ] Cook one thing twice, so the second night takes ten minutes
 
+## Common questions
+
+
+**Is the advice to eat less meat about health or the planet?**
+Both, and they are worth separating. On health, the strongest evidence concerns processed meat, which is associated with higher bowel cancer risk; red meat is a weaker signal; poultry and fish are largely neutral or positive. On environment, ruminant meat — beef and lamb — carries far higher emissions per gram of protein than anything else on the shelf. You can act on one without accepting the other.
+
+**Do I need to count calories?**
+No, but you do need some feedback loop if weight is your goal. Counting works for some people and becomes obsessive for others. Alternatives with reasonable evidence: eating the same breakfast and lunch most days so only dinner varies, filling half the plate with vegetables, not drinking calories, and weighing weekly rather than daily to see the trend rather than the noise.
+
+**Are ultra-processed foods really the problem, or is that a moral panic?**
+The observational evidence linking high UPF intake to poor outcomes is substantial, and there is now trial evidence that people eat several hundred more calories a day on an ultra-processed diet than a matched unprocessed one, without noticing. The mechanism is contested; the practical advice is not: the more of your food comes from a factory formulation designed to be easy to over-eat, the harder eating well becomes. This is not the same as saying tinned beans and frozen peas are bad.
+
+**I am on a tight budget. What actually changes?**
+The cheapest protein and fibre in most shops is dried and tinned: lentils, chickpeas, beans, tinned fish, eggs, oats, frozen vegetables. Frozen produce is nutritionally comparable to fresh, cheaper, and does not rot. Cooking from a small stocked shelf beats both takeaways and aspirational fresh shopping that gets binned. If you are skipping meals to feed children or pay bills, that is a food security problem, not a nutrition problem — food banks, school meal registration and benefit checks come first, and there is no shame in any of them.
+
+**Should I take a multivitamin?**
+For most people eating a reasonably varied diet, no measurable benefit. The genuine exceptions worth knowing: vitamin D through low-sunlight winters, B12 on a vegan diet, folic acid before and in early pregnancy, iron if a blood test shows deficiency. Taking iron without a deficiency is not harmless.
+
+**What about intermittent fasting, keto, and the rest?**
+They work when they cause you to eat less, and they fail at the same rate as everything else when adherence stops. No eating window or macronutrient split has shown a durable advantage over an equivalent-calorie alternative that someone can actually keep to. Choose the pattern you can still be doing in two years.
+
+## Myths worth killing
+
+
+- **"Eating late makes you fat."** Total intake matters far more than timing. Late eating correlates with weight gain mostly because evening food tends to be extra food.
+- **"Sugar is toxic."** Excess added sugar crowds out better food and is easy to over-consume in drinks. That is a dose and displacement problem, not poison.
+- **"Detoxes and cleanses clear out toxins."** Your liver and kidneys do this continuously. No juice affects the process. What cleanses do is restrict calories briefly.
+- **"Carbs make you gain weight."** Populations with very high carbohydrate intake include some of the leanest on record. Refined carbohydrate in easy-to-over-eat form is the issue.
+- **"You need protein powder to get enough protein."** Convenient, not necessary. Powder is food with a marketing budget; lentils, eggs and tinned fish do the same job cheaper.
+- **"Natural means safer."** Nothing about being derived from a plant makes a compound safe at any dose. Several potent poisons are entirely natural.
+
+## When it goes wrong
+
+
+**You keep starting and stopping.** The plan was too strict. Cut the ambition by two-thirds — one change, one meal, this week — and let success accumulate. Restriction that requires willpower every day is a plan with an expiry date.
+
+**You eat well all day and lose it at night.** Usually under-eating earlier, especially protein, or genuine tiredness. Eat a real lunch, and check your sleep before blaming your character.
+
+**Food has stopped feeling neutral.** If you are counting compulsively, feel guilt after eating, hide eating, purge, or cannot stop once you start, that is a health issue with effective treatment and it is not a willpower failing.
+
+::: safety Eating disorders
+UK: Beat helpline **0808 801 0677**, and youthline 0808 801 0711. Elsewhere: [Find a Helpline](https://findahelpline.com/). Eating disorders have the highest mortality of any mental illness and the best outcomes come from early treatment. You do not need to be underweight to qualify for help.
+:::
+
 ## Go deeper
 
 - [NHS — Eat well](https://www.nhs.uk/live-well/eat-well/) — the plain baseline, including the Eatwell Guide.

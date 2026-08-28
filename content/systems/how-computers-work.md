@@ -95,6 +95,49 @@ This works far outside computing — on cars, boilers, recipes, arguments and or
 - [ ] Practise the debugging protocol on something non-technical
 - [ ] Read one error message properly instead of dismissing it
 
+## Common questions
+
+
+**What are the six terminal commands worth learning?**
+`ls` (list), `cd` (change directory), `cp` (copy), `mv` (move or rename), `rm` (remove — careful, there is no bin), and `grep` (search inside files). Add `man` to read the manual for any of them. That set turns the terminal from a wall into a tool.
+
+**Which programming language should I learn first?**
+Python for general purpose and data, JavaScript if you want to build things that run in a browser. The first language matters far less than finishing something small in it. Language wars are a way of avoiding writing code.
+
+**What actually happens when I type an address into a browser?**
+Your machine asks DNS to turn the name into an IP address, opens a connection to that address, negotiates encryption with TLS, sends an HTTP request, and receives text back — HTML, then CSS and JavaScript it asks for separately. The browser turns that text into what you see. Nothing magical happens at any step.
+
+**Why is it slow?**
+Usually one of: latency (distance and round trips), bandwidth (capacity), a slow server, too much JavaScript, or your own machine short of memory. Latency causes the "everything hangs briefly" feeling; bandwidth causes slow downloads. They are different problems with different fixes.
+
+**How much of "the cloud" should I worry about?**
+Enough to know it is someone else's computer under someone else's jurisdiction and terms. That matters for privacy, for what happens if they close the service, and for whether you can get your data out. Always know your export route.
+
+**Is it too late to learn this at my age?**
+No. Programming is mostly careful reading, breaking problems down, and stubbornness — none of which decline in the way people assume. The main barrier is the belief that everyone else found it easy, which is false.
+
+**What is the difference between RAM, storage and a processor, in plain terms?**
+The processor does the work, RAM is the desk you work on (fast, wiped when the power goes), storage is the filing cabinet (slow, keeps things). "Out of memory" and "disk full" are different problems, and buying more of the wrong one is a common waste.
+
+## Myths worth killing
+
+
+- **"Computers are logical, so they never make mistakes."** They execute instructions exactly, including wrong ones. Nearly all bugs are human.
+- **"Deleting a file destroys it."** Usually it removes the pointer. Recovery is often possible, which matters both for accidents and for privacy when you dispose of a device.
+- **"Incognito / private browsing hides me from my employer or ISP."** It does not.
+- **"You need to be good at maths to program."** For most software, you need arithmetic and logic. The mathematical fields are a specialism, not an entry requirement.
+- **"AI writes the code now, so there is no point learning."** The people who benefit most from these tools are those who can read code and tell when it is wrong.
+- **"Restarting is a superstition."** It clears accumulated state, which genuinely fixes a large class of faults.
+
+## When it goes wrong
+
+
+**A debugging protocol that works far beyond computers.** Reproduce it reliably, read the actual error message, isolate by halving the problem space, change one thing at a time, and check your assumptions about what is running. Most people skip the first two and change five things at once.
+
+**Something worked yesterday and does not today.** Something changed. An update, a setting, a certificate, a disk filling up, a password expiring. Find the change rather than theorising about causes.
+
+**You have lost data.** Stop writing to the device immediately — continued use is what makes recovery impossible. Then consider whether the copy you need exists elsewhere. Then set up the backup you did not have.
+
 ## Go deeper
 
 - *Code*, Charles Petzold — from switches to computers, brilliantly, with no prerequisites.

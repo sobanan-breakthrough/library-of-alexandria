@@ -76,6 +76,51 @@ Total under £70, and often under £45. It will read better than an ill-fitting 
 - [ ] Check the fibre content label on the three things you wear most
 - [ ] Audit what you actually wear, and repair or pass on the rest
 
+## Common questions
+
+
+**I need an interview outfit and have no money.**
+Free services exist for exactly this and are used by large numbers of people: in the UK, Smart Works and Suited & Booted provide interview clothing plus coaching. Charity shops in wealthy areas are the other route, and a £6 alteration to a £8 jacket beats an ill-fitting new one.
+
+**How do I know if something fits?**
+Shoulders first — the seam should sit at the edge of your shoulder, and it is the one thing a tailor cannot easily change. Then check you can raise your arms, do up the button without strain, and sit down comfortably. Length at the sleeve and hem is cheap to alter; shoulders and rise are not.
+
+**Is expensive clothing actually better made?**
+Sometimes, and price is a weak signal. Check the construction instead: seam density, whether patterns match at the seams, buttons sewn with a shank, a spare button included, a stitched rather than glued lining, and natural fibre content. Some cheap garments are well made and some expensive ones are not.
+
+**How often should I actually wash things?**
+Far less than most people do. Underwear and socks every wear; shirts and t-shirts every one or two; jeans every several; wool and outerwear rarely, aired instead. Washing and tumble drying cause most of the wear that ends a garment's life.
+
+**What repairs are worth learning?**
+Button, hem, seam, patch and darn. Each takes fifteen minutes to learn and each turns a bin-bound item back into clothing. Add resoling shoes at a cobbler, which costs a fraction of new boots.
+
+**Where is quality actually worth paying for?**
+The three things that carry you: shoes, a coat, and whatever bag or kit you use daily. Poor shoes cost you your feet and your knees; a good coat lasts a decade and is worn every day of winter.
+
+**How do I dress for a job when I do not know the code?**
+Ask, or look at photographs of the team. Absent both, aim one notch smarter than you expect and remove a layer if you have overshot. Clean, fitting and unremarkable is never wrong.
+
+## Myths worth killing
+
+
+- **"Buying more cheap items is thrifty."** Five garments replaced yearly cost more over a decade than one kept item, and cost far more environmentally.
+- **"Dry clean only means dry clean only."** Often it means the maker has not tested anything else. Many such garments hand-wash safely, though silk, structured tailoring and leather genuinely need a specialist.
+- **"Natural fibres are always better."** For breathability and ageing, usually. For waterproofing, stretch and abrasion resistance, synthetics win. Choose by function.
+- **"Sizes are standard."** They vary between makers, countries and decades. Measure, and ignore the label.
+- **"Ironing is essential."** Hanging things while the bathroom is steamy handles most creasing, and a good hanger prevents most of it.
+- **"Nobody notices clothes."** They do, in interviews, tribunals, hospitals and rooms of power, and the effect is largest for people who are already judged more harshly.
+
+## When it goes wrong
+
+
+**A stain.** Act fast, cold water first, and blot rather than rub. Heat sets most protein stains permanently, so never put a stained garment in a hot wash or a dryer until it has gone.
+
+**It shrank.** Wool that has felted is largely unrecoverable. Cotton that has shrunk can sometimes be stretched damp. The prevention is cooler washes and air drying.
+
+**Moths.** They eat the food residue on fibres more than the fibres themselves, so store knitwear clean, sealed, and folded rather than hung. Freezing an infested item for a few days kills eggs.
+
+**You have nothing suitable and an event tomorrow.** Borrow. It is normal, it is cheaper than a panic purchase you will wear once, and rental exists for formal wear.
+
 ## Go deeper
 
 - [Love Your Clothes](https://www.loveyourclothes.org.uk/) — free repair and care guides.

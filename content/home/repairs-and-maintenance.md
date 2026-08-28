@@ -117,6 +117,51 @@ You can find your stopcock in the dark, you own a drill and know which bit is wh
 - [ ] Check for dripping taps, damp patches and blocked gutters
 - [ ] Note your boiler's model number somewhere you can find it
 
+## Common questions
+
+
+**How do I know if a job is beyond me?**
+Three tests: does it involve gas, fixed wiring, structure, asbestos or working at height; would failure cause flooding, fire or injury; and is the work legally required to be certified. Any yes means call someone qualified. Everything else is usually a video and twenty minutes.
+
+**The circuit breaker keeps tripping.**
+Reset it once. If it trips again, something is faulty. Unplug everything on that circuit, reset, then reconnect items one at a time to find the culprit. A breaker that trips with nothing plugged in, or an RCD that will not reset, is an electrician's job — the device is doing its job and telling you something.
+
+**How do I find a tradesperson I can trust?**
+Three written quotes for the same specified job, check the relevant registration (gas, electrical competent-person scheme, roofing body), ask for two recent local references and actually call one, never pay the full amount up front, and get a written receipt and any required certificate. Be wary of anyone who cold-calls, pressures you, or offers a discount for deciding today.
+
+**What maintenance stops the expensive problems?**
+Clear gutters, bleed radiators, check the boiler pressure, test smoke and carbon monoxide alarms, run extractor fans properly, look behind furniture on external walls for damp, service the boiler annually, and deal with any small leak immediately. Water and neglected damp cause more expensive damage than anything else in a house.
+
+**I rent — should I fix things myself?**
+Generally not the landlord's responsibilities, because doing so removes the evidence and may breach your tenancy. Report those in writing. Do handle the genuinely tenant-side things: light bulbs, minor filling, keeping ventilation clear, and not letting a small problem become structural.
+
+**Is a smart meter / smart thermostat worth it?**
+A thermostat with scheduling and zone control usually pays back if your heating currently runs on guesswork. Insulation and draught-proofing pay back faster than any control system. Do the fabric first.
+
+**What is the single most useful thing to learn?**
+Where your water stopcock, consumer unit and gas valve are, and how to isolate each. In a burst pipe or an electrical fault, thirty seconds decides whether it is an inconvenience or a ceiling.
+
+## Myths worth killing
+
+
+- **"Tighter is better."** Over-tightening cracks fittings and strips threads, and causes more leaks than looseness.
+- **"Rising damp is everywhere."** Genuine rising damp is comparatively rare; condensation is by far the commonest cause, and the treatments are entirely different. Diagnose before paying for injected damp-proofing.
+- **"Painting over mould fixes it."** It hides it for a fortnight. Fix the moisture source.
+- **"A dripping tap is trivial."** It is usually a worn washer, a ten-minute job, and it can waste thousands of litres a year.
+- **"You can tell where a leak is by where the stain is."** Water travels along joists and finds the lowest point. The stain is frequently nowhere near the source.
+- **"Cheap tools are fine for occasional use."** True for many things, and not for anything cutting, drilling or carrying load, where cheap is how people get hurt.
+
+## When it goes wrong
+
+
+**Water is coming through the ceiling.** Turn off the water at the stopcock, turn off electrics to that area at the consumer unit if water is anywhere near a fitting or light, and catch what you can. Photograph everything for insurance before you clean up.
+
+**You smell gas.** No switches, no flames, no doorbell. Open windows, get everyone out, and call the emergency gas number from outside. Do not investigate.
+
+**You have made it worse.** Stop, take a photograph, and call someone. The cost of a professional fixing a botched job is usually smaller than the cost of a second attempt.
+
+**A trader has taken a deposit and vanished.** Report to trading standards, dispute the payment with your card provider if you used one, and gather your written evidence. This is exactly why you never pay a large sum up front and why card beats transfer.
+
 ## Go deeper
 
 - [iFixit](https://www.ifixit.com/) — free repair guides for appliances and electronics, with a right-to-repair mission.

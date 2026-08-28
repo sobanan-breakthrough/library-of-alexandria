@@ -72,6 +72,51 @@ Total time: under two hours, spread out. The same two hours in one sitting would
 - [ ] Find one real task that uses the material and attempt it early
 - [ ] Keep a single log: what you studied, one thing you got wrong, next question
 
+## Common questions
+
+
+**I read something, understand it, and forget it a week later. What am I doing wrong?**
+Nothing is wrong with your memory; you skipped the step that makes memory. Understanding is what happens while you read. Retention is what happens when you retrieve without looking. Read a section, shut the book, write what you remember, then check. That single change is the largest available improvement to your learning.
+
+**How long should a study session be?**
+Long enough to get into the material, short enough that you are still retrieving rather than staring. For most people that is 25–50 minutes with a real break. Two spaced 40-minute sessions beat one 80-minute block on almost every measure, because the second one starts with a retrieval.
+
+**Are learning styles real?**
+No, in the sense that matters. The idea that you are a "visual learner" who should be taught visually has been tested repeatedly and matching teaching to a claimed style does not improve outcomes. What does help is matching the *material* to its natural form: learn geography from maps, chemistry from models, language from speech.
+
+**Do flashcards work?**
+Extremely well for facts with a single right answer — vocabulary, drug doses, dates, anatomy, formulas. Badly for understanding, because you can learn to recognise a card without being able to use the idea. Use cards for the retrieval layer and writing or teaching for the comprehension layer.
+
+**How do I learn something with no exams and no teacher?**
+Manufacture the missing pressure. Set a date and a deliverable — explain it to someone, write a page, build the thing, sit a free practice paper. Learning without any consequence tends to become reading, which feels like progress and is not.
+
+**Should I take notes on paper or a laptop?**
+The medium matters less than what you do with the notes. Verbatim typing is the failure mode, because transcription bypasses comprehension. Whatever you use, write in your own compressed words, leave a margin for questions, and revisit them once from memory.
+
+**I am older and it feels harder than it used to.**
+Some processing speed declines; the capacity to learn does not disappear, and you have far more existing structure to attach new material to. What genuinely changes is that you need more spacing and more sleep between sessions, and less tolerance for cramming.
+
+## Myths worth killing
+
+
+- **"Re-reading is studying."** It produces familiarity, which feels like knowledge and is not. It is the most common and most expensive study error there is.
+- **"Highlighting helps."** On its own it does almost nothing, and it can hurt by marking the text as dealt with. Turning the highlighted line into a question helps.
+- **"If it feels hard, I am doing it wrong."** Effortful retrieval is the mechanism. Fluent, comfortable study is usually the ineffective kind.
+- **"You have to find your passion before you can learn well."** Interest is largely built by competence, not the reverse. Get slightly good at something and interest tends to follow.
+- **"Multitasking with music/TV is fine for me."** For anything involving language or decisions, it is not. It reliably slows learning even in people confident it does not.
+- **"Ten thousand hours makes an expert."** The original research was about deliberate practice in narrow domains, not hours logged. Unstructured repetition plateaus.
+
+## When it goes wrong
+
+
+**You are studying hard and failing.** Almost always a method problem, not an ability problem. Check: are you testing yourself without looking, are you spacing across days, are you mixing problem types, and are you reviewing your *errors* specifically? Studying only what you already know is the commonest trap.
+
+**You cannot start.** Shrink the unit until it is embarrassing. One page, one question, five minutes. Starting is a separate skill from studying and it responds to lowering the threshold, not to resolve.
+
+**You understand the lecture and cannot do the problems.** That is the fluency illusion, precisely. Move to problems earlier and let the confusion happen while you can still ask someone.
+
+**You keep forgetting the same thing.** Stop reviewing it the same way. Write the question on a card, space it further out each time you get it right, and put it back to the start when you get it wrong.
+
 ## Go deeper
 
 - *Make It Stick*, Brown, Roediger & McDaniel — the readable summary of the research base.

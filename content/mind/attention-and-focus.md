@@ -74,6 +74,48 @@ The gain is not four hours of extra work. It is that the four hours that matter 
 - [ ] Write tomorrow's single most important task on paper tonight
 - [ ] Take one walk with no headphones and no phone
 
+## Common questions
+
+
+**I cannot focus for more than ten minutes. Is that normal?**
+It is now extremely common, and it is largely trained. Sustained attention behaves like a capacity that adapts to demand: if every gap has been filled with input for years, long-form concentration feels impossible at first and returns with practice. Start at fifteen minutes, protect it properly, and extend weekly.
+
+**Does the Pomodoro technique actually work?**
+The specific 25/5 numbers are arbitrary; the mechanism is real. What works is a defined start, a defined end, a single task, and permission to stop. Adjust the interval to the work — deep writing often needs 50–90 minutes, admin is fine in 20.
+
+**Is my phone really the problem?**
+Partly. The stronger claim the evidence supports is that *availability* is the problem: the mere presence of a phone within reach measurably reduces available attention even when it is face-down and silent. That is why "another room" is the recommendation rather than "notifications off".
+
+**How do I focus in an open-plan office I cannot escape?**
+Noise-cancelling headphones as a signal as much as a filter, a visible do-not-interrupt convention agreed with the team, blocks booked as meetings in the shared calendar, and the hardest task moved to whichever hour the office is quietest. If the culture punishes unavailability, that is a management problem worth naming rather than absorbing.
+
+**Should I use website blockers?**
+Yes, if you pick ones with real friction and do not spend the saved time configuring them. The useful test: can you defeat it in under five seconds? If so it is decoration. Logging out, deleting the app and using a browser, or leaving the device elsewhere are cruder and more effective.
+
+**I focus fine on things I enjoy and not at all on things I should do.**
+That pattern — interest-driven rather than importance-driven attention — is worth taking seriously if it has been lifelong and across settings. It is a recognised feature of ADHD rather than a character flaw, and assessment changes lives. It is also, in milder form, simply how motivation works, and responds to making the boring thing smaller and more immediate.
+
+## Myths worth killing
+
+
+- **"I work better under pressure."** Most people produce faster under pressure and worse. The deadline helps you start; it does not improve the thinking.
+- **"I can multitask."** For two tasks needing language or decisions, you are alternating and paying a switching cost each time, and the confident are no better at it.
+- **"Willpower is the answer."** Environment beats willpower reliably. Every hour you spend resisting a temptation you could have removed is wasted.
+- **"Boredom is wasted time."** Unfilled attention is when consolidation, planning and remote association happen. Removing all of it removes your thinking.
+- **"Busy means productive."** Ten fragmented hours routinely produce less than two protected ones, and feel like more.
+- **"It is a personal discipline failure."** Some of the most capable engineering talent alive is employed to capture your attention. Losing sometimes is not a moral event.
+
+## When it goes wrong
+
+
+**You sit down and immediately open something else.** Decide the single task *before* you open the device, and write it on paper in front of you. The gap between sitting down and knowing what you are doing is where the drift happens.
+
+**You lose the thread every time you are interrupted.** Park your place: write the next sentence or the next step before you stand up. Re-entry drops from minutes to seconds.
+
+**You focus all day and get nothing important done.** You are working on what arrives rather than what matters. Protect the first ninety minutes for the thing nobody is chasing you about.
+
+**You have tried everything and it is getting worse.** Look at sleep first — attention is the first casualty of sleep debt — then at mood, then at whether something lifelong is going undiagnosed.
+
 ## Go deeper
 
 - *Deep Work*, Cal Newport — the case for and practice of undistracted work.

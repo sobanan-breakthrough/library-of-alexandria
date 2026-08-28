@@ -102,6 +102,45 @@ Most disputes like this settle at step 2 or 4, because a factual chronology with
 - [ ] Never sign a document you have not read, especially a settlement agreement
 - [ ] Read one statute that affects you, in the original
 
+## Common questions
+
+
+**Do I need a solicitor, and can I afford one?**
+For most disputes, start with free advice: a citizens' advice service, a law centre, a union, a specialist charity, or a pro bono scheme. Legal aid still exists in defined categories — often housing, domestic abuse, child protection, some immigration and mental health — subject to means. Check rather than assume. Many disputes are resolved by a well-written letter citing a specific right.
+
+**What do I do if I am arrested?**
+Ask for the free duty solicitor, always, whatever you are accused of and however innocent you are — it costs you nothing and it is the single most consequential decision in the process. Ask for someone to be told where you are, ask for an interpreter if you need one, and if you are under 18 or vulnerable, an appropriate adult must be present. You do not have to answer questions, and "no comment" on legal advice is normal rather than incriminating.
+
+**Can the police search me or my phone?**
+Stop and search requires legal grounds, and you are entitled to the officer's name, station, the grounds and a record. Phones are different and more protected in most jurisdictions, usually requiring consent, arrest-related powers or a warrant. You can decline to give a passcode, though in some countries a court can compel it with penalties for refusal.
+
+**What is the difference between suing and reporting a crime?**
+Reporting invokes the state: police investigate, a prosecutor decides, the standard is beyond reasonable doubt, and the outcome is punishment. Suing is you bringing a civil claim: the standard is the balance of probabilities and the outcome is money or an order. The same event can produce both, and losing one does not decide the other.
+
+**How does small claims actually work?**
+It is designed for use without a lawyer. You file, pay a modest fee, the other side responds, and a judge decides — often on paper or in a short informal hearing. Costs are usually limited, which is what makes it accessible. Send a letter before action first: many claims settle at that point.
+
+**How long do I have?**
+This is the question that ends more good cases than any other. Broad UK examples: three months less one day for most employment tribunal claims, six years for many contract and debt matters, three years for personal injury, and much shorter windows for appealing benefit, immigration and parking decisions. Find your deadline first and work backwards.
+
+**Someone has threatened to sue me.**
+Do not ignore it and do not reply in anger. Acknowledge receipt, do not admit liability, keep every document, and get advice. Most threats do not become claims, and the ones that do are decided on evidence rather than on who was more forceful in correspondence.
+
+## Myths worth killing
+
+
+- **"Ignorance of the law is a defence."** It is not, anywhere.
+- **"Verbal contracts are not binding."** They usually are. They are simply harder to prove.
+- **"If I signed it, I am stuck with it."** Unfair terms, unlawful terms and terms contrary to statute are not enforceable merely because you signed.
+- **"You get one phone call."** Television. What you get is the right to have someone informed and the right to legal advice.
+- **"Human rights are for criminals and foreigners."** They are the floor under everyone's treatment by the state — including care, policing, family life and fair hearings.
+- **"Lawyers always make it worse."** Early advice is usually cheaper than late litigation, and free advice exists precisely to prevent escalation.
+
+## Where this differs by country
+
+
+Everything specific here is England and Wales, 2026. What to establish for your own jurisdiction: whether you have constitutional or incorporated human rights protections, what free legal help exists and who qualifies, police powers on stop, search, detention and devices, the limitation periods for the claims you might realistically bring, which tribunals are designed for unrepresented people, and the small claims limit and fee. Start with the government's own justice pages, then a law centre or equivalent, then a union.
+
 ## Go deeper
 
 - [Citizens Advice](https://www.citizensadvice.org.uk/law-and-courts/) — free, comprehensive, and human.

@@ -97,6 +97,45 @@ Say it out loud: "If this is genuine, it will still be genuine in ten minutes." 
 - [ ] Learn the sentence: "A real bank will never ask me to move money"
 - [ ] Find your national fraud reporting route and save it
 
+## Common questions
+
+
+**How do I check whether a call from my bank is real?**
+Hang up and call the number on the back of your card, or use the app's in-app chat. Caller ID and SMS sender names are trivially faked. No legitimate bank will ever object to you hanging up and calling back, and any pressure not to is itself the tell.
+
+**Will my bank refund me if I was tricked into paying?**
+Increasingly yes, for authorised push payment fraud, depending on jurisdiction and scheme rules — the UK now has mandatory reimbursement for most such cases, with exceptions for gross negligence. Report immediately: speed materially affects recovery. Keep every message and screenshot.
+
+**Is it safer to pay by card or bank transfer?**
+Card, almost always. Card payments carry a dispute and chargeback route, and some credit purchases give you a claim against the lender as well as the seller. Bank transfers, crypto and gift cards are effectively irreversible, which is exactly why fraudsters ask for them.
+
+**Something I bought broke after two months. What am I entitled to?**
+In most consumer regimes, goods must be as described, fit for purpose and of satisfactory quality, with a short window to reject outright and then a right to repair or replacement, and a refund if that fails. The **retailer** is responsible, not the manufacturer, and a manufacturer's warranty is in addition to your legal rights, not instead of them.
+
+**They are refusing. What is the escalation route?**
+In writing, factually: what you bought, when, the fault, the remedy you want, the legal basis, and a deadline. Then the company's formal complaints process, then the relevant ombudsman or regulator, then small claims court, which is designed for use without a lawyer and has modest fees. Most disputes settle when a written complaint cites a specific right.
+
+**I gave a scammer my details. What now, in order?**
+Bank first, to freeze and reissue. Then change the password on your email before anything else, because it is the reset route for everything else. Then 2FA everywhere financial. Then report to the national fraud body. Then check your credit file for applications you did not make, and consider a protective registration.
+
+**My elderly parent keeps getting targeted. What actually helps?**
+Practical friction beats warnings: a family safe word for money requests, call-blocking, a second signature on large transfers, a bank's third-party notification or trusted-contact option, and taking their number off marketing lists. Frame it as a system everyone in the family uses, not as a competence judgment — shame is what stops people reporting.
+
+## Myths worth killing
+
+
+- **"Scam victims are gullible."** The commonest factor is being busy and interrupted, not being foolish. Confidence is the vulnerability professionals rely on.
+- **"I would spot a fake website."** Clone sites are pixel-accurate and often outrank the real one in paid search. Type the address yourself or use a saved bookmark.
+- **"The padlock means the site is trustworthy."** It means the connection is encrypted. Scam sites have padlocks.
+- **"A warranty is what protects me."** Your statutory rights against the retailer are usually stronger and longer than the warranty being sold to you.
+- **"Extended warranties are worth it."** Rarely, on the arithmetic. You are insuring a predictable, affordable cost at a high margin.
+- **"They found me because of a data breach, so it is hopeless."** Breaches are permanent, and 2FA plus unique passwords still stops nearly all resulting takeover attempts.
+
+## Where this differs by country
+
+
+Consumer rights vary in the details and are usually stronger than people realise. Find out for your jurisdiction: the period in which you can reject faulty goods outright, the cooling-off period for distance and doorstep sales, whether the retailer or manufacturer carries the duty, the small claims limit and fee, the relevant ombudsman for banking, energy, telecoms and insurance, and the reimbursement rules for transfer fraud. UK: [Citizens Advice consumer service](https://www.citizensadvice.org.uk/consumer/), Action Fraud on **0300 123 2040**. EU: national consumer centres and the European Consumer Centre network. US: the FTC at reportfraud.ftc.gov, plus state attorney general offices.
+
 ## Go deeper
 
 - [Citizens Advice — consumer rights](https://www.citizensadvice.org.uk/consumer/) — including template complaint letters.

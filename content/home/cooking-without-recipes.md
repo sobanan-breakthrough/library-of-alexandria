@@ -100,6 +100,55 @@ Chill leftovers within two hours, eat within two to three days, reheat until ste
 - [ ] Roast a tray of whatever vegetables are cheapest, at 220°C, with oil and salt
 - [ ] Cook one dish from a cuisine you did not grow up with
 
+## Common questions
+
+
+**What are the twenty things to actually buy?**
+Oil, vinegar, salt, pepper, tinned tomatoes, tinned beans, dried lentils, rice, pasta, onions, garlic, stock cubes, eggs, frozen peas, frozen spinach, a bag of potatoes, tinned fish, a hard cheese, natural yoghurt, and two or three spice mixes you like. That shelf produces dozens of meals with no shopping trip and almost nothing spoils.
+
+**My food always tastes bland. Why?**
+Under-salted and under-acidified, in that order. Salt during cooking rather than at the table, taste at every stage, and add a squeeze of lemon or a splash of vinegar at the end. Most "missing something" is missing acid.
+
+**How do I stop wasting food?**
+Plan three dinners rather than seven, shop to the list, use the freezer as a pause button rather than a graveyard, and learn what dates mean — use-by is safety, best-before is quality. Cook a base once and vary the topping. Keep a "eat me first" shelf in the fridge.
+
+**Is batch cooking worth it?**
+Yes, if you batch a *component* rather than a finished meal. Seven identical dinners becomes unbearable by Wednesday. A pot of lentils, a tray of roast vegetables, a tomato sauce or a pot of rice can become four different meals.
+
+**What equipment do I genuinely need?**
+One sharp knife, a board, a heavy frying pan, a large saucepan with a lid, a roasting tray, a sieve, a wooden spoon, a fish slice, and a mixing bowl. Everything else is optional. A sharpening tool matters more than any gadget, and blunt knives cause more injuries than sharp ones.
+
+**I only have a microwave / one hob ring / no kitchen.**
+A great deal is possible: eggs, oats, rice, tinned pulses, steamed vegetables, jacket potatoes, and one-pot dishes. A single ring plus a kettle covers most of the boiling and simmering techniques. If you are in temporary accommodation with no facilities, that is a housing issue worth raising with whoever placed you.
+
+**How do I cook for one without waste?**
+Buy loose rather than packaged, freeze in portions the day you buy, use the smallest tins, and lean on ingredients that do not spoil — eggs, pulses, frozen vegetables, hard cheese, root vegetables. Halve recipes rather than committing to eating the same thing four times.
+
+## Myths worth killing
+
+
+- **"Fresh is always better than frozen."** Frozen vegetables and fish are frozen at peak and are nutritionally comparable, cheaper, and never binned.
+- **"Cooking from scratch is expensive."** Dried pulses, oats and frozen vegetables are among the cheapest calories and nutrients available. What is expensive is aspirational fresh shopping that rots.
+- **"You need to follow recipes exactly."** Recipes are a starting point. Tasting and adjusting is the actual skill.
+- **"Searing seals in the juices."** It does not; it creates flavour through browning. Worth doing, for a different reason.
+- **"Wash chicken before cooking."** No — it spreads bacteria around the sink and worktop. Cook it through instead.
+- **"Alcohol all cooks off."** Much less than people assume, which matters if you are cooking for someone who cannot have it.
+
+## When it goes wrong
+
+
+**You have burnt the bottom.** Do not stir it up. Tip the unburnt top into a clean pan, taste, and adjust.
+
+**It is too salty.** Add bulk — potato, rice, tinned tomatoes, water plus more of the other ingredients. Acid and a little sweetness help mask what remains.
+
+**It is watery.** Take the lid off and raise the heat to reduce it, or lift the solids out and boil the liquid down before returning them.
+
+**You have no idea what to make.** Base plus protein plus vegetable plus sauce. Pick one from each column of what you have. That is the whole method and it never fails to produce dinner.
+
+::: note Food safety, the short version
+Chill leftovers within two hours, eat within two to three days, reheat until steaming throughout. Rice: cool fast, refrigerate, reheat once only. Separate boards for raw meat, or do meat last. Cook poultry, mince and pork all the way through. [Food Standards Agency](https://www.food.gov.uk/safety-hygiene) has the authoritative version.
+:::
+
 ## Go deeper
 
 - *Salt, Fat, Acid, Heat*, Samin Nosrat — the best explanation of *why* cooking works.

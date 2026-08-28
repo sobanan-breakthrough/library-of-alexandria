@@ -91,6 +91,44 @@ This is not a budgeting problem and no spreadsheet fixes it. Two things, in this
 - [ ] Divide your annual bills by 12 and start one sinking fund
 - [ ] Put a 20-minute money date in the calendar, weekly, same slot
 
+## Common questions
+
+
+**I have looked at my statements and it is worse than I thought. Now what?**
+That reaction is the normal one and looking was the hard part. Next: separate essentials from everything else, work out your bare-bones number — the absolute minimum to keep a roof, power, food and travel — and check whether income covers it. If it does, the gap is a spending design problem. If it does not, no budget will fix it and you need a benefits check and free debt advice, in that order.
+
+**Which budgeting method should I use?**
+The one you will still be doing in six months. Zero-based budgeting suits people who like detail; the 50/30/20 sketch suits people who want a rule of thumb; separate accounts for bills, spending and saving suits people who want to stop thinking about it. Automation beats discipline for all three.
+
+**Is an app better than a spreadsheet?**
+Only if it means you actually look. Apps that connect to your bank remove the data-entry excuse; a spreadsheet keeps your data private and teaches you the mechanics. What matters is a fixed weekly moment when you look at the numbers, whatever holds them.
+
+**How big should an emergency fund be?**
+Three to six months of essential costs is the standard target, and the first £500 does most of the work by converting small shocks from crises into inconveniences. If you are on a variable income or self-employed, aim higher. If you are clearing debt at 25% interest, build one month first, then attack the debt, then finish the fund.
+
+**Should I save or pay off debt first?**
+Build one month of essentials, then throw everything at debt above roughly 8–10% interest, then return to the fund. Paying a card charging 24% while holding savings earning 4% is a guaranteed loss. The exception is any employer pension match, which is free money and comes first.
+
+**My income is different every month. How do I budget at all?**
+Budget from your *lowest* recent month, not your average. Everything above that line goes into a buffer account that pays you a fixed "salary" each month. This is the single most useful technique for self-employed and shift-based income, and it converts feast-and-famine into something predictable.
+
+**My partner and I keep fighting about money.**
+Usually a values disagreement wearing a numbers costume. Try: each of you writes what money is *for*, separately, then compare. Then agree three things — what is joint, what is personal and unquestioned, and the amount above which you consult each other. A weekly twenty-minute money conversation prevents most of it.
+
+## Myths worth killing
+
+
+- **"Budgeting means never enjoying anything."** A budget with no allowance for pleasure fails within a month. Naming the fun money is what protects it.
+- **"Small savings are where the money is."** Rent, energy, insurance, transport and interest dwarf coffee. Do the big lines first; the latte arithmetic is mostly a way of blaming people for structural costs.
+- **"I will start when I earn more."** Spending expands to fill income. Habits built at a low income are what make a higher one useful.
+- **"Being overdrawn is the same as being broke."** An overdraft is credit, usually expensive, and treating it as your balance is how people run permanently negative.
+- **"Checking my balance makes me anxious, so I avoid it."** Avoidance is what turns a manageable problem into fees, defaults and a worse credit file. Looking weekly is less frightening than looking never.
+
+## Where this differs by country
+
+
+The mechanics of cashflow are universal; the safety net is not. What to find out for where you live: whether there is a means-tested benefit you are not claiming, what help exists with energy costs, whether council or municipal tax has a reduction scheme, what free debt advice is available, and whether utilities are obliged to offer a payment plan before disconnection. In the UK, start with a free entitlement calculator, your council's support scheme, and [Citizens Advice](https://www.citizensadvice.org.uk/). Large sums go unclaimed every year, in every country, because the systems are hostile and nobody tells you.
+
 ## Go deeper
 
 - [MoneyHelper](https://www.moneyhelper.org.uk/) — free, government-backed, includes a budget planner (UK).

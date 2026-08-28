@@ -107,6 +107,47 @@ Standard advice can increase danger here: changing a password may alert them. Ge
 - [ ] Audit app permissions and delete unused accounts
 - [ ] Agree a family safe word for urgent money requests
 
+## Common questions
+
+
+**What is the actual order of operations?**
+Password manager first, because reuse is the largest single cause of account compromise. Then two-factor authentication on email and anything holding money. Then secure your email hardest, because it is the reset route for everything. Then backups. Then updates. Then reduce what you expose. That order is roughly by risk reduction per hour spent.
+
+**Is it safe to keep all my passwords in one place?**
+Safer than the alternative you are currently using. A reputable password manager encrypts locally with a key derived from your passphrase, so the provider cannot read your vault, and a breach of their servers does not hand over your passwords. The realistic risk is forgetting the master passphrase — so write it down and store it somewhere physically safe.
+
+**SMS codes or an authenticator app?**
+App, or better, a hardware key. Phone numbers can be hijacked through SIM swapping, which is a routine attack against people with money or influence. SMS is still far better than nothing.
+
+**Do I need a VPN?**
+Rarely for security now that most traffic is encrypted. A VPN moves your trust from your network provider to the VPN company, which may be worse. Genuine uses: hostile networks, bypassing censorship, and hiding your traffic from an ISP. It does not make you anonymous, and the advertising claims are largely nonsense.
+
+**How do I know if I have been hacked?**
+Check [Have I Been Pwned](https://haveibeenpwned.com/) for breaches, review the active sessions and connected apps in your email and main accounts, look for forwarding rules you did not create — a classic persistence trick — and check for logins from unfamiliar locations. Unexpected password reset emails are a signal someone is trying.
+
+**What should I actually delete?**
+Unused accounts, old email in the account most likely to be targeted, location history, and data broker listings where opt-outs exist. Every account you do not use is a future breach with your details in it.
+
+**My photos are my life's memories. What is the minimum backup?**
+Three copies, two different media, one off-site. In practice: the phone, an external drive at home, and either a cloud service or a second drive kept elsewhere. Test that you can actually restore, because untested backups fail at exactly the wrong moment.
+
+**Someone is threatening to share intimate images of me.**
+This is a crime in a growing number of jurisdictions and there is specialist help. Do not pay. Preserve evidence, report it, and use a takedown service — StopNCII.org can pre-emptively block matching images across major platforms without you uploading the images themselves. UK: Revenge Porn Helpline **0345 6000 459**.
+
+## Myths worth killing
+
+
+- **"I have nothing to hide."** Privacy is not about hiding wrongdoing; it is about controlling context. Your medical, financial, location and relationship data is valuable precisely because it is ordinary.
+- **"Incognito mode makes me private."** It hides history from other users of the device. Your network, your employer and the sites you visit see everything.
+- **"Macs and iPhones do not get malware."** Less commonly targeted is not immune, and phishing works identically on every platform.
+- **"Strong passwords need symbols and changing monthly."** Length beats complexity, and forced rotation makes passwords worse. Long, unique, and changed only when compromised is current guidance.
+- **"Two-factor is too much hassle."** It is the single largest reduction in realistic risk available for about ten minutes of setup.
+- **"I would never fall for phishing."** Modern phishing is well-written, contextual and arrives when you are busy. Everyone's defence should be procedural, not perceptual.
+
+::: safety If someone in your life may be monitoring you
+Where a partner, ex or family member has access to your devices or accounts, standard security advice can increase your danger — changing a password can alert them. Get specialist help first: [Refuge tech safety](https://refugetechsafety.org/), or a domestic abuse service. UK: **0808 2000 247**.
+:::
+
 ## Go deeper
 
 - [Surveillance Self-Defense (EFF)](https://ssd.eff.org/) — free, excellent, organised by threat model.

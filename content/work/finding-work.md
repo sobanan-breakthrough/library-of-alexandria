@@ -86,6 +86,49 @@ The applications were not the failure. Applying *only* through the channel with 
 - [ ] Diarise one follow-up per application, seven days out
 - [ ] Find one specialist organisation for your situation, if you have a barrier
 
+## Common questions
+
+
+**I have sent 200 applications and heard nothing. What am I doing wrong?**
+Probably nothing wrong, and everything inefficient. Cold applications into automated systems are the lowest-conversion channel there is. Redirect half that effort into two things: mirroring each advert's exact language so the filter passes you through, and talking to people who already do the work. Ten researched applications plus five conversations will usually outperform another hundred submissions.
+
+**Is networking not just knowing the right people already?**
+That is why it feels unfair, and it is also why doing it deliberately levels the field. You are not asking for favours. You are asking someone to spend twenty minutes telling you about their job — what it is actually like, what they wish they had known, who else you should speak to. Most people say yes, because most people like talking about their work and almost nobody asks.
+
+**What do I say when I message a stranger?**
+Short, specific, and with an easy exit. Who you are, why them specifically, what you are trying to learn, and a request small enough to accept: "I am moving into X and you have done it from a similar start. Could I ask you three questions by email, or fifteen minutes on a call if easier?" Never attach a CV to a first message.
+
+**How do I explain a gap — illness, prison, caring, redundancy?**
+One factual sentence, no apology, then what you did with the time and why you are ready. "I was caring for my mother full-time for two years. I kept my certification current and I have been volunteering at X since March." Rehearse it aloud until it is boring to say. Most interviewers care far more about how settled you seem than about the gap itself.
+
+**Should I apply if I only meet 60% of the requirements?**
+Yes. Job specs are wish lists assembled from several people's hopes, and most successful candidates do not meet all of them. The exceptions are hard gates — a legally required licence, a specific registration — which are worth checking before you spend the effort.
+
+**Are recruiters working for me?**
+They are paid by the employer, so their interests align with yours only partly. A good one is genuinely useful: market intelligence, salary bands, feedback you would never otherwise get. Treat their advice on pay expectations with mild scepticism, never let them submit you without your agreement, and never let two agencies submit you for the same role.
+
+**How long should this take, realistically?**
+Longer than feels reasonable, and highly variable by sector. A rough planning assumption for a professional role is one to three months of active searching, and longer at senior levels or in a downturn. Budget for it, tell someone your timeline, and treat the search itself as the job with fixed hours — including a hard stop, because a search that eats every evening produces worse applications.
+
+## Myths worth killing
+
+
+- **"The best candidate gets the job."** The best-matched, best-evidenced, best-timed candidate does. Fit and timing are large and mostly outside your control, which is why volume with targeting beats perfectionism.
+- **"Applying online is the main route."** For a large share of roles it is not, and for small employers it barely exists.
+- **"Cover letters are dead."** Where they are read, they are often the deciding document, and for public sector and structured schemes they are scored line by line.
+- **"You should never approach a company without a vacancy."** Speculative approaches convert surprisingly well precisely because there is no competing pile.
+- **"Rejection means you were not good enough."** It usually means someone else matched more closely or was already known. It is information about fit, not worth.
+- **"You need to look desperate to be taken seriously."** Availability is attractive; desperation is not. Being clear about what you want reads as competence.
+
+## When it goes wrong
+
+
+**Months in, and it is affecting your health.** This is the real risk of long unemployment, and it compounds — isolation degrades applications, which extends the search. Fix the structure: fixed search hours, one social commitment a week, daily movement, and one person you report progress to. Job clubs exist for this and the peer effect is the point.
+
+**You keep reaching final interviews and losing.** That is a strong signal, not a failure — you are qualified and something specific is deciding it. Ask every one of them for feedback. Two or three answers will reveal the pattern, and it is often something small and fixable.
+
+**You need any job now, not the right job.** Take the income and keep the search running underneath it at reduced intensity. Employment is easier to search from than unemployment, and a survival job is not a permanent identity.
+
 ## Go deeper
 
 - [National Careers Service](https://nationalcareers.service.gov.uk/) — free advice, skills assessment and job profiles (UK).

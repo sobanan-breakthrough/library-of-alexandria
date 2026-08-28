@@ -82,6 +82,49 @@ You can name a reinforcing and a balancing loop in your own life, you ask about 
 - [ ] Run a pre-mortem on something before you start it
 - [ ] Notice one place where you blamed people and the structure was the cause
 
+## Common questions
+
+
+**What is the quickest way to see a system rather than a list of events?**
+Draw it. Boxes for accumulations, arrows for flows, and a mark on each connection saying whether it amplifies or dampens. Ten minutes on paper beats an hour of argument, because most disagreements about systems are actually disagreements about which arrows exist.
+
+**Why do sensible interventions backfire so often?**
+Three usual reasons: a delay means feedback arrives after you have over-corrected; other actors compensate to protect their own goals, so the system returns to its previous state; or you fixed the symptom, which reduced the pressure to fix the cause and let the underlying capability atrophy.
+
+**What is Goodhart's law in practice?**
+When a measure becomes a target, it stops measuring what it did. Ambulance response times improve by reclassifying calls; exam results improve by teaching to the test; waiting lists shorten by changing who joins them. Assume anyone measured on a number will find the cheapest way to move it, and design accordingly.
+
+**Where should I intervene for the biggest effect?**
+Usually not where the problem is loudest. Meadows ranked leverage points, and the highest ones are the goal of the system, the rules, and who has access to information — not the flows everyone is arguing about. Changing what a system is *for* beats pushing harder on a visible variable.
+
+**How do I tell a delay from a failure?**
+Ask what the expected lag is before you start, and write it down. Many interventions are abandoned in the trough just before they work, and others are declared successful during a temporary swing.
+
+**Can I apply this to my own life?**
+Directly. Sleep debt, fitness, savings, skill and trust are all stocks: they accumulate slowly, drain faster than they fill, and do not respond to a single dramatic effort. That is why consistency beats intensity in every one of them.
+
+**Is this just a fancy way of saying "it's complicated"?**
+No. It is a way of being specific about *how* it is complicated: naming the stocks, the loops, the delays and the actors, so you can predict where a change will go and where it will be absorbed.
+
+## Myths worth killing
+
+
+- **"Someone must have planned this."** Most persistent bad outcomes are the product of incentives and inertia, not intent. Conspiracy requires competence that systems rarely display.
+- **"Reorganising will fix it."** Moving the boxes without changing the incentives reliably reproduces the old behaviour under new names.
+- **"Efficiency is always good."** Slack is what absorbs shocks. Just-in-time systems are efficient and brittle, as several global disruptions have demonstrated.
+- **"Optimising each part optimises the whole."** Suboptimisation is the standard failure: every department hits target while the organisation fails.
+- **"More data means better decisions."** Only if it reaches whoever can act, in time, in a form they can use. Information flow is a higher leverage point than information volume.
+- **"Blame the people."** Bounded rationality means people act sensibly given their position and information, and produce collectively absurd results. Look at the structure first.
+
+## When it goes wrong
+
+
+**Your fix did not stick.** Find who is compensating and what goal they are protecting. Interventions that ignore other actors' incentives get absorbed.
+
+**A metric is being gamed.** Ask how someone could hit the number without achieving the goal, then assume they will. Pair the metric with a counter-metric, or measure outcomes rather than activity.
+
+**A problem keeps coming back.** You are probably treating a symptom. Ask what capability has atrophied because the symptomatic fix keeps working, and whether dependence on the fix is now part of the system.
+
 ## Go deeper
 
 - *Thinking in Systems*, Donella Meadows — the definitive accessible introduction.

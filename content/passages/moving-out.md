@@ -110,6 +110,49 @@ Bed, table, chairs, pans, plates, curtains and a lamp, sourced from charity shop
 - [ ] Set up a bills pot with a standing order for every fixed cost
 - [ ] Write a house agreement with any housemates in week one
 
+## Common questions
+
+
+**How much money do I actually need before I move?**
+Deposit (commonly around five weeks' rent), first month's rent, any holding deposit, utility and broadband set-up, contents insurance, local tax, the whole starter-kit of furniture and kitchen basics, and a buffer for the weeks before your first pay lands. Add 20% for what you have forgotten. Write it out fully before you commit to a viewing.
+
+**What do I check at a viewing?**
+Damp and mould — smell it, look behind furniture and in corners of external walls. Then: water pressure and how long hot water takes, heating actually switching on, window locks, working smoke and carbon monoxide alarms, mobile signal, meter type, energy rating, and how loud it is. Visit once in the evening or in rain if you can.
+
+**Is a prepayment meter a problem?**
+Usually more expensive per unit and easier to self-disconnect, which is why it matters. You can often request a change to a credit meter, sometimes free depending on circumstances, and there are protections against forced installation for vulnerable households. Worth asking about before you sign.
+
+**How do I furnish a place with almost nothing?**
+Charity shops, marketplace apps, local giveaway groups, council and charity furniture schemes for people on low incomes, and end-of-term student clearouts. Buy the bed and the mattress new if you can afford one thing new; everything else is fine secondhand. Do not furnish a flat on credit in week one.
+
+**What do I do on the actual first day?**
+Photograph and video every room, dated, including existing damage and meter readings, and email the set to yourself and the landlord. Set up utilities in your name. Find the stopcock, fuse box and gas valve. Test the smoke alarms. Then introduce yourself to a neighbour.
+
+**Should I live with friends?**
+It changes the friendship, and a joint tenancy makes you liable for their share of the rent. If you do: agree bills, cleaning, guests, noise and what happens if someone leaves — in writing, in week one, while everyone is still being nice about it.
+
+**What if the place turns out to be terrible?**
+Report disrepair in writing, escalate to environmental health, and check your notice terms. Do not withhold rent. If it is genuinely unsafe — no heating in winter, serious damp, dangerous electrics — environmental health can act quickly, and that is the lever most tenants never pull. See [Housing & Renting](#/module/home/housing-and-renting).
+
+## Myths worth killing
+
+
+- **"The deposit is the main cost."** The furniture, kit and set-up costs routinely match it and nobody budgets for them.
+- **"You can sort insurance later."** One leak, theft or fire in month one costs more than several years of premiums.
+- **"Bills included means no surprises."** Check what the cap is and what happens if you exceed it, because many such agreements have one.
+- **"Any flat is better than living at home."** Sometimes true and sometimes an expensive way to be miserable and broke. Run the numbers honestly, including what you would give up.
+- **"You will get the deposit back if you leave it clean."** You will get it back if you can prove the condition at both ends. Photographs decide disputes.
+- **"Moving out means you are on your own now."** Most people move back at some point, and that is not a failure.
+
+## When it goes wrong
+
+
+**You cannot afford the rent this month.** Talk to the landlord before the due date and get advice the same week. Rent arrears are a priority debt and early contact is what keeps options open. See [Debt & Credit](#/module/money/debt-and-credit).
+
+**A housemate has left owing money.** On a joint tenancy the remaining tenants are liable. Get advice quickly, talk to the landlord about a replacement tenant, and document everything.
+
+**You have been given notice.** A notice is not an eviction, and you have longer than it says. Get advice immediately, do not leave voluntarily before you have, and contact the council's housing team — leaving early can remove your right to help.
+
 ## Go deeper
 
 - [Shelter — moving in checklist](https://england.shelter.org.uk/housing_advice) — free and thorough.
