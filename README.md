@@ -19,7 +19,7 @@ teach from.
 | **12** emergency situations | what to do in the first minutes, works offline |
 
 - 📖 **[Browse the whole curriculum](CURRICULUM.md)**
-- 🌐 **Live site:** enable GitHub Pages (Settings → Pages → Deploy from a branch → `main` / root)
+- 🌐 **Live site: <https://sobanan-breakthrough.github.io/library-of-alexandria/>**
 - 🤝 **[Contributing](CONTRIBUTING.md)** — corrections, translations and new modules welcome
 
 ---
@@ -110,7 +110,7 @@ No build step, no dependencies, no package manager. HTML, CSS, vanilla JS, JSON 
 Markdown.
 
 ```bash
-git clone https://github.com/YOUR-USER/library-of-alexandria.git
+git clone https://github.com/sobanan-breakthrough/library-of-alexandria.git
 cd library-of-alexandria
 python3 -m http.server 8000
 ```

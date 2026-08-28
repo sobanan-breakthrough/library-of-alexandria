@@ -4,7 +4,7 @@
 (function () {
   'use strict';
 
-  var REPO = 'https://github.com/breakthrough-se/library-of-alexandria';
+  var REPO = 'https://github.com/sobanan-breakthrough/library-of-alexandria';
 
   var main = document.getElementById('main');
   var U, D;   // set once UI and Data have loaded
