@@ -1,0 +1,365 @@
+{
+ "intro": "This page works offline once the site has loaded. Numbers marked UK are for the United Kingdom; use Find A Helpline for any other country.",
+ "universal": "If someone's life is in danger right now, call your local emergency number. In the UK and EU that is 112 or 999. In the US and Canada, 911.",
+ "situations": [
+  {
+   "id": "suicidal",
+   "title": "I am thinking about ending my life",
+   "urgent": true,
+   "modules": [
+    "mind/mental-health-and-getting-help"
+   ],
+   "now": [
+    "You do not have to be certain, articulate, or 'bad enough' to call.",
+    "Tell one person — out loud or by text. Any person.",
+    "Put distance between yourself and the means, even a small distance.",
+    "Call a crisis line and let them talk with you. That is what it is for."
+   ],
+   "contacts": [
+    {
+     "name": "Samaritans (UK & Ireland)",
+     "detail": "116 123 — free, 24 hours, any reason"
+    },
+    {
+     "name": "Shout (UK)",
+     "detail": "Text SHOUT to 85258 — free, 24 hours, text-based"
+    },
+    {
+     "name": "988 Suicide & Crisis Lifeline (US)",
+     "detail": "Call or text 988"
+    },
+    {
+     "name": "Find A Helpline",
+     "detail": "findahelpline.com — verified lines in almost every country"
+    }
+   ]
+  },
+  {
+   "id": "someone-at-risk",
+   "title": "Someone else is at risk of suicide",
+   "urgent": true,
+   "modules": [
+    "mind/mental-health-and-getting-help"
+   ],
+   "now": [
+    "Ask directly: 'Are you thinking about killing yourself?' This does not plant the idea. It is protective.",
+    "Listen without rushing to fix it. Do not promise secrecy about safety.",
+    "Stay with them, or make sure someone does.",
+    "Offer to sit with them while they call a crisis line or emergency services.",
+    "Reduce access to means if you safely can.",
+    "Do not hold this alone — involve services."
+   ],
+   "contacts": [
+    {
+     "name": "Samaritans (UK & Ireland)",
+     "detail": "116 123 — you can call about someone else"
+    },
+    {
+     "name": "Emergency services",
+     "detail": "999 / 112 / 911 if there is immediate danger"
+    },
+    {
+     "name": "Find A Helpline",
+     "detail": "findahelpline.com"
+    }
+   ]
+  },
+  {
+   "id": "medical",
+   "title": "Medical emergency",
+   "urgent": true,
+   "modules": [
+    "body/first-aid-and-emergencies"
+   ],
+   "now": [
+    "Call the emergency number. Say the location first, then what happened, then how many people.",
+    "Not breathing normally? Start chest compressions — hard and fast, centre of the chest, 100–120 a minute. Send someone for a defibrillator.",
+    "Severe bleeding? Firm direct pressure, hard, and keep it there. Add dressings on top, do not remove them.",
+    "Suspected stroke (Face, Arm, Speech)? Call immediately — treatment is strictly time-limited.",
+    "Anaphylaxis? Adrenaline into the outer thigh now, call an ambulance, lie flat with legs raised.",
+    "Unconscious but breathing? Recovery position, on their side, and stay."
+   ],
+   "contacts": [
+    {
+     "name": "Emergency",
+     "detail": "999 / 112 / 911"
+    },
+    {
+     "name": "NHS 111 (UK)",
+     "detail": "111 — urgent but not life-threatening"
+    },
+    {
+     "name": "Poisons",
+     "detail": "Call the emergency number and say what was taken, how much, and when"
+    }
+   ]
+  },
+  {
+   "id": "domestic-abuse",
+   "title": "I am being hurt, threatened or controlled at home",
+   "urgent": true,
+   "modules": [
+    "people/boundaries-and-consent",
+    "people/love-and-partnership"
+   ],
+   "now": [
+    "If you are in immediate danger, call the emergency number. In the UK, if you cannot speak, dial 999 then press 55 on a mobile.",
+    "Leaving is the most dangerous time. Plan it with a specialist service rather than alone.",
+    "Coercive control — monitoring, isolating, controlling money — is abuse and is a criminal offence in several jurisdictions.",
+    "Be careful with devices: changing a password can alert someone monitoring you. Get tech safety advice first.",
+    "Keep a dated record somewhere the other person cannot access."
+   ],
+   "contacts": [
+    {
+     "name": "National Domestic Abuse Helpline (UK)",
+     "detail": "0808 2000 247 — free, 24 hours, run by Refuge"
+    },
+    {
+     "name": "Men's Advice Line (UK)",
+     "detail": "0808 8010 327"
+    },
+    {
+     "name": "Galop (UK, LGBT+)",
+     "detail": "0800 999 5428"
+    },
+    {
+     "name": "Refuge tech safety",
+     "detail": "refugetechsafety.org — before you change any password"
+    }
+   ]
+  },
+  {
+   "id": "sexual-violence",
+   "title": "I have been raped or sexually assaulted",
+   "urgent": true,
+   "modules": [
+    "people/boundaries-and-consent"
+   ],
+   "now": [
+    "What happened was not your fault, whatever you were wearing, drinking, or had agreed to before.",
+    "You do not have to decide whether to report in order to get support or medical care.",
+    "Specialist centres can store forensic evidence while you decide.",
+    "If you can, avoid washing or changing clothes before being seen — but this is not a rule, and support is available either way.",
+    "Consider emergency contraception and testing — a sexual assault referral centre or clinic can arrange both."
+   ],
+   "contacts": [
+    {
+     "name": "Rape Crisis (England & Wales)",
+     "detail": "0808 500 2222 — free, 24 hours"
+    },
+    {
+     "name": "Sexual Assault Referral Centres (UK)",
+     "detail": "Search 'SARC' plus your area, or ask NHS 111"
+    },
+    {
+     "name": "Find A Helpline",
+     "detail": "findahelpline.com"
+    }
+   ]
+  },
+  {
+   "id": "homeless",
+   "title": "I have nowhere to sleep tonight",
+   "urgent": true,
+   "modules": [
+    "home/housing-and-renting",
+    "passages/moving-out"
+   ],
+   "now": [
+    "Contact your local council's housing team today — they have legal duties to prevent homelessness, and early contact keeps options open that later contact closes.",
+    "Do not leave accommodation voluntarily before taking advice; leaving can remove your right to help.",
+    "If you are being evicted without a court order, that is illegal eviction and a criminal offence.",
+    "Ask specifically about emergency accommodation, and about priority need."
+   ],
+   "contacts": [
+    {
+     "name": "Shelter (England)",
+     "detail": "0808 800 4444 — free housing advice"
+    },
+    {
+     "name": "StreetLink (England & Wales)",
+     "detail": "streetlink.org.uk — connects a rough sleeper to local services"
+    },
+    {
+     "name": "Citizens Advice",
+     "detail": "citizensadvice.org.uk — free, in person and by phone"
+    }
+   ]
+  },
+  {
+   "id": "no-money-food",
+   "title": "I have no money for food or energy",
+   "urgent": true,
+   "modules": [
+    "money/debt-and-credit",
+    "money/budgeting-and-cashflow"
+   ],
+   "now": [
+    "Ask for a food bank referral — Citizens Advice, your GP, a school, or the council can refer you.",
+    "Contact your energy supplier and say the words 'I cannot afford to top up'. Suppliers have hardship funds and emergency credit.",
+    "Ask the council about a local welfare assistance or hardship fund.",
+    "Run a benefits calculator — unclaimed entitlements are common.",
+    "Do not use high-cost credit to cover food. Call a free debt charity first."
+   ],
+   "contacts": [
+    {
+     "name": "Trussell Trust (UK)",
+     "detail": "trussell.org.uk — find a food bank and how referral works"
+    },
+    {
+     "name": "Citizens Advice",
+     "detail": "citizensadvice.org.uk — referrals, grants and benefit checks"
+    },
+    {
+     "name": "StepChange",
+     "detail": "stepchange.org — free debt advice"
+    }
+   ]
+  },
+  {
+   "id": "scammed",
+   "title": "I have been scammed or my account is compromised",
+   "urgent": false,
+   "modules": [
+    "money/scams-and-consumer-rights",
+    "civic/digital-safety-and-privacy"
+   ],
+   "now": [
+    "Call your bank now, on the number on the back of your card. Speed decides recovery.",
+    "Freeze the card in your banking app.",
+    "Change your email password first, then banking, then anything sharing that password.",
+    "Turn on app-based two-factor authentication and save recovery codes offline.",
+    "If you gave remote access to your computer, disconnect it and change passwords from a different device.",
+    "Report it — banks often reimburse authorised push payment fraud, and reporting builds enforcement cases."
+   ],
+   "contacts": [
+    {
+     "name": "Action Fraud (UK)",
+     "detail": "0300 123 2040 — actionfraud.police.uk"
+    },
+    {
+     "name": "FTC (US)",
+     "detail": "reportfraud.ftc.gov"
+    },
+    {
+     "name": "Your bank",
+     "detail": "Use the number printed on your card, never one from a message"
+    }
+   ]
+  },
+  {
+   "id": "arrested",
+   "title": "I have been arrested",
+   "urgent": true,
+   "modules": [
+    "civic/rights-and-the-law"
+   ],
+   "now": [
+    "Ask for the free duty solicitor. Always. It costs you nothing and you should never be interviewed without one.",
+    "You do not have to answer questions before you have spoken to a solicitor.",
+    "You are entitled to have someone told where you are, and to an interpreter if you need one.",
+    "If you are under 18 or vulnerable, an appropriate adult must be present.",
+    "Ask for the custody record and the codes of practice."
+   ],
+   "contacts": [
+    {
+     "name": "Duty solicitor (UK)",
+     "detail": "Ask the custody officer — free and independent, at any time"
+    },
+    {
+     "name": "Liberty (UK)",
+     "detail": "libertyhumanrights.org — know your rights on police powers"
+    }
+   ]
+  },
+  {
+   "id": "work-crisis",
+   "title": "I have been sacked, suspended or my pay has stopped",
+   "urgent": false,
+   "modules": [
+    "work/workplace-rights"
+   ],
+   "now": [
+    "Do not resign in anger — resigning usually removes your strongest claims.",
+    "Write down what happened, with dates and names, today.",
+    "Note the deadline: employment tribunal claims are generally three months less one day, and conciliation must be contacted first.",
+    "Ask for the reason in writing.",
+    "Keep copies of contracts, payslips, rotas and messages — on your own device, not the employer's."
+   ],
+   "contacts": [
+    {
+     "name": "Acas (UK)",
+     "detail": "0300 123 1100 — free, impartial, and the required first step for tribunal claims"
+    },
+    {
+     "name": "Your union",
+     "detail": "If you are a member, call them before you do anything else"
+    },
+    {
+     "name": "Citizens Advice",
+     "detail": "citizensadvice.org.uk/work"
+    }
+   ]
+  },
+  {
+   "id": "bereaved",
+   "title": "Someone has died",
+   "urgent": false,
+   "modules": [
+    "meaning/grief-and-loss",
+    "passages/ageing-and-the-end"
+   ],
+   "now": [
+    "There is no rush on anything except registering the death (usually within five days in the UK) and any faith requirements.",
+    "Ask one person to be the one who makes phone calls. It does not have to be you.",
+    "Eat, drink, sleep and take your medication. That is enough for today.",
+    "Postpone big decisions — moving, resigning, giving things away — for a few months if you can.",
+    "Bereavement services will support you before, during and long after the funeral."
+   ],
+   "contacts": [
+    {
+     "name": "Cruse Bereavement Support (UK)",
+     "detail": "0808 808 1677"
+    },
+    {
+     "name": "Sands (UK)",
+     "detail": "0808 164 3332 — pregnancy and baby loss"
+    },
+    {
+     "name": "Winston's Wish (UK)",
+     "detail": "08088 020 021 — bereaved children"
+    },
+    {
+     "name": "GOV.UK — what to do when someone dies",
+     "detail": "gov.uk/after-a-death"
+    }
+   ]
+  },
+  {
+   "id": "lost-outdoors",
+   "title": "I am lost or in trouble outdoors",
+   "urgent": true,
+   "modules": [
+    "earth/wilderness-basics",
+    "earth/weather-and-navigation"
+   ],
+   "now": [
+    "STOP: Stop, Think, Observe, Plan. Sit down. Most bad outcomes come from moving while disoriented and tired.",
+    "Get out of the wind and off the ground. Put on every layer you have before you get cold, not after.",
+    "Signal: six whistle blasts, pause, repeat. Torch flashes at night. Bright fabric spread out.",
+    "Stay where you can be seen. Movement makes you hard to find.",
+    "Watch for confusion in yourself or others — that is the hypothermia danger sign, not shivering."
+   ],
+   "contacts": [
+    {
+     "name": "UK",
+     "detail": "999 or 112 — ask for police, then mountain rescue; coastguard at the coast"
+    },
+    {
+     "name": "Emergency SMS (UK)",
+     "detail": "Register in advance by texting 'register' to 999 — works with weak signal"
+    }
+   ]
+  }
+ ]
+}

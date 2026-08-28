@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Library of Alexandria">
+  <rect width="512" height="512" rx="96" fill="#0e1011"/>
+  <g stroke="#e0b062" stroke-width="30" stroke-linecap="round" fill="none">
+    <path d="M104 400h304"/>
+    <path d="M256 112v288"/>
+    <path d="M144 176h224"/>
+    <path d="M124 288h264"/>
+  </g>
+</svg>

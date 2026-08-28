@@ -1,0 +1,19 @@
+{
+  "name": "Library of Alexandria",
+  "short_name": "Alexandria",
+  "description": "Everything a person needs to thrive, in one open library.",
+  "start_url": ".",
+  "scope": ".",
+  "display": "standalone",
+  "background_color": "#0e1011",
+  "theme_color": "#0e1011",
+  "categories": ["education", "reference", "productivity"],
+  "icons": [
+    {
+      "src": "assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,1489 @@
+{
+ "resources": [
+  {
+   "title": "NHS — Live Well",
+   "by": "NHS",
+   "kind": "site",
+   "cost": "free",
+   "hall": "body",
+   "url": "https://www.nhs.uk/live-well/",
+   "note": "Clinically reviewed, plain language, covers sleep, food, exercise and mental health."
+  },
+  {
+   "title": "Sleep Foundation",
+   "by": "Sleep Foundation",
+   "kind": "site",
+   "cost": "free",
+   "hall": "body",
+   "url": "https://www.sleepfoundation.org/",
+   "note": "Deeper explainers on sleep science and disorders."
+  },
+  {
+   "title": "Why We Sleep",
+   "by": "Matthew Walker",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "body",
+   "url": null,
+   "note": "Readable introduction; some specific claims have been contested, so treat as a starting point."
+  },
+  {
+   "title": "The Nutrition Source",
+   "by": "Harvard T.H. Chan",
+   "kind": "site",
+   "cost": "free",
+   "hall": "body",
+   "url": "https://nutritionsource.hsph.harvard.edu/",
+   "note": "Evidence summaries without the hype."
+  },
+  {
+   "title": "Budget Bytes",
+   "by": "Beth Moncel",
+   "kind": "site",
+   "cost": "free",
+   "hall": "body",
+   "url": "https://www.budgetbytes.com/",
+   "note": "Costed, tested, genuinely cheap recipes."
+  },
+  {
+   "title": "WHO — Physical activity",
+   "by": "World Health Organization",
+   "kind": "site",
+   "cost": "free",
+   "hall": "body",
+   "url": "https://www.who.int/news-room/fact-sheets/detail/physical-activity",
+   "note": "The global guideline and the evidence behind it."
+  },
+  {
+   "title": "The Fitness Wiki",
+   "by": "r/Fitness",
+   "kind": "site",
+   "cost": "free",
+   "hall": "body",
+   "url": "https://thefitness.wiki/",
+   "note": "Free, sane beginner strength programmes with no upsell."
+  },
+  {
+   "title": "British Red Cross — First aid",
+   "by": "British Red Cross",
+   "kind": "site",
+   "cost": "free",
+   "hall": "body",
+   "url": "https://www.redcross.org.uk/first-aid",
+   "note": "Free step-by-step guides; book the in-person course too."
+  },
+  {
+   "title": "Resuscitation Council UK",
+   "by": "Resuscitation Council UK",
+   "kind": "site",
+   "cost": "free",
+   "hall": "body",
+   "url": "https://www.resus.org.uk/",
+   "note": "The underlying clinical guidelines for CPR and resuscitation."
+  },
+  {
+   "title": "Choosing Wisely",
+   "by": "Choosing Wisely",
+   "kind": "site",
+   "cost": "free",
+   "hall": "body",
+   "url": "https://www.choosingwisely.org/",
+   "note": "Questions to ask before accepting a test or treatment."
+  },
+  {
+   "title": "Make It Stick",
+   "by": "Brown, Roediger & McDaniel",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "mind",
+   "url": null,
+   "note": "The readable summary of the learning-science research base."
+  },
+  {
+   "title": "The Learning Scientists",
+   "by": "The Learning Scientists",
+   "kind": "site",
+   "cost": "free",
+   "hall": "mind",
+   "url": "https://www.learningscientists.org/",
+   "note": "Free posters and explainers on the six evidence-based study strategies."
+  },
+  {
+   "title": "Khan Academy",
+   "by": "Khan Academy",
+   "kind": "course",
+   "cost": "free",
+   "hall": "mind",
+   "url": "https://www.khanacademy.org/",
+   "note": "Structured practice with built-in retrieval, from arithmetic upward."
+  },
+  {
+   "title": "Thinking, Fast and Slow",
+   "by": "Daniel Kahneman",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "mind",
+   "url": null,
+   "note": "The canonical account of judgement under uncertainty."
+  },
+  {
+   "title": "Superforecasting",
+   "by": "Tetlock & Gardner",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "mind",
+   "url": null,
+   "note": "How calibrated prediction is actually done, and how to practise it."
+  },
+  {
+   "title": "Stanford Encyclopedia of Philosophy",
+   "by": "Stanford University",
+   "kind": "site",
+   "cost": "free",
+   "hall": "mind",
+   "url": "https://plato.stanford.edu/",
+   "note": "Free and rigorous on logic, epistemology, ethics and argument."
+  },
+  {
+   "title": "Your Logical Fallacy Is",
+   "by": "Jesse Richardson et al.",
+   "kind": "tool",
+   "cost": "free",
+   "hall": "mind",
+   "url": "https://yourlogicalfallacyis.com/",
+   "note": "Free printable reference for naming fallacies precisely."
+  },
+  {
+   "title": "Deep Work",
+   "by": "Cal Newport",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "mind",
+   "url": null,
+   "note": "The case for, and practice of, undistracted work."
+  },
+  {
+   "title": "Stolen Focus",
+   "by": "Johann Hari",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "mind",
+   "url": null,
+   "note": "The environmental and systemic side of attention loss."
+  },
+  {
+   "title": "Center for Humane Technology",
+   "by": "CHT",
+   "kind": "site",
+   "cost": "free",
+   "hall": "mind",
+   "url": "https://www.humanetech.com/",
+   "note": "How attention is engineered, from people who built it."
+  },
+  {
+   "title": "Permission to Feel",
+   "by": "Marc Brackett",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "mind",
+   "url": null,
+   "note": "Emotional literacy, from the researcher behind the schools programme."
+  },
+  {
+   "title": "Mind",
+   "by": "Mind",
+   "kind": "service",
+   "cost": "free",
+   "hall": "mind",
+   "url": "https://www.mind.org.uk/",
+   "note": "Plain-language information on every condition, treatment and right (UK)."
+  },
+  {
+   "title": "Samaritans",
+   "by": "Samaritans",
+   "kind": "service",
+   "cost": "free",
+   "hall": "mind",
+   "url": "https://www.samaritans.org/",
+   "note": "116 123, free, 24 hours — and guidance on supporting someone else."
+  },
+  {
+   "title": "Find A Helpline",
+   "by": "ThroughLine",
+   "kind": "service",
+   "cost": "free",
+   "hall": "mind",
+   "url": "https://findahelpline.com/",
+   "note": "Verified crisis lines in almost every country."
+  },
+  {
+   "title": "MoneyHelper",
+   "by": "MaPS",
+   "kind": "service",
+   "cost": "free",
+   "hall": "money",
+   "url": "https://www.moneyhelper.org.uk/",
+   "note": "Free, impartial, government-backed money guidance and a budget planner (UK)."
+  },
+  {
+   "title": "Citizens Advice",
+   "by": "Citizens Advice",
+   "kind": "service",
+   "cost": "free",
+   "hall": "money",
+   "url": "https://www.citizensadvice.org.uk/",
+   "note": "Free advice on debt, benefits, consumer rights, housing and work."
+  },
+  {
+   "title": "StepChange",
+   "by": "StepChange",
+   "kind": "service",
+   "cost": "free",
+   "hall": "money",
+   "url": "https://www.stepchange.org/",
+   "note": "Free debt advice with no product to sell you."
+  },
+  {
+   "title": "National Debtline",
+   "by": "Money Advice Trust",
+   "kind": "service",
+   "cost": "free",
+   "hall": "money",
+   "url": "https://nationaldebtline.org/",
+   "note": "Free debt advice and template creditor letters."
+  },
+  {
+   "title": "LITRG",
+   "by": "Low Incomes Tax Reform Group",
+   "kind": "site",
+   "cost": "free",
+   "hall": "money",
+   "url": "https://www.litrg.org.uk/",
+   "note": "Unusually clear tax guidance written for people on low incomes."
+  },
+  {
+   "title": "GOV.UK — Tax",
+   "by": "GOV.UK",
+   "kind": "site",
+   "cost": "free",
+   "hall": "money",
+   "url": "https://www.gov.uk/browse/tax",
+   "note": "Official, free, includes tax code checkers and refund routes."
+  },
+  {
+   "title": "The Psychology of Money",
+   "by": "Morgan Housel",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "money",
+   "url": null,
+   "note": "Behaviour, which is the part that actually decides financial outcomes."
+  },
+  {
+   "title": "A Random Walk Down Wall Street",
+   "by": "Burton Malkiel",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "money",
+   "url": null,
+   "note": "The classic case for low-cost index investing."
+  },
+  {
+   "title": "Bogleheads wiki",
+   "by": "Bogleheads",
+   "kind": "site",
+   "cost": "free",
+   "hall": "money",
+   "url": "https://www.bogleheads.org/wiki/Main_Page",
+   "note": "Detailed, free, low-cost investing reference."
+  },
+  {
+   "title": "Which? Consumer Rights",
+   "by": "Which?",
+   "kind": "site",
+   "cost": "free",
+   "hall": "money",
+   "url": "https://www.which.co.uk/consumer-rights",
+   "note": "Current scam alerts and rights guidance."
+  },
+  {
+   "title": "Take Five",
+   "by": "UK Finance",
+   "kind": "site",
+   "cost": "free",
+   "hall": "money",
+   "url": "https://www.takefive-stopfraud.org.uk/",
+   "note": "The national anti-fraud campaign's plain rules."
+  },
+  {
+   "title": "Consumer Financial Protection Bureau",
+   "by": "CFPB",
+   "kind": "site",
+   "cost": "free",
+   "hall": "money",
+   "url": "https://www.consumerfinance.gov/consumer-tools/",
+   "note": "US equivalent: plain-language tools on debt, credit and mortgages."
+  },
+  {
+   "title": "Acas",
+   "by": "Acas",
+   "kind": "service",
+   "cost": "free",
+   "hall": "work",
+   "url": "https://www.acas.org.uk/",
+   "note": "Free, impartial and authoritative on employment rights; required first step for UK tribunal claims."
+  },
+  {
+   "title": "GOV.UK — Working",
+   "by": "GOV.UK",
+   "kind": "site",
+   "cost": "free",
+   "hall": "work",
+   "url": "https://www.gov.uk/browse/working",
+   "note": "The statutory position on pay, hours, leave and dismissal."
+  },
+  {
+   "title": "National Careers Service",
+   "by": "NCS",
+   "kind": "service",
+   "cost": "free",
+   "hall": "work",
+   "url": "https://nationalcareers.service.gov.uk/",
+   "note": "Free careers advice, skills assessment and job profiles (UK)."
+  },
+  {
+   "title": "Ask a Manager",
+   "by": "Alison Green",
+   "kind": "site",
+   "cost": "free",
+   "hall": "work",
+   "url": "https://www.askamanager.org/",
+   "note": "A free archive of how hiring and workplaces actually behave."
+  },
+  {
+   "title": "What Color Is Your Parachute?",
+   "by": "Richard Bolles",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "work",
+   "url": null,
+   "note": "The classic on targeted job searching rather than mass applying."
+  },
+  {
+   "title": "Getting to Yes",
+   "by": "Fisher & Ury",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "work",
+   "url": null,
+   "note": "The foundational text on interest-based negotiation."
+  },
+  {
+   "title": "Never Split the Difference",
+   "by": "Chris Voss",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "work",
+   "url": null,
+   "note": "Tactical and useful; best applied with judgement."
+  },
+  {
+   "title": "freeCodeCamp",
+   "by": "freeCodeCamp",
+   "kind": "course",
+   "cost": "free",
+   "hall": "work",
+   "url": "https://www.freecodecamp.org/",
+   "note": "Free, project-based technical curriculum with a real community."
+  },
+  {
+   "title": "The Odin Project",
+   "by": "The Odin Project",
+   "kind": "course",
+   "cost": "free",
+   "hall": "work",
+   "url": "https://www.theodinproject.com/",
+   "note": "Free full-stack curriculum built around building things."
+  },
+  {
+   "title": "MIT OpenCourseWare",
+   "by": "MIT",
+   "kind": "course",
+   "cost": "free",
+   "hall": "work",
+   "url": "https://ocw.mit.edu/",
+   "note": "Full university course materials across almost every subject, free."
+  },
+  {
+   "title": "OpenLearn",
+   "by": "The Open University",
+   "kind": "course",
+   "cost": "free",
+   "hall": "work",
+   "url": "https://www.open.edu/openlearn/",
+   "note": "Free short courses with statements of participation."
+  },
+  {
+   "title": "Federation of Small Businesses",
+   "by": "FSB",
+   "kind": "service",
+   "cost": "paid",
+   "hall": "work",
+   "url": "https://www.fsb.org.uk/",
+   "note": "Templates, a legal helpline and advice for the self-employed."
+  },
+  {
+   "title": "GOV.UK — Set up as self-employed",
+   "by": "GOV.UK",
+   "kind": "site",
+   "cost": "free",
+   "hall": "work",
+   "url": "https://www.gov.uk/set-up-self-employed",
+   "note": "Registration, tax obligations and record-keeping requirements."
+  },
+  {
+   "title": "You're Not Listening",
+   "by": "Kate Murphy",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "people",
+   "url": null,
+   "note": "Well-reported and immediately usable on the mechanics of listening."
+  },
+  {
+   "title": "Nonviolent Communication",
+   "by": "Marshall Rosenberg",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "people",
+   "url": null,
+   "note": "A clear structure for saying hard things without attacking."
+  },
+  {
+   "title": "Difficult Conversations",
+   "by": "Stone, Patton & Heen",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "people",
+   "url": null,
+   "note": "From the Harvard Negotiation Project; the best single book on conflict."
+  },
+  {
+   "title": "The Seven Principles for Making Marriage Work",
+   "by": "John Gottman",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "people",
+   "url": null,
+   "note": "The research base on the four corrosive moves, plus the exercises."
+  },
+  {
+   "title": "Hold Me Tight",
+   "by": "Sue Johnson",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "people",
+   "url": null,
+   "note": "Attachment-based, practical, and widely used clinically."
+  },
+  {
+   "title": "Come As You Are",
+   "by": "Emily Nagoski",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "people",
+   "url": null,
+   "note": "Evidence-based on desire, and unusually reassuring."
+  },
+  {
+   "title": "Set Boundaries, Find Peace",
+   "by": "Nedra Glover Tawwab",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "people",
+   "url": null,
+   "note": "Practical scripts for saying and hearing no."
+  },
+  {
+   "title": "Why Does He Do That?",
+   "by": "Lundy Bancroft",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "people",
+   "url": null,
+   "note": "On controlling behaviour; hard, clarifying, widely recommended by services."
+  },
+  {
+   "title": "Adult Children of Emotionally Immature Parents",
+   "by": "Lindsay Gibson",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "people",
+   "url": null,
+   "note": "The most useful single book many people find on family patterns."
+  },
+  {
+   "title": "Big Friendship",
+   "by": "Sow & Friedman",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "people",
+   "url": null,
+   "note": "Maintenance and repair of adult friendship."
+  },
+  {
+   "title": "Bowling Alone",
+   "by": "Robert Putnam",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "people",
+   "url": null,
+   "note": "The structural story of vanishing community."
+  },
+  {
+   "title": "Rape Crisis England & Wales",
+   "by": "Rape Crisis",
+   "kind": "service",
+   "cost": "free",
+   "hall": "people",
+   "url": "https://rapecrisis.org.uk/",
+   "note": "0808 500 2222 — support on consent and after assault."
+  },
+  {
+   "title": "National Domestic Abuse Helpline",
+   "by": "Refuge",
+   "kind": "service",
+   "cost": "free",
+   "hall": "people",
+   "url": "https://www.nationaldahelpline.org.uk/",
+   "note": "0808 2000 247, free, 24 hours."
+  },
+  {
+   "title": "Family Lives",
+   "by": "Family Lives",
+   "kind": "service",
+   "cost": "free",
+   "hall": "people",
+   "url": "https://www.familylives.org.uk/",
+   "note": "Free helpline on family relationships (UK)."
+  },
+  {
+   "title": "Salt, Fat, Acid, Heat",
+   "by": "Samin Nosrat",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "home",
+   "url": null,
+   "note": "The best explanation of why cooking works, rather than a list of recipes."
+  },
+  {
+   "title": "BBC Food — Techniques",
+   "by": "BBC",
+   "kind": "site",
+   "cost": "free",
+   "hall": "home",
+   "url": "https://www.bbc.co.uk/food/techniques",
+   "note": "Free video basics for every fundamental cooking method."
+  },
+  {
+   "title": "Food Standards Agency — Home food safety",
+   "by": "FSA",
+   "kind": "site",
+   "cost": "free",
+   "hall": "home",
+   "url": "https://www.food.gov.uk/safety-hygiene",
+   "note": "The authoritative short rules on chilling, reheating and cross-contamination."
+  },
+  {
+   "title": "Shelter",
+   "by": "Shelter",
+   "kind": "service",
+   "cost": "free",
+   "hall": "home",
+   "url": "https://england.shelter.org.uk/",
+   "note": "0808 800 4444 — the definitive free guidance on any housing situation (England)."
+  },
+  {
+   "title": "GOV.UK — Private renting",
+   "by": "GOV.UK",
+   "kind": "site",
+   "cost": "free",
+   "hall": "home",
+   "url": "https://www.gov.uk/private-renting",
+   "note": "The official statement of tenant and landlord rights and duties."
+  },
+  {
+   "title": "iFixit",
+   "by": "iFixit",
+   "kind": "site",
+   "cost": "free",
+   "hall": "home",
+   "url": "https://www.ifixit.com/",
+   "note": "Free repair guides for appliances and electronics, with a right-to-repair mission."
+  },
+  {
+   "title": "Repair Café",
+   "by": "Repair Café International",
+   "kind": "service",
+   "cost": "free",
+   "hall": "home",
+   "url": "https://www.repaircafe.org/en/",
+   "note": "Free local sessions where volunteers teach you to fix your own things."
+  },
+  {
+   "title": "Gas Safe Register",
+   "by": "Gas Safe",
+   "kind": "tool",
+   "cost": "free",
+   "hall": "home",
+   "url": "https://www.gassaferegister.co.uk/",
+   "note": "Check any gas engineer before they touch anything (UK)."
+  },
+  {
+   "title": "Love Your Clothes",
+   "by": "WRAP",
+   "kind": "site",
+   "cost": "free",
+   "hall": "home",
+   "url": "https://www.loveyourclothes.org.uk/",
+   "note": "Free repair and garment care guides."
+  },
+  {
+   "title": "Smart Works",
+   "by": "Smart Works",
+   "kind": "service",
+   "cost": "free",
+   "hall": "home",
+   "url": "https://smartworks.org.uk/",
+   "note": "Free interview clothing and coaching (UK)."
+  },
+  {
+   "title": "Overdressed",
+   "by": "Elizabeth Cline",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "home",
+   "url": null,
+   "note": "How clothing quality and cost actually changed, and what it costs."
+  },
+  {
+   "title": "Legislation.gov.uk",
+   "by": "The National Archives",
+   "kind": "site",
+   "cost": "free",
+   "hall": "civic",
+   "url": "https://www.legislation.gov.uk/",
+   "note": "The actual statutes, free — usually clearer than commentary about them."
+  },
+  {
+   "title": "Liberty — Know your rights",
+   "by": "Liberty",
+   "kind": "site",
+   "cost": "free",
+   "hall": "civic",
+   "url": "https://www.libertyhumanrights.org.uk/advice_information/",
+   "note": "Police powers, protest and civil liberties."
+  },
+  {
+   "title": "Law Centres Network",
+   "by": "LCN",
+   "kind": "service",
+   "cost": "free",
+   "hall": "civic",
+   "url": "https://www.lawcentres.org.uk/",
+   "note": "Free legal representation and advice routes."
+  },
+  {
+   "title": "Advocate",
+   "by": "Advocate",
+   "kind": "service",
+   "cost": "free",
+   "hall": "civic",
+   "url": "https://weareadvocate.org.uk/",
+   "note": "Free pro bono barrister representation, by application."
+  },
+  {
+   "title": "TheyWorkForYou",
+   "by": "mySociety",
+   "kind": "tool",
+   "cost": "free",
+   "hall": "civic",
+   "url": "https://www.theyworkforyou.com/",
+   "note": "Track what your representatives actually say and vote for."
+  },
+  {
+   "title": "WriteToThem",
+   "by": "mySociety",
+   "kind": "tool",
+   "cost": "free",
+   "hall": "civic",
+   "url": "https://www.writetothem.com/",
+   "note": "Contact any of your elected representatives in a couple of minutes."
+  },
+  {
+   "title": "WhatDoTheyKnow",
+   "by": "mySociety",
+   "kind": "tool",
+   "cost": "free",
+   "hall": "civic",
+   "url": "https://www.whatdotheyknow.com/",
+   "note": "File freedom of information requests publicly, for free."
+  },
+  {
+   "title": "Why Nations Fail",
+   "by": "Acemoglu & Robinson",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "civic",
+   "url": null,
+   "note": "Institutions and incentives at civilisational scale."
+  },
+  {
+   "title": "Rules for Radicals",
+   "by": "Saul Alinsky",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "civic",
+   "url": null,
+   "note": "The foundational text on organising, tactics and power."
+  },
+  {
+   "title": "This Is an Uprising",
+   "by": "Engler & Engler",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "civic",
+   "url": null,
+   "note": "Modern and evidence-based on strategic nonviolent campaigns."
+  },
+  {
+   "title": "Beautiful Trouble",
+   "by": "Beautiful Trouble",
+   "kind": "site",
+   "cost": "free",
+   "hall": "civic",
+   "url": "https://beautifultrouble.org/",
+   "note": "A free, practical toolbox of campaign tactics."
+  },
+  {
+   "title": "Full Fact",
+   "by": "Full Fact",
+   "kind": "site",
+   "cost": "free",
+   "hall": "civic",
+   "url": "https://fullfact.org/",
+   "note": "Independent UK fact-checking, with its working shown."
+  },
+  {
+   "title": "Check, Please! / SIFT",
+   "by": "Mike Caulfield",
+   "kind": "course",
+   "cost": "free",
+   "hall": "civic",
+   "url": "https://webliteracy.pressbooks.com/",
+   "note": "The best ninety free minutes available on lateral reading."
+  },
+  {
+   "title": "First Draft",
+   "by": "First Draft",
+   "kind": "site",
+   "cost": "free",
+   "hall": "civic",
+   "url": "https://firstdraftnews.org/",
+   "note": "Verification techniques used in newsrooms."
+  },
+  {
+   "title": "Surveillance Self-Defense",
+   "by": "EFF",
+   "kind": "site",
+   "cost": "free",
+   "hall": "civic",
+   "url": "https://ssd.eff.org/",
+   "note": "Free, excellent, organised by threat model."
+  },
+  {
+   "title": "NCSC — Individuals & families",
+   "by": "NCSC",
+   "kind": "site",
+   "cost": "free",
+   "hall": "civic",
+   "url": "https://www.ncsc.gov.uk/section/information-for/individuals-families",
+   "note": "The UK government's plain-language security guidance."
+  },
+  {
+   "title": "Have I Been Pwned",
+   "by": "Troy Hunt",
+   "kind": "tool",
+   "cost": "free",
+   "hall": "civic",
+   "url": "https://haveibeenpwned.com/",
+   "note": "Free breach checking for your email addresses."
+  },
+  {
+   "title": "The Art of Statistics",
+   "by": "David Spiegelhalter",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "systems",
+   "url": null,
+   "note": "The best general-audience book on reasoning with data."
+  },
+  {
+   "title": "How to Lie with Statistics",
+   "by": "Darrell Huff",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "systems",
+   "url": null,
+   "note": "Short, old, still devastating."
+  },
+  {
+   "title": "Our World in Data",
+   "by": "Global Change Data Lab",
+   "kind": "site",
+   "cost": "free",
+   "hall": "systems",
+   "url": "https://ourworldindata.org/",
+   "note": "Well-sourced global data with the methodology shown."
+  },
+  {
+   "title": "Khan Academy — Statistics",
+   "by": "Khan Academy",
+   "kind": "course",
+   "cost": "free",
+   "hall": "systems",
+   "url": "https://www.khanacademy.org/math/statistics-probability",
+   "note": "Free, from zero, with practice built in."
+  },
+  {
+   "title": "Code",
+   "by": "Charles Petzold",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "systems",
+   "url": null,
+   "note": "From switches to computers, brilliantly, with no prerequisites."
+  },
+  {
+   "title": "CS50",
+   "by": "Harvard University",
+   "kind": "course",
+   "cost": "free",
+   "hall": "systems",
+   "url": "https://cs50.harvard.edu/x/",
+   "note": "The best free introduction to computer science that exists."
+  },
+  {
+   "title": "The Missing Semester",
+   "by": "MIT",
+   "kind": "course",
+   "cost": "free",
+   "hall": "systems",
+   "url": "https://missing.csail.mit.edu/",
+   "note": "The terminal, version control and tooling nobody teaches."
+  },
+  {
+   "title": "How DNS Works",
+   "by": "DNSimple",
+   "kind": "site",
+   "cost": "free",
+   "hall": "systems",
+   "url": "https://howdns.works/",
+   "note": "A genuinely charming free explainer of name resolution."
+  },
+  {
+   "title": "Elements of AI",
+   "by": "University of Helsinki",
+   "kind": "course",
+   "cost": "free",
+   "hall": "systems",
+   "url": "https://www.elementsofai.com/",
+   "note": "Free and non-technical introduction to what AI is and is not."
+  },
+  {
+   "title": "Weapons of Math Destruction",
+   "by": "Cathy O'Neil",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "systems",
+   "url": null,
+   "note": "On automated decisions and the people they harm."
+  },
+  {
+   "title": "Bad Science",
+   "by": "Ben Goldacre",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "systems",
+   "url": null,
+   "note": "How evidence gets distorted, entertainingly and rigorously."
+  },
+  {
+   "title": "Cochrane Library",
+   "by": "Cochrane",
+   "kind": "site",
+   "cost": "free",
+   "hall": "systems",
+   "url": "https://www.cochranelibrary.com/",
+   "note": "Systematic reviews with plain-language summaries."
+  },
+  {
+   "title": "Understanding Health Research",
+   "by": "University of Glasgow",
+   "kind": "tool",
+   "cost": "free",
+   "hall": "systems",
+   "url": "https://www.understandinghealthresearch.org/",
+   "note": "A free tool that walks you through appraising a paper."
+  },
+  {
+   "title": "Retraction Watch",
+   "by": "Center for Scientific Integrity",
+   "kind": "site",
+   "cost": "free",
+   "hall": "systems",
+   "url": "https://retractionwatch.com/",
+   "note": "The error-correction process made visible."
+  },
+  {
+   "title": "Thinking in Systems",
+   "by": "Donella Meadows",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "systems",
+   "url": null,
+   "note": "The definitive accessible introduction to systems thinking."
+  },
+  {
+   "title": "Leverage Points",
+   "by": "Donella Meadows",
+   "kind": "site",
+   "cost": "free",
+   "hall": "systems",
+   "url": "https://donellameadows.org/archives/leverage-points-places-to-intervene-in-a-system/",
+   "note": "The essay, free, and worth an afternoon."
+  },
+  {
+   "title": "The Fifth Discipline",
+   "by": "Peter Senge",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "systems",
+   "url": null,
+   "note": "Systems thinking applied to organisations."
+  },
+  {
+   "title": "The Pragmatic Programmer",
+   "by": "Hunt & Thomas",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "craft",
+   "url": null,
+   "note": "Nominally about software, actually about craft and judgement."
+  },
+  {
+   "title": "Shop Class as Soulcraft",
+   "by": "Matthew Crawford",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "craft",
+   "url": null,
+   "note": "On the value and intelligence of manual competence."
+  },
+  {
+   "title": "Instructables",
+   "by": "Autodesk",
+   "kind": "site",
+   "cost": "free",
+   "hall": "craft",
+   "url": "https://www.instructables.com/",
+   "note": "Free project guides across every kind of making."
+  },
+  {
+   "title": "On Writing Well",
+   "by": "William Zinsser",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "craft",
+   "url": null,
+   "note": "The best single book on non-fiction prose."
+  },
+  {
+   "title": "Politics and the English Language",
+   "by": "George Orwell",
+   "kind": "site",
+   "cost": "free",
+   "hall": "craft",
+   "url": "https://www.orwellfoundation.com/the-orwell-foundation/orwell/essays-and-other-works/politics-and-the-english-language/",
+   "note": "Free, brief, permanently relevant."
+  },
+  {
+   "title": "Plain English Campaign — Free guides",
+   "by": "Plain English Campaign",
+   "kind": "site",
+   "cost": "free",
+   "hall": "craft",
+   "url": "https://www.plainenglish.co.uk/free-guides.html",
+   "note": "Practical rules for official and public writing."
+  },
+  {
+   "title": "Talk Like TED",
+   "by": "Carmine Gallo",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "craft",
+   "url": null,
+   "note": "Patterns drawn from the most-watched talks."
+  },
+  {
+   "title": "Toastmasters",
+   "by": "Toastmasters International",
+   "kind": "service",
+   "cost": "paid",
+   "hall": "craft",
+   "url": "https://www.toastmasters.org/",
+   "note": "Cheap, local, structured speaking practice with real feedback."
+  },
+  {
+   "title": "Presentation Zen",
+   "by": "Garr Reynolds",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "craft",
+   "url": null,
+   "note": "On slides that help rather than hinder."
+  },
+  {
+   "title": "The War of Art",
+   "by": "Steven Pressfield",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "craft",
+   "url": null,
+   "note": "On resistance; brief and bracing."
+  },
+  {
+   "title": "Steal Like an Artist",
+   "by": "Austin Kleon",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "craft",
+   "url": null,
+   "note": "On influence, imitation and getting started."
+  },
+  {
+   "title": "Peak",
+   "by": "Anders Ericsson",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "craft",
+   "url": null,
+   "note": "The actual research on deliberate practice, from its principal researcher."
+  },
+  {
+   "title": "HSE — Health and safety at work",
+   "by": "HSE",
+   "kind": "site",
+   "cost": "free",
+   "hall": "craft",
+   "url": "https://www.hse.gov.uk/",
+   "note": "Authoritative free guidance on noise, dust and workplace risk (UK)."
+  },
+  {
+   "title": "Man's Search for Meaning",
+   "by": "Viktor Frankl",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "meaning",
+   "url": null,
+   "note": "The foundational account of meaning under extremity."
+  },
+  {
+   "title": "Designing Your Life",
+   "by": "Burnett & Evans",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "meaning",
+   "url": null,
+   "note": "The prototype-and-test approach, from Stanford's course."
+  },
+  {
+   "title": "80,000 Hours",
+   "by": "80,000 Hours",
+   "kind": "site",
+   "cost": "free",
+   "hall": "meaning",
+   "url": "https://80000hours.org/",
+   "note": "Free, rigorous career thinking — one framework among several."
+  },
+  {
+   "title": "Justice",
+   "by": "Michael Sandel",
+   "kind": "course",
+   "cost": "free",
+   "hall": "meaning",
+   "url": "https://www.harvard.edu/",
+   "note": "The free Harvard lecture series is the best introduction to moral philosophy available."
+  },
+  {
+   "title": "Practical Ethics",
+   "by": "Peter Singer",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "meaning",
+   "url": null,
+   "note": "A demanding consequentialist case, worth engaging even where you disagree."
+  },
+  {
+   "title": "Four Thousand Weeks",
+   "by": "Oliver Burkeman",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "meaning",
+   "url": null,
+   "note": "The best modern treatment of finitude and time."
+  },
+  {
+   "title": "Being Mortal",
+   "by": "Atul Gawande",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "meaning",
+   "url": null,
+   "note": "On ageing, medicine and what matters at the end."
+  },
+  {
+   "title": "Meditations",
+   "by": "Marcus Aurelius",
+   "kind": "book",
+   "cost": "free",
+   "hall": "meaning",
+   "url": "https://www.gutenberg.org/",
+   "note": "Free at Project Gutenberg; two thousand years old and still the sharpest on mortality."
+  },
+  {
+   "title": "It's OK That You're Not OK",
+   "by": "Megan Devine",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "meaning",
+   "url": null,
+   "note": "The best book on grief written for grievers rather than about them."
+  },
+  {
+   "title": "The Year of Magical Thinking",
+   "by": "Joan Didion",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "meaning",
+   "url": null,
+   "note": "On the strangeness of early grief."
+  },
+  {
+   "title": "Cruse Bereavement Support",
+   "by": "Cruse",
+   "kind": "service",
+   "cost": "free",
+   "hall": "meaning",
+   "url": "https://www.cruse.org.uk/",
+   "note": "0808 808 1677 — free bereavement support and guidance."
+  },
+  {
+   "title": "Rest",
+   "by": "Alex Soojung-Kim Pang",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "meaning",
+   "url": null,
+   "note": "The research on how serious workers actually rest."
+  },
+  {
+   "title": "Burnout",
+   "by": "Emily & Amelia Nagoski",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "meaning",
+   "url": null,
+   "note": "On completing the stress cycle; particularly good on the gendered load."
+  },
+  {
+   "title": "Play",
+   "by": "Stuart Brown",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "meaning",
+   "url": null,
+   "note": "On play as a lifelong biological need."
+  },
+  {
+   "title": "Material World",
+   "by": "Ed Conway",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "earth",
+   "url": null,
+   "note": "The six materials modern civilisation actually runs on."
+  },
+  {
+   "title": "The Story of Stuff",
+   "by": "Story of Stuff Project",
+   "kind": "site",
+   "cost": "free",
+   "hall": "earth",
+   "url": "https://www.storyofstuff.org/",
+   "note": "A free short film that made supply chains legible for millions."
+  },
+  {
+   "title": "Open Supply Hub",
+   "by": "Open Supply Hub",
+   "kind": "tool",
+   "cost": "free",
+   "hall": "earth",
+   "url": "https://opensupplyhub.org/",
+   "note": "Free public data on where things are actually made."
+  },
+  {
+   "title": "IPCC reports",
+   "by": "IPCC",
+   "kind": "site",
+   "cost": "free",
+   "hall": "earth",
+   "url": "https://www.ipcc.ch/",
+   "note": "The authoritative synthesis; the Summary for Policymakers is readable."
+  },
+  {
+   "title": "Sustainable Energy — Without the Hot Air",
+   "by": "David MacKay",
+   "kind": "book",
+   "cost": "free",
+   "hall": "earth",
+   "url": "https://www.withouthotair.com/",
+   "note": "Free online, and the best numerical treatment of what actually adds up."
+  },
+  {
+   "title": "Carbon Brief",
+   "by": "Carbon Brief",
+   "kind": "site",
+   "cost": "free",
+   "hall": "earth",
+   "url": "https://www.carbonbrief.org/",
+   "note": "Free, careful climate science and policy explainers."
+  },
+  {
+   "title": "RHS — Grow your own",
+   "by": "Royal Horticultural Society",
+   "kind": "site",
+   "cost": "free",
+   "hall": "earth",
+   "url": "https://www.rhs.org.uk/vegetables",
+   "note": "Free, reliable, region-specific growing advice."
+  },
+  {
+   "title": "Garden Organic",
+   "by": "Garden Organic",
+   "kind": "site",
+   "cost": "free",
+   "hall": "earth",
+   "url": "https://www.gardenorganic.org.uk/",
+   "note": "Organic growing methods and free guides."
+  },
+  {
+   "title": "Social Farms & Gardens",
+   "by": "Social Farms & Gardens",
+   "kind": "service",
+   "cost": "free",
+   "hall": "earth",
+   "url": "https://www.farmgarden.org.uk/",
+   "note": "Find a community growing project near you."
+  },
+  {
+   "title": "Met Office — Learn about weather",
+   "by": "Met Office",
+   "kind": "site",
+   "cost": "free",
+   "hall": "earth",
+   "url": "https://www.metoffice.gov.uk/weather/learn-about",
+   "note": "Free and authoritative, with mountain and marine forecasts."
+  },
+  {
+   "title": "Ordnance Survey — Map reading",
+   "by": "Ordnance Survey",
+   "kind": "site",
+   "cost": "free",
+   "hall": "earth",
+   "url": "https://www.ordnancesurvey.co.uk/newsroom/blog/beginners-guide-map-reading",
+   "note": "Free basics on contours, grid references and bearings."
+  },
+  {
+   "title": "The Natural Navigator",
+   "by": "Tristan Gooley",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "earth",
+   "url": null,
+   "note": "Navigation by sun, stars, wind, plants and water."
+  },
+  {
+   "title": "Mountaineering Scotland — Safety and skills",
+   "by": "Mountaineering Scotland",
+   "kind": "site",
+   "cost": "free",
+   "hall": "earth",
+   "url": "https://www.mountaineering.scot/safety-and-skills",
+   "note": "Free, authoritative hill skills and safety guidance."
+  },
+  {
+   "title": "Leave No Trace",
+   "by": "Leave No Trace",
+   "kind": "site",
+   "cost": "free",
+   "hall": "earth",
+   "url": "https://lnt.org/",
+   "note": "The seven principles, explained."
+  },
+  {
+   "title": "Mountaincraft and Leadership",
+   "by": "Eric Langmuir",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "earth",
+   "url": null,
+   "note": "The standard reference for temperate mountain skills."
+  },
+  {
+   "title": "The Mix",
+   "by": "The Mix",
+   "kind": "service",
+   "cost": "free",
+   "hall": "passages",
+   "url": "https://www.themix.org.uk/",
+   "note": "Free support and information for under-25s on money, housing, work and health."
+  },
+  {
+   "title": "Become",
+   "by": "Become",
+   "kind": "service",
+   "cost": "free",
+   "hall": "passages",
+   "url": "https://becomecharity.org.uk/",
+   "note": "Rights and support for children in care and care leavers."
+  },
+  {
+   "title": "Stand Alone",
+   "by": "Stand Alone",
+   "kind": "service",
+   "cost": "free",
+   "hall": "passages",
+   "url": "https://www.standalone.org.uk/",
+   "note": "Support for people estranged from their families, including students."
+  },
+  {
+   "title": "NHS — Pregnancy and baby",
+   "by": "NHS",
+   "kind": "site",
+   "cost": "free",
+   "hall": "passages",
+   "url": "https://www.nhs.uk/pregnancy/",
+   "note": "Authoritative free guidance including safer sleep and feeding."
+  },
+  {
+   "title": "The Lullaby Trust",
+   "by": "The Lullaby Trust",
+   "kind": "service",
+   "cost": "free",
+   "hall": "passages",
+   "url": "https://www.lullabytrust.org.uk/",
+   "note": "Safer sleep guidance, clearly explained, plus bereavement support."
+  },
+  {
+   "title": "The Gardener and the Carpenter",
+   "by": "Alison Gopnik",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "passages",
+   "url": null,
+   "note": "The evidence on what parenting can and cannot shape."
+  },
+  {
+   "title": "Home-Start",
+   "by": "Home-Start",
+   "kind": "service",
+   "cost": "free",
+   "hall": "passages",
+   "url": "https://www.home-start.org.uk/",
+   "note": "Free practical support for families with young children."
+  },
+  {
+   "title": "PANDAS Foundation",
+   "by": "PANDAS",
+   "kind": "service",
+   "cost": "free",
+   "hall": "passages",
+   "url": "https://pandasfoundation.org.uk/",
+   "note": "Perinatal mental health support for parents and partners."
+  },
+  {
+   "title": "Carers UK",
+   "by": "Carers UK",
+   "kind": "service",
+   "cost": "free",
+   "hall": "passages",
+   "url": "https://www.carersuk.org/",
+   "note": "Rights, benefits, a free helpline and local support for unpaid carers."
+  },
+  {
+   "title": "Carers Trust",
+   "by": "Carers Trust",
+   "kind": "service",
+   "cost": "free",
+   "hall": "passages",
+   "url": "https://carers.org/",
+   "note": "Local carer services, including for young carers."
+  },
+  {
+   "title": "Age UK",
+   "by": "Age UK",
+   "kind": "service",
+   "cost": "free",
+   "hall": "passages",
+   "url": "https://www.ageuk.org.uk/",
+   "note": "Advice on care, benefits, housing and ageing."
+  },
+  {
+   "title": "Compassion in Dying",
+   "by": "Compassion in Dying",
+   "kind": "service",
+   "cost": "free",
+   "hall": "passages",
+   "url": "https://compassionindying.org.uk/",
+   "note": "Free advance decision forms and guidance on your rights."
+  },
+  {
+   "title": "Hospice UK",
+   "by": "Hospice UK",
+   "kind": "service",
+   "cost": "free",
+   "hall": "passages",
+   "url": "https://www.hospiceuk.org/",
+   "note": "End of life care, and free resources for starting the conversation."
+  },
+  {
+   "title": "GOV.UK — Power of attorney",
+   "by": "GOV.UK",
+   "kind": "site",
+   "cost": "free",
+   "hall": "passages",
+   "url": "https://www.gov.uk/power-of-attorney",
+   "note": "Make a lasting power of attorney directly, at lower cost than via a solicitor."
+  },
+  {
+   "title": "With the End in Mind",
+   "by": "Kathryn Mannix",
+   "kind": "book",
+   "cost": "paid",
+   "hall": "passages",
+   "url": null,
+   "note": "What dying is actually like, from a palliative care doctor."
+  }
+ ]
+}

@@ -90,8 +90,14 @@
         while (i < lines.length && !/^:::\s*$/.test(lines[i])) cbuf.push(lines[i++]);
         i++;
         var kind = (call[1] || 'note').toLowerCase();
-        out.push('<aside class="callout ' + kind + '"><b>' +
-          inline(label || kind) + '</b>' + parse(cbuf).html + '</aside>');
+        var inner = parse(cbuf);
+        if (kind === 'details') {
+          out.push('<details class="callout details"><summary>' + inline(label || 'More') +
+            '</summary><div class="details-body">' + inner.html + '</div></details>');
+        } else {
+          out.push('<aside class="callout ' + kind + '"><b>' +
+            inline(label || kind) + '</b>' + inner.html + '</aside>');
+        }
         continue;
       }
 
@@ -134,10 +140,16 @@
       if (li) {
         var ordered = /\d/.test(li[2]);
         var baseIndent = li[1].length;
-        var items = [];
+        // Items are held open until the very end, so a nested list can be
+        // appended *inside* the <li> that owns it.
+        var items = [];   // item HTML, no closing tag yet
+        var closes = [];  // the closing tag each item needs
+        var hasTask = false;
+
         while (i < lines.length) {
           var m = lines[i].match(/^(\s*)([-*+]|\d+[.)])\s+(.*)$/);
           if (!m) break;
+
           if (m[1].length > baseIndent + 1) {
             var nested = [];
             var nOrdered = /\d/.test(m[2]);
@@ -147,21 +159,35 @@
               else break;
             }
             if (items.length) {
-              items[items.length - 1] = items[items.length - 1].replace(/<\/li>$/, '') +
-                (nOrdered ? '<ol>' : '<ul>') + nested.join('') +
-                (nOrdered ? '</ol>' : '</ul>') + '</li>';
+              items[items.length - 1] += (nOrdered ? '<ol>' : '<ul>') + nested.join('') +
+                (nOrdered ? '</ol>' : '</ul>');
             }
             continue;
           }
-          items.push('<li>' + inline(m[3]));
+
+          // task-list syntax: "- [ ] thing" / "- [x] thing"
+          var task = m[3].match(/^\[([ xX])\]\s+(.*)$/);
+          if (task) {
+            hasTask = true;
+            items.push('<li><input type="checkbox"' + (task[1] === ' ' ? '' : ' checked') +
+              '><span>' + inline(task[2]));
+            closes.push('</span></li>');
+          } else {
+            items.push('<li>' + inline(m[3]));
+            closes.push('</li>');
+          }
           i++;
+
+          // lazy continuation: unmarked lines belong to the item above
           while (i < lines.length && !isBlank(lines[i]) && !BLOCK_START.test(lines[i])) {
             items[items.length - 1] += ' ' + inline(lines[i].trim());
             i++;
           }
-          items[items.length - 1] += '</li>';
         }
-        out.push((ordered ? '<ol>' : '<ul>') + items.join('') + (ordered ? '</ol>' : '</ul>'));
+
+        var body = items.map(function (html, n) { return html + closes[n]; }).join('');
+        if (hasTask) out.push('<ul class="tasklist">' + body + '</ul>');
+        else out.push((ordered ? '<ol>' : '<ul>') + body + (ordered ? '</ol>' : '</ul>'));
         continue;
       }
 

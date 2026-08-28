@@ -1,0 +1,431 @@
+{
+ "templates": [
+  {
+   "id": "disrepair-report",
+   "title": "Reporting disrepair to a landlord",
+   "kind": "letter",
+   "hall": "home",
+   "modules": [
+    "home/housing-and-renting"
+   ],
+   "when": "Something the landlord is responsible for is broken. Send this even after a phone call — the written record is what protects you later.",
+   "notes": [
+    "Keep a copy and proof of sending.",
+    "Never withhold rent; it creates arrears and grounds for eviction.",
+    "If there is no adequate response, escalate to your council's environmental health team."
+   ],
+   "body": "Dear [LANDLORD / AGENT NAME],\n\nRe: [FULL PROPERTY ADDRESS]\n\nI am writing to report a repair issue at the above property, which I understand is your responsibility under the tenancy agreement and under statute.\n\nThe problem: [DESCRIBE PLAINLY — e.g. \"The boiler has produced no hot water or heating since 4 March.\"]\nWhen it started: [DATE]\nHow it affects the household: [E.G. \"There are two children in the property and no way to heat it.\"]\nWhat I have already done: [E.G. \"I reported this by phone on 5 March to [NAME].\"]\n\nPlease confirm in writing within 14 days when a contractor will attend. I am available [DAYS / TIMES] and can provide access.\n\nI have attached dated photographs. I am keeping a record of correspondence.\n\nYours sincerely,\n[YOUR NAME] — [PHONE] — [EMAIL]"
+  },
+  {
+   "id": "deposit-dispute",
+   "title": "Disputing a deposit deduction",
+   "kind": "letter",
+   "hall": "home",
+   "modules": [
+    "home/housing-and-renting",
+    "passages/moving-out"
+   ],
+   "when": "A landlord or agent proposes deductions from your deposit that you do not accept.",
+   "notes": [
+    "You have a right to raise a dispute through the deposit protection scheme — free, and decided by an adjudicator.",
+    "Your check-in photographs are the evidence that decides this.",
+    "Fair wear and tear is not damage, and a landlord cannot charge betterment (new for old)."
+   ],
+   "body": "Dear [LANDLORD / AGENT NAME],\n\nRe: Deposit for [FULL PROPERTY ADDRESS] — tenancy ended [DATE]\nDeposit protected with: [SCHEME NAME], reference [NUMBER]\n\nThank you for your proposed deductions of [£AMOUNT], received on [DATE]. I accept [ITEM(S) YOU ACCEPT, OR \"none of these\"] and dispute the following:\n\n1. [ITEM] — [£AMOUNT]. Reason: [E.G. \"The check-in inventory dated 1 April records this mark; see attached photograph.\"]\n2. [ITEM] — [£AMOUNT]. Reason: [E.G. \"This is fair wear and tear over a three-year tenancy, not damage.\"]\n\nPlease provide, for each disputed item: the original invoice or quotation, and evidence of the condition at check-in.\n\nIf we cannot agree within 14 days I will raise a formal dispute with [SCHEME NAME] and ask the adjudicator to decide.\n\nYours sincerely,\n[YOUR NAME]"
+  },
+  {
+   "id": "creditor-hardship",
+   "title": "Asking a creditor for a payment plan or interest freeze",
+   "kind": "letter",
+   "hall": "money",
+   "modules": [
+    "money/debt-and-credit"
+   ],
+   "when": "You cannot afford current payments. Send it early — before default, not after.",
+   "notes": [
+    "Get free advice first (StepChange, National Debtline, Citizens Advice). They will help you build the income and expenditure statement.",
+    "Offer what you can genuinely sustain, not what sounds impressive.",
+    "Creditors routinely agree to freezes and reduced payments. They do not advertise it."
+   ],
+   "body": "Dear [CREDITOR],\n\nAccount number: [NUMBER]\n\nI am writing because my circumstances have changed and I cannot maintain the current payments on this account. I want to keep paying and I am asking for your help to make that possible.\n\nWhat changed: [E.G. \"I was made redundant on 12 May and am now on reduced income.\"]\nMy situation: I have attached a statement of my income and essential expenditure. After priority costs (housing, energy, council tax, food) I have [£AMOUNT] per month available across all non-priority debts.\n\nI am asking you to:\n1. Freeze interest and charges on this account;\n2. Accept reduced payments of [£AMOUNT] per month for [NUMBER] months;\n3. Confirm you will not pass this account to enforcement while we have an arrangement.\n\nI am receiving free debt advice from [ORGANISATION]. Please respond in writing.\n\nYours sincerely,\n[YOUR NAME]"
+  },
+  {
+   "id": "faulty-goods",
+   "title": "Claiming a refund or repair for faulty goods",
+   "kind": "letter",
+   "hall": "money",
+   "modules": [
+    "money/scams-and-consumer-rights"
+   ],
+   "when": "Something you bought is faulty, not as described, or unfit for purpose.",
+   "notes": [
+    "Your claim is against the retailer, not the manufacturer.",
+    "Keep it factual and name the remedy you want plus a deadline.",
+    "If refused, escalate to the relevant ombudsman, or use chargeback through your card provider."
+   ],
+   "body": "Dear [RETAILER],\n\nOrder / receipt number: [NUMBER]\nItem: [DESCRIPTION] — purchased [DATE] for [£AMOUNT]\n\nThe item is faulty. [DESCRIBE THE FAULT PLAINLY AND WHEN IT APPEARED.]\n\nUnder consumer law, goods must be of satisfactory quality, fit for purpose and as described. This item is not, so I am entitled to a remedy.\n\nI am asking for: [A FULL REFUND / A REPLACEMENT / A REPAIR].\n\nPlease respond within 14 days. If I do not receive a satisfactory response I will escalate to [OMBUDSMAN / TRADING STANDARDS] and pursue a chargeback with my card provider.\n\nYours sincerely,\n[YOUR NAME] — [ADDRESS] — [PHONE]"
+  },
+  {
+   "id": "grievance",
+   "title": "Raising a formal grievance at work",
+   "kind": "letter",
+   "hall": "work",
+   "modules": [
+    "work/workplace-rights"
+   ],
+   "when": "Informal resolution has failed and you need to use the employer's formal procedure.",
+   "notes": [
+    "Read your employer's grievance policy and follow it exactly — procedure matters if this later goes further.",
+    "Facts and dates, not adjectives. State the outcome you want.",
+    "Get advice from a union or Acas before sending. Never resign first."
+   ],
+   "body": "Dear [MANAGER / HR],\n\nFormal grievance — [YOUR NAME], [JOB TITLE], [DEPARTMENT]\n\nI am raising a formal grievance under the company's grievance procedure.\n\nWhat happened, in date order:\n- [DATE]: [FACTUAL DESCRIPTION. Who, what, where, who else was present.]\n- [DATE]: [NEXT EVENT.]\n- [DATE]: [WHAT I DID INFORMALLY, AND THE RESPONSE.]\n\nWhy this is a grievance: [E.G. \"This amounts to unlawful deductions from wages\" / \"This is unwanted conduct related to a protected characteristic\" / \"This breaches the working time rest break requirement.\"]\n\nEvidence: [ROTAS, PAYSLIPS, EMAILS, MESSAGES, WITNESS NAMES.]\n\nThe outcome I am seeking: [SPECIFIC AND ACHIEVABLE.]\n\nI would like a grievance meeting and I intend to be accompanied by [UNION REP / COLLEAGUE], as is my right.\n\nYours sincerely,\n[YOUR NAME]"
+  },
+  {
+   "id": "flexible-working",
+   "title": "Requesting flexible working",
+   "kind": "letter",
+   "hall": "work",
+   "modules": [
+    "work/workplace-rights",
+    "passages/caring-for-someone"
+   ],
+   "when": "You want a change to hours, days, times or location — including for caring responsibilities.",
+   "notes": [
+    "In many jurisdictions this is a statutory right to request, with a duty on the employer to consider it properly.",
+    "Lead with how the work still gets done. That is the employer's actual question.",
+    "Suggest a trial period; it makes yes much easier to say."
+   ],
+   "body": "Dear [MANAGER],\n\nFlexible working request — [YOUR NAME], [JOB TITLE]\n\nI would like to request a change to my working arrangements under [the statutory right to request flexible working / company policy].\n\nCurrent arrangement: [E.G. \"Monday to Friday, 9am–5pm, on site.\"]\nRequested arrangement: [E.G. \"Monday to Friday, 8am–4pm, with Wednesdays worked from home.\"]\nPreferred start date: [DATE]\n\nWhy: [E.G. \"I have caring responsibilities for a parent, with a care visit at 5pm.\"] (You are not required to give extensive personal detail.)\n\nHow the work will still be delivered:\n- [COVERAGE FOR MEETINGS / HANDOVER / RESPONSE TIMES.]\n- [HOW COLLEAGUES AND CUSTOMERS ARE UNAFFECTED.]\n- [WHAT I WILL MEASURE SO WE BOTH KNOW IT IS WORKING.]\n\nI am happy to trial this for three months and review it with you.\n\nYours sincerely,\n[YOUR NAME]"
+  },
+  {
+   "id": "pay-rise-script",
+   "title": "Asking for a pay rise",
+   "kind": "script",
+   "hall": "work",
+   "modules": [
+    "work/negotiation"
+   ],
+   "when": "You have evidence, a researched market band, and a meeting booked for the purpose.",
+   "notes": [
+    "Research the band first and enter with a number and a source.",
+    "Say the number, then stop talking. Silence is doing work.",
+    "If the answer is no, get a date and a condition, in writing."
+   ],
+   "body": "OPENING\n\"Thanks for making the time. I'd like to talk about my pay. I want to give you the evidence and a number, and then hear what's possible.\"\n\nEVIDENCE — two or three items, with numbers\n\"Over the last year I [DID X], which [RESULT WITH A NUMBER]. I also took on [Y], which was not in my role when I started. And [Z].\"\n\nTHE NUMBER, WITH A SOURCE\n\"Looking at advertised roles at this scope, and [SURVEY / UNION RATE CARD / COMPARABLE ROLES], the range is [£A]–[£B]. I'm asking for [£B].\"\n\nTHEN STOP. Say nothing. Count to five.\n\nIF THEY SAY IT IS NOT POSSIBLE NOW\n\"I understand there are constraints. What would need to be true for this to be a yes? And can we put a date in the diary to revisit it — say [MONTH]?\"\n\nIF THEY OFFER LESS\n\"Thank you — can I come back to you tomorrow?\" (Always acceptable. Never accept on the spot.)\n\nCLOSE\n\"Could you confirm what we've agreed by email, including the review date?\""
+  },
+  {
+   "id": "gp-three-lines",
+   "title": "The three lines to open a medical appointment",
+   "kind": "script",
+   "hall": "body",
+   "modules": [
+    "body/navigating-healthcare"
+   ],
+   "when": "Any appointment where you need to be taken seriously and have about eight minutes.",
+   "notes": [
+    "Write it down and read it out. This is normal and clinicians appreciate it.",
+    "Do not downplay symptoms to be polite — that is how people get triaged too low.",
+    "Leave with the plan and the trigger for coming back."
+   ],
+   "body": "BEFORE YOU GO IN — write these three lines:\n1. What changed: \"[SYMPTOM] started [WHEN] and has [GOT WORSE / STAYED THE SAME / SPREAD].\"\n2. How it affects me: \"I cannot [SLEEP / WORK / WALK TO THE SHOP / LIFT MY CHILD].\"\n3. What I am most worried about: \"I am worried this might be [X].\"\n\nIF YOU HAVE MORE THAN ONE PROBLEM\n\"I have three things. The important one is the first.\"\n\nTHE THREE SAFETY QUESTIONS BEFORE YOU LEAVE\n- \"What do you think is the most likely cause?\"\n- \"What else could it be?\"\n- \"What should make me come back sooner?\"\n\nCONFIRM THE PLAN OUT LOUD\n\"So the plan is [X], and if it is not better by [DATE], I come back. Is that right?\"\n\nIF YOU NEED SOMETHING\n\"Could I have that in writing?\" / \"I'd like a second opinion.\" / \"I need an interpreter.\" / \"I'd like a chaperone.\" / \"Could I have a copy of my records?\""
+  },
+  {
+   "id": "boundary-scripts",
+   "title": "Saying no, and holding a boundary",
+   "kind": "script",
+   "hall": "people",
+   "modules": [
+    "people/boundaries-and-consent"
+   ],
+   "when": "You are being asked for something you do not want to give, or a limit is being tested.",
+   "notes": [
+    "Over-explaining signals the no is provisional and invites negotiation.",
+    "A boundary needs a consequence you will actually enforce.",
+    "Guilt after enforcing a boundary is normal and is not evidence of wrongdoing."
+   ],
+   "body": "BUYING TIME (use this by default)\n\"Let me check and come back to you.\"\n\nTHE PLAIN NO\n\"I can't do that.\"  — Full stop. No essay.\n\"That doesn't work for me.\"\n\"I'm not able to take that on.\"\n\nWHEN PRESSED\n\"I understand it's difficult. My answer is still no.\"\n\"I'm not going to change my mind on this.\"\n\nTHE BOUNDARY WITH A CONSEQUENCE — say it once, calmly, then do it\n\"If [X] happens again, I'm going to [Y].\"\ne.g. \"If there's shouting, I'm going to leave and we can talk tomorrow.\"\n\nASKING, IN INTIMATE SITUATIONS\n\"Is this okay?\"  /  \"Do you want to?\"  /  \"Do you want to stop?\"\n\nRECEIVING A NO WELL\n\"Thanks for telling me.\"  — And then nothing. No sulking, no re-asking.\n\nWITH FAMILY, BEFORE A VISIT\n\"I can come from Friday to Sunday. I'm not going to discuss [TOPIC]. If it comes up, I'll change the subject.\""
+  },
+  {
+   "id": "repair-conversation",
+   "title": "Opening a difficult conversation, and repairing after one",
+   "kind": "script",
+   "hall": "people",
+   "modules": [
+    "people/conflict-and-repair"
+   ],
+   "when": "Something needs to be said, or something has already gone badly and needs repair.",
+   "notes": [
+    "Not while hungry, drunk, exhausted, or in front of others.",
+    "Summarise their position accurately before you disagree.",
+    "Repair within 24 hours, even partially. Duration of rupture does more damage than intensity."
+   ],
+   "body": "THE SOFT START-UP\n\"When [SPECIFIC EVENT], I felt [EMOTION], because [NEED]. Could we [REQUEST]?\"\ne.g. \"When the plan changed without a message, I felt dismissed, because I'd rearranged my day. Could we text each other when things move?\"\n\nNot: \"You always...\" / \"You never...\" / \"I feel that you are...\"\n\nTHE STATED PAUSE (not disappearing)\n\"I'm too heated to be fair right now. I need thirty minutes, and then I want to finish this.\"\n\nBEFORE DISAGREEING\n\"Let me check I've got it. You're saying [THEIR POSITION]. Is that right?\"\n\nTHE REAL APOLOGY — no 'but'\n\"I [WHAT I DID]. I can see it [IMPACT ON YOU]. I'm sorry. I'm going to [WHAT CHANGES].\"\n\nTHE REPAIR ATTEMPT MID-ARGUMENT\n\"That came out wrong. Can I start again?\"\n\"I don't want to win this. I want us to be okay.\"\n\nASKING WHAT IS NEEDED\n\"What do you need from me right now?\""
+  },
+  {
+   "id": "condolence",
+   "title": "What to say to someone bereaved",
+   "kind": "script",
+   "hall": "meaning",
+   "modules": [
+    "meaning/grief-and-loss"
+   ],
+   "when": "Someone has died and you do not know what to say. Send something anyway.",
+   "notes": [
+    "Say the dead person's name. The silence people keep out of fear feels like erasure.",
+    "Offer something specific, never 'let me know if you need anything'.",
+    "Diarise the anniversary and send a message a year later. Almost nobody does."
+   ],
+   "body": "THE MESSAGE (short is fine — send it today)\n\"I heard about [NAME]. I'm so sorry. I'm not going to pretend I know what to say, but I'm here and I'm not going anywhere.\"\n\nIF YOU KNEW THEM\n\"I keep thinking about [SPECIFIC MEMORY OF THEM]. [NAME] was [SPECIFIC, TRUE THING].\"\n\nTHE SPECIFIC OFFER — pick one and just do it\n\"I'm dropping food round on Thursday. I'll leave it on the step, no need to talk.\"\n\"I can take the kids on Saturday morning. Say the word and it's done.\"\n\"I'm free to sit with you while you make those phone calls.\"\n\"I can drive you to the registrar on [DAY].\"\n\nWHAT NOT TO SAY\nNot \"at least...\" — not \"everything happens for a reason\" — not \"they're in a better place\" — not \"how are you?\" as a formality.\n\nA YEAR LATER\n\"Thinking of you today. And of [NAME].\""
+  },
+  {
+   "id": "subject-access-request",
+   "title": "Subject access request (get your own data)",
+   "kind": "letter",
+   "hall": "civic",
+   "modules": [
+    "civic/digital-safety-and-privacy",
+    "civic/rights-and-the-law"
+   ],
+   "when": "You want to know what an organisation holds about you — an employer, landlord, insurer, platform, public body.",
+   "notes": [
+    "Usually free, with a statutory response deadline (one month in the UK/EU).",
+    "Be specific about what you want if you only need part of it — vague requests get slow responses.",
+    "This is a powerful evidence-gathering tool in a dispute."
+   ],
+   "body": "Dear [ORGANISATION / DATA PROTECTION OFFICER],\n\nSubject access request\n\nI am making a subject access request under [the UK GDPR / applicable data protection law] for the personal data you hold about me.\n\nMy details: [FULL NAME], [DATE OF BIRTH], [ADDRESS], [ACCOUNT / REFERENCE NUMBER IF ANY]\n\nPlease provide:\n1. A copy of all personal data you hold about me, including [E.G. \"internal emails mentioning me\", \"call recordings\", \"case notes\", \"decision records\"];\n2. The purposes of processing;\n3. The categories of recipients it has been shared with;\n4. The retention period, and the source of any data not obtained from me.\n\nIf you hold a large volume, I am particularly interested in [DATE RANGE / SUBJECT].\n\nI understand you must respond within one month and that there is normally no fee. Please confirm receipt.\n\nYours sincerely,\n[YOUR NAME]"
+  },
+  {
+   "id": "foi-request",
+   "title": "Freedom of information request",
+   "kind": "letter",
+   "hall": "civic",
+   "modules": [
+    "civic/how-power-works",
+    "civic/organising-and-advocacy"
+   ],
+   "when": "You want the documents behind a public body's decision.",
+   "notes": [
+    "Ask for documents, not for opinions or explanations — bodies must give you records, not answers.",
+    "Narrow and specific gets answered; broad gets refused on cost grounds.",
+    "Consider filing publicly via WhatDoTheyKnow so the answer is available to everyone."
+   ],
+   "body": "Dear [PUBLIC BODY],\n\nRequest for information under the Freedom of Information Act 2000\n\nPlease provide the following recorded information:\n\n1. All [MINUTES / REPORTS / CORRESPONDENCE] relating to [DECISION OR TOPIC], between [START DATE] and [END DATE].\n2. Any [IMPACT ASSESSMENT / CONSULTATION RESPONSE SUMMARY / RISK REGISTER ENTRY] concerning [TOPIC].\n3. The total amount paid to [CONTRACTOR] under contract [REFERENCE], and the contract itself.\n\nI would prefer to receive this electronically.\n\nIf you consider any part of this request too broad or over the cost limit, please contact me — I am happy to narrow it rather than have it refused. If you withhold anything, please state the exemption relied on and explain the public interest balance.\n\nI understand you must respond within 20 working days.\n\nYours sincerely,\n[YOUR NAME]"
+  },
+  {
+   "id": "benefit-reconsideration",
+   "title": "Challenging a benefit or entitlement decision",
+   "kind": "letter",
+   "hall": "civic",
+   "modules": [
+    "civic/rights-and-the-law",
+    "passages/caring-for-someone"
+   ],
+   "when": "You have been refused an entitlement, or awarded less than you expected.",
+   "notes": [
+    "Deadlines are short and strict — usually one month. File in time even if your evidence is incomplete.",
+    "A very large share of these decisions are overturned on review or appeal.",
+    "Get free help to complete it: Citizens Advice, a local welfare rights service, or a disability charity."
+   ],
+   "body": "Dear [DECISION MAKER / DEPARTMENT],\n\nRequest for mandatory reconsideration\nName: [FULL NAME] — National Insurance number: [NUMBER]\nDecision date: [DATE] — Benefit: [NAME]\n\nI am asking you to reconsider this decision because I believe it is wrong.\n\nWhere the decision is wrong:\n1. The decision states [QUOTE THE DECISION]. This is incorrect because [FACT].\n2. The assessment records [QUOTE]. In fact, [WHAT ACTUALLY HAPPENS ON A TYPICAL DAY, IN DETAIL].\n3. The following evidence does not appear to have been considered: [LIST].\n\nWhat a typical day involves: [BE CONCRETE AND UNFLATTERING. How long things take, what you cannot do safely, what happens on bad days, how often bad days occur.]\n\nEvidence enclosed: [LETTERS, CARE PLANS, MEDICATION LISTS, WITNESS STATEMENTS.]\n\nIf you maintain the decision, please send me a mandatory reconsideration notice so that I can appeal.\n\nYours sincerely,\n[YOUR NAME]"
+  },
+  {
+   "id": "invoice-chase",
+   "title": "Chasing an unpaid invoice",
+   "kind": "letter",
+   "hall": "work",
+   "modules": [
+    "work/self-employment"
+   ],
+   "when": "An invoice is past its due date. Chase on day one after, not week three.",
+   "notes": [
+    "Keep it warm and factual the first time; firmness escalates by stage, not by adjective.",
+    "Statutory late payment interest exists in many jurisdictions and is effective simply for being mentioned.",
+    "Stop further work until payment is agreed — that is the real leverage."
+   ],
+   "body": "STAGE 1 — the day after it is due\n\nSubject: Invoice [NUMBER] — now due\n\nHi [NAME],\n\nInvoice [NUMBER] for [£AMOUNT] was due on [DATE] and I don't think it has come through yet. Could you confirm when it will be paid, or let me know if anything is holding it up?\n\nThanks,\n[YOUR NAME]\n\n---\n\nSTAGE 2 — seven days later\n\nSubject: Invoice [NUMBER] — [X] days overdue\n\nHi [NAME],\n\nInvoice [NUMBER] ([£AMOUNT]) is now [X] days overdue. Please confirm a payment date by [DATE].\n\nMy terms provide for statutory interest and a fixed recovery cost on late payment; I would much rather not apply them. Could you also tell me who in accounts I should contact directly?\n\n[YOUR NAME]\n\n---\n\nSTAGE 3 — final, before formal action\n\nSubject: Invoice [NUMBER] — final request before formal recovery\n\n[NAME],\n\nInvoice [NUMBER] for [£AMOUNT] remains unpaid [X] days after the due date, despite reminders on [DATES]. Unless payment is received by [DATE + 7 DAYS], I will [ISSUE A FORMAL LETTER BEFORE ACTION / REFER THIS FOR RECOVERY] and claim statutory interest and costs. Work on [PROJECT] is paused until this is resolved.\n\n[YOUR NAME]"
+  },
+  {
+   "id": "informational-interview",
+   "title": "Asking someone for 20 minutes about their work",
+   "kind": "letter",
+   "hall": "work",
+   "modules": [
+    "work/finding-work"
+   ],
+   "when": "You want into a field and need information, not a favour. Most people say yes to this.",
+   "notes": [
+    "Ask about the work, never for a job. The job conversation happens later, if at all.",
+    "Be specific about what you have already done, so it is clear you are not asking them to do your thinking.",
+    "Send a thank-you with one thing you acted on. That is what makes them remember you."
+   ],
+   "body": "Subject: 20 minutes about [FIELD]? — [YOUR NAME]\n\nHi [NAME],\n\nI'm [ONE LINE ABOUT YOU — e.g. \"retraining into groundworks after eight years in warehouse logistics\"]. I found you through [HOW — mutual contact, a talk, their organisation's site].\n\nI'm not asking for a job. I'm trying to understand [SPECIFIC THING — e.g. \"how people actually move from site labouring into supervision, and which tickets are worth paying for\"].\n\nI've already [WHAT YOU HAVE DONE — e.g. \"got my CSCS card and done six months on site\"], so I'd be asking about the next step rather than the basics.\n\nWould you have 20 minutes in the next few weeks — phone, video or coffee, whatever is easiest? I'll come with three questions and keep to time.\n\nEither way, thank you for reading.\n\n[YOUR NAME] — [PHONE] — [LINK IF YOU HAVE ONE]"
+  },
+  {
+   "id": "interview-followup",
+   "title": "After an interview: thank-you, and asking for feedback after a no",
+   "kind": "letter",
+   "hall": "work",
+   "modules": [
+    "work/applications-and-interviews"
+   ],
+   "when": "Within 24 hours of an interview, and again if you are rejected.",
+   "notes": [
+    "Reference one specific thing that was discussed. Generic thank-yous do nothing.",
+    "Feedback after rejection is the cheapest coaching available, and many employers will give it.",
+    "Ask to be kept in mind. Roles reopen more often than people expect."
+   ],
+   "body": "THE THANK-YOU — within 24 hours\n\nSubject: Thank you — [ROLE] interview\n\nDear [NAME],\n\nThank you for your time today. I found the discussion about [SPECIFIC THING THEY RAISED] genuinely interesting, and it confirmed that [WHY IT SUITS YOU].\n\nOne thing I wanted to add: you asked about [QUESTION], and I should have mentioned [BRIEF, CONCRETE POINT].\n\nI would very much like to do this job. Please let me know if anything further would help.\n\nBest wishes,\n[YOUR NAME]\n\n---\n\nAFTER A REJECTION\n\nSubject: [ROLE] — thank you, and one request\n\nDear [NAME],\n\nThank you for letting me know, and for the time you gave me. I'm disappointed but I appreciate the clear answer.\n\nIf you have five minutes, I'd be grateful for one piece of feedback: what would have made the difference between me and the person you appointed? I'm asking so that the next application is better, and I'll take it in good faith.\n\nIf a similar role comes up, I'd be glad to be considered.\n\nBest wishes,\n[YOUR NAME]"
+  },
+  {
+   "id": "resignation",
+   "title": "Resignation letter",
+   "kind": "letter",
+   "hall": "work",
+   "modules": [
+    "work/workplace-rights"
+   ],
+   "when": "You have a signed offer elsewhere, or have taken advice. Keep it short and unemotional.",
+   "notes": [
+    "Never resign in anger, and never before taking advice — resigning usually removes your strongest legal claims.",
+    "Short is professional. Grievances belong in a grievance, not in a resignation.",
+    "Confirm your notice period, holiday balance and final pay date in writing."
+   ],
+   "body": "Dear [MANAGER],\n\nResignation — [YOUR NAME], [JOB TITLE]\n\nI am writing to give notice of my resignation from my position as [JOB TITLE]. In accordance with my contract, my notice period is [LENGTH], so my last working day will be [DATE].\n\nI would be glad to help with a handover. I will prepare [NOTES / DOCUMENTATION / A LIST OF OPEN ITEMS] and am happy to brief whoever takes this on.\n\nPlease confirm my final working day, my outstanding holiday entitlement, and the date of my final payment.\n\nThank you for the opportunity, and in particular for [ONE GENUINE THING].\n\nYours sincerely,\n[YOUR NAME]"
+  },
+  {
+   "id": "quote-and-scope",
+   "title": "A quote and scope of work that prevents disputes",
+   "kind": "form",
+   "hall": "work",
+   "modules": [
+    "work/self-employment"
+   ],
+   "when": "Any paid job, however small, and especially for friends.",
+   "notes": [
+    "Most client disputes are scope disputes. This document is the cheapest insurance available.",
+    "Always take a deposit for project work — a third up front is common.",
+    "Name what happens when the client changes their mind. That is the clause that saves you."
+   ],
+   "body": "QUOTATION AND SCOPE OF WORK\n[YOUR NAME / TRADING NAME] — [DATE] — Quote ref: [NUMBER] — Valid until: [DATE + 30 DAYS]\n\nClient: [NAME AND ADDRESS]\n\n1. WHAT I WILL DO\n[SPECIFIC AND LITERAL. e.g. \"Supply and fit 14 m² of laminate flooring in the front room, including underlay, beading and removal of the existing carpet.\"]\n\n2. WHAT IS NOT INCLUDED\n[E.G. \"Moving furniture; levelling the subfloor if required (see 6); disposal of anything other than the existing carpet; decorating.\"]\n\n3. PRICE\nLabour: [£] · Materials: [£] · Total excluding VAT: [£] · VAT: [£] · TOTAL: [£]\n\n4. PAYMENT\n[E.G. \"33% deposit on acceptance; balance within 14 days of completion.\"] Late payment: statutory interest plus fixed recovery costs apply.\n\n5. TIMELINE\nStart: [DATE] · Expected duration: [DAYS] · Dependent on: [ACCESS / MATERIALS LEAD TIME].\n\n6. CHANGES AND UNKNOWNS\nAny change to the above will be quoted separately in writing before it is carried out. If [FORESEEABLE PROBLEM — e.g. \"the subfloor requires levelling\"], I will stop and quote before continuing.\n\n7. CANCELLATION\nIf cancelled after acceptance, the deposit covers [WHAT]. Materials already ordered are chargeable.\n\n8. INSURANCE AND OWNERSHIP\nI hold [PUBLIC LIABILITY / PROFESSIONAL INDEMNITY] cover of [£]. [OWNERSHIP OF WORK / IP TRANSFERS ON FULL PAYMENT.]\n\nAccepted by: ......................... Date: ............"
+  },
+  {
+   "id": "housemate-agreement",
+   "title": "Housemate agreement",
+   "kind": "form",
+   "hall": "home",
+   "modules": [
+    "passages/moving-out",
+    "home/housing-and-renting"
+   ],
+   "when": "Week one of any shared house. Awkward now, invaluable in month six.",
+   "notes": [
+    "This is not legally binding on your landlord, and it does resolve almost every real dispute.",
+    "The leaving clause is the one people wish they had written.",
+    "Put one person's name against each bill, and a standing order into a shared pot."
+   ],
+   "body": "HOUSE AGREEMENT — [ADDRESS]\nAgreed on [DATE] by: [NAMES]\n\n1. RENT AND BILLS\nRent: [£] each, paid to [WHO/WHERE] by the [DATE] of each month.\nShared pot: each person pays [£] on the [DATE] into [ACCOUNT] to cover bills.\nAccount holder for each bill: energy — [NAME]; internet — [NAME]; water — [NAME]; council tax — [NAME]; TV licence — [NAME].\nIf someone cannot pay on time, they tell the house before the due date. We are jointly liable to the landlord, so silence is the problem, not shortage.\n\n2. CLEANING\nShared spaces: [ROTA OR SYSTEM, AND WHICH DAY].\nStandard: kitchen surfaces and washing-up cleared the same day. Bins out on [DAY], by [WHOSE ROTA].\n\n3. FOOD\n[SHARED STAPLES ONLY / FULLY SEPARATE / SHARED SHOP OF £X]. Anything labelled is not shared.\n\n4. GUESTS AND NOISE\nOvernight guests: [LIMIT / NOTICE EXPECTED]. Anyone staying more than [N] nights in a month is discussed first.\nQuiet from [TIME] on weeknights. Parties: [NOTICE REQUIRED].\n\n5. SHARED THINGS\nBought jointly: [LIST]. If we split up the house, [WHO KEEPS WHAT / SELL AND SPLIT].\n\n6. IF SOMEONE LEAVES\nThey give [N] weeks' notice to the house, and remain responsible for their share until [A REPLACEMENT IS FOUND / THE END OF THE FIXED TERM].\nThe replacement is chosen by [UNANIMOUS / MAJORITY] agreement.\n\n7. HOW WE SORT PROBLEMS\nRaise it directly and early. If that does not work, a house meeting within [N] days. No passive notes on the fridge.\n\nSigned: ......................... ......................... ........................."
+  },
+  {
+   "id": "move-in-photo-protocol",
+   "title": "Move-in and move-out evidence protocol",
+   "kind": "form",
+   "hall": "home",
+   "modules": [
+    "home/housing-and-renting",
+    "passages/moving-out"
+   ],
+   "when": "The day you get the keys, and the day you hand them back.",
+   "notes": [
+    "This is the single thing that decides deposit disputes. It takes 30 minutes.",
+    "Email the set to yourself and the landlord the same day, so the date is independently recorded.",
+    "Repeat the identical sequence at check-out for a direct comparison."
+   ],
+   "body": "ON THE DAY YOU GET THE KEYS — 30 minutes, before you move anything in\n\n1. VIDEO: one continuous walk-through, narrating. \"This is the front bedroom, 3 April, there is a crack above the window and a stain on the carpet by the radiator.\"\n\n2. PHOTOGRAPH, per room:\n   - Wide shot from the doorway, all four walls, floor, ceiling.\n   - Close-up of every existing mark, chip, stain, scuff, crack, mould patch.\n   - Behind and under any furniture that stays.\n   - Windows: frames, seals, locks, and whether they open.\n\n3. PHOTOGRAPH SPECIFICALLY:\n   - Gas meter, electricity meter, water meter — reading clearly legible.\n   - Boiler: model plate and serial number, plus its service label.\n   - Every appliance: model number, and its current condition.\n   - Smoke alarms and carbon monoxide alarm — test each and note the result.\n   - Keys received, laid out and counted.\n\n4. WRITE AND SEND, the same day:\n   \"Dear [LANDLORD], attached are dated photographs and a video of the property's condition at check-in on [DATE], plus meter readings: gas [X], electricity [Y], water [Z]. Please confirm receipt and let me know if you disagree with anything recorded. I have also noted the following pre-existing issues: [LIST].\"\n\n5. STORE: one copy in cloud storage, one on a device, in a folder named\n   [ADDRESS] - check-in - [YYYY-MM-DD]\n\nAT CHECK-OUT\nRepeat 1–3 identically, plus final meter readings, plus photographs of the property clean and empty. Send the same email with \"check-out\" in place of \"check-in\"."
+  },
+  {
+   "id": "emergency-page",
+   "title": "Your one-page emergency sheet",
+   "kind": "form",
+   "hall": "home",
+   "modules": [
+    "home/admin-and-paperwork",
+    "passages/becoming-an-adult",
+    "passages/caring-for-someone"
+   ],
+   "when": "Fill it in once. Give a copy to one person you trust, and keep one where you would find it in a hurry.",
+   "notes": [
+    "This is the document paramedics, hospitals and relatives all need and rarely get.",
+    "Update it once a year, on a fixed date.",
+    "Do not store the only copy on your phone."
+   ],
+   "body": "EMERGENCY INFORMATION — [YOUR FULL NAME]\nLast updated: [DATE]\n\nME\nDate of birth: [DATE] · NHS / health number: [NUMBER]\nAddress: [ADDRESS]\nDoctor: [PRACTICE, PHONE]\n\nMEDICAL\nConditions: [LIST]\nMedications and doses: [LIST — include inhalers, insulin, anticoagulants]\nAllergies and reactions: [LIST — including drug allergies]\nPast surgery / implants / devices: [LIST]\nBlood type (if known): [ ]\n\nCONTACT IN AN EMERGENCY\n1. [NAME] — [RELATIONSHIP] — [PHONE]\n2. [NAME] — [RELATIONSHIP] — [PHONE]\nWho must NOT be contacted: [IF RELEVANT]\n\nDEPENDENTS AND ANIMALS\nChildren / people I care for: [NAMES, AGES, WHERE THEY ARE IN THE DAY]\nWho can collect or care for them at short notice: [NAME, PHONE]\nPets and who feeds them: [NAME, PHONE]\n\nPRACTICAL\nKeys held by: [NAME, PHONE]\nWhere my documents are: [LOCATION — passport, tenancy, insurance, will]\nInsurance: [HOME / HEALTH / LIFE — insurer, policy number]\nEmployer contact: [NAME, PHONE]\n\nWISHES (if I cannot speak for myself)\nAdvance decision exists: [YES / NO — where it is kept]\nLasting power of attorney: [NAMES — health, and finance]\nOrgan donation preference: [ ]\nFaith or cultural requirements: [ ]"
+  },
+  {
+   "id": "switch-and-cancel",
+   "title": "Cancelling an auto-renewal and switching supplier",
+   "kind": "letter",
+   "hall": "money",
+   "modules": [
+    "home/admin-and-paperwork",
+    "money/budgeting-and-cashflow"
+   ],
+   "when": "Annual renewal season for insurance, broadband, mobile or energy. One of the highest-return hours in personal finance.",
+   "notes": [
+    "Existing customers are routinely priced above market. The renewal quote is an opening offer.",
+    "Cancel auto-renewal in writing, and get the cancellation confirmed.",
+    "Have a competitor quote in front of you before you call retentions."
+   ],
+   "body": "IN WRITING — cancelling auto-renewal\n\nDear [COMPANY],\n\nAccount / policy number: [NUMBER]\n\nPlease cancel the automatic renewal on this account with effect from the end of the current term on [DATE]. Please confirm in writing that auto-renewal is cancelled and that no further payment will be taken.\n\nPlease also send me: my current price, the renewal price you proposed, and confirmation of any exit fee or minimum term remaining.\n\nYours sincerely,\n[YOUR NAME]\n\n---\n\nON THE PHONE — the retentions script\n\n\"Hello. My renewal has come through at [£RENEWAL] and I've been quoted [£COMPETITOR] elsewhere for [SAME COVER / SAME SPEED]. I'd rather stay if you can match it. Can you?\"\n\nIf they cannot: \"That's fine — please cancel the auto-renewal and confirm that by email.\"\n\nIf they offer a partial reduction: \"Thank you — can you tell me the best price you're able to do, so I can compare it properly?\"\n\nThen stop talking.\n\nCHECK BEFORE YOU SWITCH\n- Is the cover or speed genuinely the same? (Excess, exclusions, data caps, contract length.)\n- Any exit fee remaining on the old contract?\n- Does the new price rise mid-contract, and by what?\n- Have you diarised next year's renewal date?"
+  },
+  {
+   "id": "scam-first-hour",
+   "title": "The first hour after a scam or account compromise",
+   "kind": "form",
+   "hall": "money",
+   "modules": [
+    "money/scams-and-consumer-rights",
+    "civic/digital-safety-and-privacy"
+   ],
+   "when": "You have sent money, given card or login details, or clicked something you should not have.",
+   "notes": [
+    "Speed decides recovery. Do this before you feel calm or work out how it happened.",
+    "It is a crime committed against you, not a failure by you. Embarrassment is what lets the operation continue.",
+    "Reporting is what builds enforcement cases, and banks often reimburse authorised push payment fraud."
+   ],
+   "body": "FIRST 15 MINUTES\n1. Call your bank on the number on the back of your card — or use the in-app \"report fraud\" route. Say: \"I have been the victim of a scam. I need the payment stopped and the account secured.\"\n2. If a card was used: freeze it in the app now.\n3. Do not continue any conversation with the person who contacted you. Do not \"confirm\" anything to them, including that you are onto them.\n\nNEXT 30 MINUTES\n4. Change the password on your EMAIL first, then banking, then anything reusing that password. Use a new, unique passphrase for each.\n5. Turn on app-based two-factor authentication on email and banking. Save recovery codes on paper.\n6. If you granted remote access to your computer: disconnect it from the internet, uninstall the remote access tool, and change passwords from a different device.\n7. If your phone number may be compromised: call your mobile provider and ask for a port-out / SIM-swap block and a PIN on the account.\n\nWITHIN 24 HOURS\n8. Report it: UK — Action Fraud 0300 123 2040 or actionfraud.police.uk. US — reportfraud.ftc.gov. Elsewhere — your national fraud reporting body.\n9. Get your credit report and check for applications you did not make. Consider a notice of correction or a credit freeze if available.\n10. Write down what happened, in order, with times, screenshots and reference numbers. This is your evidence for reimbursement.\n\nTHEN\n11. Tell one other person. Scam operations rely on silence and shame.\n12. Set up a family safe word for \"it's really me and I need money\" calls. Voice cloning is cheap now."
+  },
+  {
+   "id": "carers-assessment-request",
+   "title": "Requesting a carer's assessment and a needs assessment",
+   "kind": "letter",
+   "hall": "passages",
+   "modules": [
+    "passages/caring-for-someone"
+   ],
+   "when": "You provide regular unpaid care. Ask for both assessments in writing, and keep the date.",
+   "notes": [
+    "Two separate assessments exist: theirs, and yours. Most carers never ask for their own.",
+    "Use the word 'carer' about yourself. It changes what you are offered.",
+    "Describe a bad day, not an average one, and say how often bad days happen."
+   ],
+   "body": "Dear [ADULT SOCIAL CARE / LOCAL AUTHORITY],\n\nRequest for a carer's assessment and a needs assessment\n\nI am the unpaid carer for [NAME], date of birth [DATE], of [ADDRESS]. I am writing to request:\n\n1. A **needs assessment** for [NAME] under [the Care Act 2014 / applicable legislation]; and\n2. A **carer's assessment** for me, in my own right, as their unpaid carer.\n\nThe care I provide: [BE SPECIFIC AND UNSENTIMENTAL — e.g. \"Personal care morning and evening, all medication management, all cooking, all finances, and overnight supervision three or four nights a week when they are disoriented.\"]\nHours per week, approximately: [NUMBER]\nHow long this has been going on: [PERIOD]\n\nThe effect on me: [E.G. \"I have reduced my hours from full time to 20 hours a week. I have not had a night away in two years. My own health appointments have been cancelled four times this year.\"]\n\nWhat a difficult day looks like, and how often: [DESCRIBE ONE, WITH TIMES. Then: \"This happens roughly [N] days a week.\"]\n\nWhat would help: [E.G. \"Regular respite, a care package covering mornings, an assessment for equipment, and a carer's emergency plan.\"]\n\nPlease confirm receipt of this request and the date of both assessments.\n\nYours sincerely,\n[YOUR NAME] — [PHONE] — [EMAIL] — [RELATIONSHIP TO THE PERSON CARED FOR]"
+  },
+  {
+   "id": "night-plan",
+   "title": "The newborn night plan",
+   "kind": "form",
+   "hall": "passages",
+   "modules": [
+    "passages/becoming-a-parent"
+   ],
+   "when": "Fill it in before the birth. Revise it weekly afterwards, out loud, together.",
+   "notes": [
+    "Improvised sleep is what breaks people. A written plan is the intervention.",
+    "Protected blocks matter more than total hours — one person getting a solid five-hour stretch beats both getting fragments.",
+    "Follow your national safer sleep guidance exactly. It is specific and it saves lives."
+   ],
+   "body": "NIGHT PLAN — week beginning [DATE]\n\nTHE PROTECTED BLOCKS\n[PARENT A] is off duty and asleep from [TIME] to [TIME]. Phone off, door shut, earplugs.\n[PARENT B] is off duty and asleep from [TIME] to [TIME].\nHandover happens at [TIME], with a 60-second report: last feed, last change, mood.\n\nWHO DOES WHAT\nFeeds: [WHO, AND HOW — if bottle or expressed, both can. If breastfeeding, the other parent does everything either side of the feed: changing, settling, resettling.]\nChanges: [WHO]\nSettling and resettling: [WHO]\nThe 5am shift, which is the worst one: [WHO — and alternate it by night, in writing, or it defaults to one person forever.]\n\nSAFER SLEEP — non-negotiable, every time\nOn the back. Own clear flat sleep space. In our room for the first six months. Feet-to-foot, no pillows, no loose bedding, nothing in the cot. Never on a sofa or armchair with the baby. No smoking. Room around 16–20°C.\nIf either of us is exhausted enough to be at risk of falling asleep while holding the baby, we say so and hand over.\n\nDAYTIME RECOVERY\n[PARENT A] gets [WHEN] to sleep in the day. [PARENT B] gets [WHEN].\nOne hour each, off duty, per week, non-negotiable: [WHEN, FOR EACH].\n\nWHO WE CALL\nHealth visitor: [NAME, PHONE] · GP: [PHONE] · Out of hours: [PHONE]\nFeeding support: [NAME / HELPLINE]\nPerson who can come at short notice: [NAME, PHONE]\nIf either of us is not coping: we tell each other, then we tell [NAME / GP]. Not coping is a medical fact, not a character verdict.\n\nREVIEW\nWe read this again on [DATE] and change whatever is not working."
+  }
+ ]
+}

@@ -1,0 +1,2434 @@
+{
+ "terms": [
+  {
+   "term": "3-2-1 backup",
+   "definition": "Three copies of your data, on two kinds of media, with one off-site. The standard that survives both a dead drive and a burgled flat.",
+   "hall": "civic",
+   "modules": [
+    "civic/digital-safety-and-privacy"
+   ]
+  },
+  {
+   "term": "Absolute risk",
+   "definition": "Your actual chance of something, expressed as a rate — 3 in 10,000. The honest figure.",
+   "hall": "systems",
+   "modules": [
+    "systems/numbers-and-statistics"
+   ]
+  },
+  {
+   "term": "Active listening",
+   "definition": "Listening to understand rather than to reply, then reflecting back what you heard. Rare enough that it registers as care.",
+   "hall": "people",
+   "modules": [
+    "people/conversation-and-listening"
+   ]
+  },
+  {
+   "term": "Adaptation",
+   "definition": "Changing systems and places to cope with warming already locked in — flood defence, cooling, crop choice.",
+   "hall": "earth",
+   "modules": [
+    "earth/climate-literacy"
+   ]
+  },
+  {
+   "term": "Advance decision",
+   "definition": "A legally binding refusal of specific medical treatments, made in advance. Distinct from an advance statement of preferences, which guides but does not bind.",
+   "hall": "passages",
+   "modules": [
+    "passages/ageing-and-the-end"
+   ]
+  },
+  {
+   "term": "Advance fee fraud",
+   "definition": "Any con where a small payment supposedly unlocks a prize, loan, job or inheritance. The payment is the entire point.",
+   "hall": "money",
+   "modules": [
+    "money/scams-and-consumer-rights"
+   ]
+  },
+  {
+   "term": "AED",
+   "definition": "Automated external defibrillator. Talks you through it, will not shock a heart that does not need it, and every minute without one costs roughly ten per cent of survival chance.",
+   "hall": "body",
+   "modules": [
+    "body/first-aid-and-emergencies"
+   ]
+  },
+  {
+   "term": "Affect labelling",
+   "definition": "Naming an emotion specifically, which measurably lowers its intensity. Three words beat a paragraph.",
+   "hall": "mind",
+   "modules": [
+    "mind/emotions-and-regulation"
+   ]
+  },
+  {
+   "term": "Agenda-setting",
+   "definition": "The power to decide what counts as a problem worth discussing. Deeper than winning any particular argument.",
+   "hall": "civic",
+   "modules": [
+    "civic/how-power-works",
+    "civic/media-and-information-literacy"
+   ]
+  },
+  {
+   "term": "Agonal breathing",
+   "definition": "Occasional irregular gasping in cardiac arrest. Not normal breathing, and mistaking it for breathing costs lives.",
+   "hall": "body",
+   "modules": [
+    "body/first-aid-and-emergencies"
+   ]
+  },
+  {
+   "term": "Aiming off",
+   "definition": "Deliberately navigating to one side of a target on a line feature, so you know which way to turn when you hit it.",
+   "hall": "earth",
+   "modules": [
+    "earth/weather-and-navigation"
+   ]
+  },
+  {
+   "term": "Algorithmic bias",
+   "definition": "Discrimination inherited from training data and then laundered behind an appearance of neutrality.",
+   "hall": "systems",
+   "modules": [
+    "systems/ai-literacy",
+    "civic/how-power-works"
+   ]
+  },
+  {
+   "term": "Anaphylaxis",
+   "definition": "A rapid, life-threatening allergic reaction. Adrenaline into the outer thigh immediately, ambulance, lie flat with legs raised, second dose after five minutes if no improvement.",
+   "hall": "body",
+   "modules": [
+    "body/first-aid-and-emergencies"
+   ]
+  },
+  {
+   "term": "Anchoring",
+   "definition": "The way a first number drags every subsequent estimate, even when it is arbitrary. Why you should never open with a figure you have not researched.",
+   "hall": "work",
+   "modules": [
+    "work/negotiation",
+    "mind/thinking-clearly"
+   ]
+  },
+  {
+   "term": "Anticipatory grief",
+   "definition": "Grieving someone who is still alive, common when caring for a person with a degenerative illness.",
+   "hall": "people",
+   "modules": [
+    "passages/caring-for-someone",
+    "meaning/grief-and-loss"
+   ]
+  },
+  {
+   "term": "Applicant tracking system",
+   "definition": "Software that filters applications on keywords before a human reads them. Why mirroring the advert's exact language beats sounding original.",
+   "hall": "work",
+   "modules": [
+    "work/applications-and-interviews"
+   ]
+  },
+  {
+   "term": "APR",
+   "definition": "Annual Percentage Rate — the yearly cost of borrowing including interest and compulsory fees. The only honest way to compare two loans.",
+   "hall": "money",
+   "modules": [
+    "money/debt-and-credit"
+   ]
+  },
+  {
+   "term": "Arrears",
+   "definition": "Payments you have missed and still owe. Rent, mortgage and council tax arrears are priority debts because the consequence is losing your home or enforcement action.",
+   "hall": "money",
+   "modules": [
+    "money/debt-and-credit",
+    "home/housing-and-renting"
+   ]
+  },
+  {
+   "term": "Attachment style",
+   "definition": "Characteristic patterns of seeking and avoiding closeness under stress, usually described as secure, anxious or avoidant. Descriptive, not destiny, and shifted by a secure partner.",
+   "hall": "people",
+   "modules": [
+    "people/love-and-partnership"
+   ]
+  },
+  {
+   "term": "Attention residue",
+   "definition": "The part of your mind still on the previous task, especially when it was left unresolved. Why parking your place matters.",
+   "hall": "mind",
+   "modules": [
+    "mind/attention-and-focus"
+   ]
+  },
+  {
+   "term": "Authorised push payment fraud",
+   "definition": "Fraud where you are tricked into sending the money yourself. Reimbursement rules exist in some countries, and speed of reporting decides the outcome.",
+   "hall": "money",
+   "modules": [
+    "money/scams-and-consumer-rights"
+   ]
+  },
+  {
+   "term": "Automatically unfair dismissal",
+   "definition": "Dismissal for a reason the law protects absolutely — pregnancy, whistleblowing, union activity, asserting a statutory right. No minimum service required.",
+   "hall": "work",
+   "modules": [
+    "work/workplace-rights"
+   ]
+  },
+  {
+   "term": "Automation bias",
+   "definition": "The human tendency to over-trust automated output, especially when tired or busy. The main practical risk of AI use.",
+   "hall": "systems",
+   "modules": [
+    "systems/ai-literacy"
+   ]
+  },
+  {
+   "term": "Availability heuristic",
+   "definition": "Judging frequency by how vividly examples come to mind. Why news coverage systematically distorts your sense of risk.",
+   "hall": "mind",
+   "modules": [
+    "mind/thinking-clearly",
+    "civic/media-and-information-literacy"
+   ]
+  },
+  {
+   "term": "Avalanche method",
+   "definition": "Paying off the highest-interest debt first. Mathematically the cheapest route out.",
+   "hall": "money",
+   "modules": [
+    "money/debt-and-credit"
+   ]
+  },
+  {
+   "term": "Balancing loop",
+   "definition": "Feedback that stabilises — a thermostat, hunger, prices. What makes systems resist your intervention.",
+   "hall": "systems",
+   "modules": [
+    "systems/systems-thinking"
+   ]
+  },
+  {
+   "term": "Bare-bones budget",
+   "definition": "The absolute minimum needed to survive a month. Knowing this number removes most of the fear from job loss.",
+   "hall": "money",
+   "modules": [
+    "money/budgeting-and-cashflow"
+   ]
+  },
+  {
+   "term": "Base rate",
+   "definition": "How common something is in the general population, before any test or evidence. Ignoring base rates is the most consequential statistical error intelligent people make.",
+   "hall": "mind",
+   "modules": [
+    "mind/thinking-clearly",
+    "systems/numbers-and-statistics"
+   ]
+  },
+  {
+   "term": "BATNA",
+   "definition": "Best Alternative To a Negotiated Agreement — what you do if you walk away. Improving your BATNA raises your power more than any negotiating tactic.",
+   "hall": "work",
+   "modules": [
+    "work/negotiation"
+   ]
+  },
+  {
+   "term": "Bid for connection",
+   "definition": "A small attempt to get attention — a comment, a look, a shared observation. Whether a partner turns towards these dozens of daily bids is among the best predictors of a relationship's future.",
+   "hall": "people",
+   "modules": [
+    "people/love-and-partnership"
+   ]
+  },
+  {
+   "term": "Bleeding a radiator",
+   "definition": "Releasing trapped air so hot water can fill the whole radiator. The tell is cold at the top, warm at the bottom.",
+   "hall": "home",
+   "modules": [
+    "home/repairs-and-maintenance"
+   ]
+  },
+  {
+   "term": "Boundary",
+   "definition": "A statement about your own behaviour and its consequence, not a demand about someone else's. It only exists if you enforce it.",
+   "hall": "people",
+   "modules": [
+    "people/boundaries-and-consent"
+   ]
+  },
+  {
+   "term": "Bounded rationality",
+   "definition": "People acting sensibly on the information available at their position, and producing collectively absurd outcomes. Blame the structure before the individuals.",
+   "hall": "systems",
+   "modules": [
+    "systems/systems-thinking"
+   ]
+  },
+  {
+   "term": "Breathing space",
+   "definition": "A statutory pause on interest, fees and enforcement while you get debt advice. Available in several jurisdictions; you have to ask for it.",
+   "hall": "money",
+   "modules": [
+    "money/debt-and-credit"
+   ]
+  },
+  {
+   "term": "Build log",
+   "definition": "A record of what you tried, what failed and what you would change. The most useful document any maker owns.",
+   "hall": "craft",
+   "modules": [
+    "craft/making-things"
+   ]
+  },
+  {
+   "term": "Burnout",
+   "definition": "Exhaustion, cynicism and reduced efficacy arising from work. An occupational phenomenon that responds to workload, control, reward, community, fairness and values — not to a spa weekend.",
+   "hall": "meaning",
+   "modules": [
+    "meaning/rest-and-play"
+   ]
+  },
+  {
+   "term": "Buy now pay later",
+   "definition": "Short-term credit at the checkout. Reportable to credit files, chaseable, and defaultable like any other borrowing.",
+   "hall": "money",
+   "modules": [
+    "money/debt-and-credit"
+   ]
+  },
+  {
+   "term": "Calibration",
+   "definition": "How well your stated confidence matches your actual accuracy. Improved rapidly by writing predictions with percentages and checking them.",
+   "hall": "mind",
+   "modules": [
+    "mind/thinking-clearly",
+    "systems/numbers-and-statistics"
+   ]
+  },
+  {
+   "term": "Care leaver",
+   "definition": "Someone who has been in the care of a local authority. Carries specific statutory entitlements, often to age 25, which are frequently unclaimed.",
+   "hall": "passages",
+   "modules": [
+    "passages/becoming-an-adult"
+   ]
+  },
+  {
+   "term": "Carer's assessment",
+   "definition": "An assessment of your own needs as a carer, separate from the needs assessment of the person you care for. Two assessments, and you must ask for both.",
+   "hall": "passages",
+   "modules": [
+    "passages/caring-for-someone"
+   ]
+  },
+  {
+   "term": "Cashflow",
+   "definition": "The timing of money in and out, as distinct from whether you are solvent overall. You can be profitable and still unable to pay Tuesday's bill.",
+   "hall": "money",
+   "modules": [
+    "money/budgeting-and-cashflow",
+    "work/self-employment"
+   ]
+  },
+  {
+   "term": "Catching feature",
+   "definition": "Something unmissable beyond your target that tells you when you have gone too far.",
+   "hall": "earth",
+   "modules": [
+    "earth/weather-and-navigation"
+   ]
+  },
+  {
+   "term": "CBT-I",
+   "definition": "Cognitive behavioural therapy for insomnia — the recommended first-line treatment for persistent insomnia, ahead of sleeping pills.",
+   "hall": "body",
+   "modules": [
+    "body/sleep",
+    "mind/mental-health-and-getting-help"
+   ]
+  },
+  {
+   "term": "Chaperone",
+   "definition": "A neutral third person you can request during an intimate examination. A right, not an imposition.",
+   "hall": "body",
+   "modules": [
+    "body/navigating-healthcare"
+   ]
+  },
+  {
+   "term": "Chargeback",
+   "definition": "A card-scheme process for reversing a payment where goods never arrived or were misdescribed. Separate from, and faster than, suing the seller.",
+   "hall": "money",
+   "modules": [
+    "money/scams-and-consumer-rights"
+   ]
+  },
+  {
+   "term": "Chosen family",
+   "definition": "The people who function as family by commitment rather than blood. Not a substitute for a family — a family.",
+   "hall": "people",
+   "modules": [
+    "people/family-and-care",
+    "people/friendship-and-community"
+   ]
+  },
+  {
+   "term": "Circadian rhythm",
+   "definition": "The roughly 24-hour internal clock, set mainly by light exposure. Morning light advances it; late-night light delays it.",
+   "hall": "body",
+   "modules": [
+    "body/sleep"
+   ]
+  },
+  {
+   "term": "Circuit breaker",
+   "definition": "A switch that cuts power when a circuit is overloaded or faulty. Reset once; if it trips again, find the fault rather than keep resetting.",
+   "hall": "home",
+   "modules": [
+    "home/repairs-and-maintenance"
+   ]
+  },
+  {
+   "term": "Civil law",
+   "definition": "Disputes between parties, decided on the balance of probabilities, remedied with money or an order. Distinct from criminal law and often arising from the same event.",
+   "hall": "civic",
+   "modules": [
+    "civic/rights-and-the-law"
+   ]
+  },
+  {
+   "term": "Coercive control",
+   "definition": "A pattern of monitoring, isolating, financial control, threats and rewriting reality. A criminal offence in several jurisdictions, and not a conflict to negotiate.",
+   "hall": "people",
+   "modules": [
+    "people/boundaries-and-consent",
+    "people/love-and-partnership"
+   ]
+  },
+  {
+   "term": "Coherence",
+   "definition": "The sense that your life makes sense as a story. One of three studied components of meaning, alongside purpose and significance.",
+   "hall": "meaning",
+   "modules": [
+    "meaning/purpose-and-values"
+   ]
+  },
+  {
+   "term": "Cold front",
+   "definition": "The boundary where colder air displaces warmer, bringing a sharp band of heavy rain, then clearing, then gusty showers.",
+   "hall": "earth",
+   "modules": [
+    "earth/weather-and-navigation"
+   ]
+  },
+  {
+   "term": "Compost",
+   "definition": "Green nitrogen waste plus brown carbon waste, plus air and moisture, turning household waste into soil fertility for free.",
+   "hall": "earth",
+   "modules": [
+    "earth/growing-food"
+   ]
+  },
+  {
+   "term": "Compounding",
+   "definition": "Returns earning further returns, or interest charged on interest. The same mechanism builds wealth slowly and destroys it quickly.",
+   "hall": "money",
+   "modules": [
+    "money/saving-and-investing",
+    "systems/numbers-and-statistics"
+   ]
+  },
+  {
+   "term": "Concentrated interest",
+   "definition": "A small group with a large stake in an outcome, which reliably beats a large group with a small stake each. Explains a great deal of policy.",
+   "hall": "civic",
+   "modules": [
+    "civic/how-power-works"
+   ]
+  },
+  {
+   "term": "Condensation damp",
+   "definition": "Damp caused by moist indoor air meeting cold surfaces. By far the most common type, and fixed by ventilation and heating rather than by damp-proofing.",
+   "hall": "home",
+   "modules": [
+    "home/repairs-and-maintenance"
+   ]
+  },
+  {
+   "term": "Confidence interval",
+   "definition": "The range of values compatible with the data. A result whose interval crosses zero deserves caution regardless of the headline.",
+   "hall": "systems",
+   "modules": [
+    "systems/numbers-and-statistics",
+    "systems/science-and-evidence"
+   ]
+  },
+  {
+   "term": "Confirmation bias",
+   "definition": "Searching for support rather than tests. The default mode of human reasoning, and the reason to write the case against yourself.",
+   "hall": "mind",
+   "modules": [
+    "mind/thinking-clearly"
+   ]
+  },
+  {
+   "term": "Conflict of interest",
+   "definition": "A funding or personal stake that could shape findings. Does not invalidate a study, and does predictably shift results on average.",
+   "hall": "systems",
+   "modules": [
+    "systems/science-and-evidence"
+   ]
+  },
+  {
+   "term": "Confounder",
+   "definition": "A third variable causing both things you observed correlating. The main reason correlation is not causation.",
+   "hall": "systems",
+   "modules": [
+    "systems/science-and-evidence",
+    "systems/numbers-and-statistics"
+   ]
+  },
+  {
+   "term": "Consequentialism",
+   "definition": "Judging actions by their outcomes. Strong on scale and impartiality; weak where it permits using people as means.",
+   "hall": "meaning",
+   "modules": [
+    "meaning/ethics-in-practice"
+   ]
+  },
+  {
+   "term": "Constructive dismissal",
+   "definition": "Resigning because the employer's conduct has fundamentally broken the contract. Legally possible and evidentially hard — take advice before resigning, never after.",
+   "hall": "work",
+   "modules": [
+    "work/workplace-rights"
+   ]
+  },
+  {
+   "term": "Consumer unit",
+   "definition": "The fuse box. Contains the main isolator and the circuit breakers that trip when something is wrong.",
+   "hall": "home",
+   "modules": [
+    "home/repairs-and-maintenance"
+   ]
+  },
+  {
+   "term": "Contempt",
+   "definition": "Communicating that the other person is beneath you. The strongest single predictor of relationship breakdown in the research.",
+   "hall": "people",
+   "modules": [
+    "people/conflict-and-repair",
+    "people/love-and-partnership"
+   ]
+  },
+  {
+   "term": "Continuity of care",
+   "definition": "Seeing the same clinician over time, which measurably improves outcomes for chronic conditions. Worth waiting for.",
+   "hall": "body",
+   "modules": [
+    "body/navigating-healthcare"
+   ]
+  },
+  {
+   "term": "Contour line",
+   "definition": "A map line joining points of equal height. Reading contours is what lets you navigate in poor visibility.",
+   "hall": "earth",
+   "modules": [
+    "earth/weather-and-navigation"
+   ]
+  },
+  {
+   "term": "Cooling-off period",
+   "definition": "A window in which you can cancel a distance or online purchase without giving a reason. A statutory right in many jurisdictions, not a favour.",
+   "hall": "money",
+   "modules": [
+    "money/scams-and-consumer-rights"
+   ]
+  },
+  {
+   "term": "Cost per wear",
+   "definition": "Price divided by the number of times you will actually wear something. The only sensible way to compare a cheap coat with a good one.",
+   "hall": "home",
+   "modules": [
+    "home/clothes-and-kit"
+   ]
+  },
+  {
+   "term": "Credit file",
+   "definition": "The record of your borrowing, payments, applications and defaults, held by credit reference agencies. Checked for loans, cards, phone contracts and often tenancies. You have a right to see it.",
+   "hall": "money",
+   "modules": [
+    "money/debt-and-credit"
+   ]
+  },
+  {
+   "term": "Criminal law",
+   "definition": "Wrongs prosecuted by the state, proved beyond reasonable doubt, punished rather than compensated.",
+   "hall": "civic",
+   "modules": [
+    "civic/rights-and-the-law"
+   ]
+  },
+  {
+   "term": "Crop rotation",
+   "definition": "Not growing the same plant family in the same soil year after year, which limits disease build-up.",
+   "hall": "earth",
+   "modules": [
+    "earth/growing-food"
+   ]
+  },
+  {
+   "term": "Cumulative emissions",
+   "definition": "The total carbon dioxide ever emitted, which is what warming actually tracks. Why stopping later is not equivalent to stopping now.",
+   "hall": "earth",
+   "modules": [
+    "earth/climate-literacy"
+   ]
+  },
+  {
+   "term": "Cut-and-come-again",
+   "definition": "Salad varieties you harvest leaf by leaf for weeks rather than pulling whole. The highest-yield thing a beginner can grow.",
+   "hall": "home",
+   "modules": [
+    "earth/growing-food",
+    "home/cooking-without-recipes"
+   ]
+  },
+  {
+   "term": "Day rate",
+   "definition": "What a self-employed person charges per day. Sustainable rates are typically two to three times the daily equivalent of a salary, because they must fund holiday, sickness, admin, equipment and gaps.",
+   "hall": "work",
+   "modules": [
+    "work/self-employment"
+   ]
+  },
+  {
+   "term": "Default",
+   "definition": "A creditor's formal declaration that an agreement has broken down. Stays on your credit file for years and is the point at which a debt is often sold on.",
+   "hall": "money",
+   "modules": [
+    "money/debt-and-credit"
+   ]
+  },
+  {
+   "term": "Default mode network",
+   "definition": "The brain activity that runs when you are not focused on a task, doing consolidation, planning and remote association. Removed by filling every gap with input.",
+   "hall": "mind",
+   "modules": [
+    "mind/attention-and-focus",
+    "meaning/rest-and-play"
+   ]
+  },
+  {
+   "term": "Deliberate practice",
+   "definition": "Working at the edge of your ability on a defined sub-skill with immediate feedback, repeatedly. Ordinary repetition plateaus; this does not.",
+   "hall": "craft",
+   "modules": [
+    "craft/creativity-and-practice",
+    "mind/learning-how-to-learn"
+   ]
+  },
+  {
+   "term": "Denominator",
+   "definition": "The out-of-what. A percentage or count without one is not information.",
+   "hall": "systems",
+   "modules": [
+    "systems/numbers-and-statistics"
+   ]
+  },
+  {
+   "term": "Deontology",
+   "definition": "Judging actions by duties and rights regardless of outcome. Strong on protecting individuals; weak when rules collide.",
+   "hall": "meaning",
+   "modules": [
+    "meaning/ethics-in-practice"
+   ]
+  },
+  {
+   "term": "Deposit protection scheme",
+   "definition": "A government-approved scheme that must hold your tenancy deposit, with prescribed information given to you. Unprotected deposits carry penalties for the landlord.",
+   "hall": "home",
+   "modules": [
+    "home/housing-and-renting"
+   ]
+  },
+  {
+   "term": "Deprivation of assets",
+   "definition": "Giving away money or property to avoid care charges, which authorities can treat as if you still held it. Take independent advice before any such transfer.",
+   "hall": "passages",
+   "modules": [
+    "passages/ageing-and-the-end"
+   ]
+  },
+  {
+   "term": "Desirable difficulty",
+   "definition": "Effort during learning that improves retention. If study feels effortless you are probably not learning.",
+   "hall": "mind",
+   "modules": [
+    "mind/learning-how-to-learn"
+   ]
+  },
+  {
+   "term": "Differentiation",
+   "definition": "Staying connected to family without being absorbed by it: holding your own view, warmly, while remaining in the room.",
+   "hall": "people",
+   "modules": [
+    "people/family-and-care"
+   ]
+  },
+  {
+   "term": "Diffusion of responsibility",
+   "definition": "Harm produced by systems with many small contributors, each individually able to feel innocent. How most large-scale wrongdoing works.",
+   "hall": "meaning",
+   "modules": [
+    "meaning/ethics-in-practice",
+    "systems/systems-thinking"
+   ]
+  },
+  {
+   "term": "Disenfranchised grief",
+   "definition": "Grief for a loss society gives you no permission to mourn — a pet, an ex, a pregnancy, an abuser, a friend. Real, and made worse by silence.",
+   "hall": "people",
+   "modules": [
+    "meaning/grief-and-loss"
+   ]
+  },
+  {
+   "term": "Disrepair",
+   "definition": "A landlord's failure to maintain the structure, heating, water, electrics or sanitary fittings. Escalated in writing, then to environmental health — never by withholding rent.",
+   "hall": "home",
+   "modules": [
+    "home/housing-and-renting"
+   ]
+  },
+  {
+   "term": "Diversification",
+   "definition": "Spreading money across many holdings so no single failure ruins you. Removes company-specific risk; cannot remove market-wide risk.",
+   "hall": "money",
+   "modules": [
+    "money/saving-and-investing"
+   ]
+  },
+  {
+   "term": "DNS",
+   "definition": "The system translating human-readable names into machine addresses. Your browser's first question, every time.",
+   "hall": "systems",
+   "modules": [
+    "systems/how-computers-work"
+   ]
+  },
+  {
+   "term": "Done-log",
+   "definition": "A running record of what you accomplished, with numbers. The raw material for every CV, appraisal and interview for the rest of your working life.",
+   "hall": "work",
+   "modules": [
+    "work/skills-and-portfolio",
+    "passages/starting-work"
+   ]
+  },
+  {
+   "term": "Doomism",
+   "definition": "Concluding it is too late to act. Empirically wrong, and functionally identical to denial in its effect on behaviour.",
+   "hall": "earth",
+   "modules": [
+    "earth/climate-literacy"
+   ]
+  },
+  {
+   "term": "DR ABC",
+   "definition": "Danger, Response, Airway, Breathing, CPR — the universal opening sequence for any collapsed person.",
+   "hall": "body",
+   "modules": [
+    "body/first-aid-and-emergencies"
+   ]
+  },
+  {
+   "term": "Effect size",
+   "definition": "How big the difference actually is. The number that decides whether a significant result is worth acting on.",
+   "hall": "systems",
+   "modules": [
+    "systems/science-and-evidence"
+   ]
+  },
+  {
+   "term": "Elaboration",
+   "definition": "Asking why and how something connects to what you already know. Knowledge attached to other knowledge is easier to retrieve.",
+   "hall": "mind",
+   "modules": [
+    "mind/learning-how-to-learn"
+   ]
+  },
+  {
+   "term": "Embedded water",
+   "definition": "The water used to produce something, invisible at the point of purchase. A cotton shirt represents thousands of litres.",
+   "hall": "earth",
+   "modules": [
+    "earth/where-things-come-from"
+   ]
+  },
+  {
+   "term": "Emergency fund",
+   "definition": "Cash set aside purely to absorb shocks. One month of essential costs stops most small emergencies becoming debt; three to six months is the target.",
+   "hall": "money",
+   "modules": [
+    "money/budgeting-and-cashflow"
+   ]
+  },
+  {
+   "term": "Emotional granularity",
+   "definition": "Having precise words for feelings. People with larger emotional vocabularies regulate better, because different feelings need different responses.",
+   "hall": "mind",
+   "modules": [
+    "mind/emotions-and-regulation"
+   ]
+  },
+  {
+   "term": "Employer match",
+   "definition": "Pension contributions your employer makes conditional on yours. The highest-return money available to most employees, and opting out forfeits it entirely.",
+   "hall": "money",
+   "modules": [
+    "money/tax-and-payslips",
+    "money/saving-and-investing"
+   ]
+  },
+  {
+   "term": "Employment status",
+   "definition": "Whether you are an employee, a worker or genuinely self-employed. It decides which rights you hold, and it depends on the facts of the relationship rather than the label your employer used.",
+   "hall": "work",
+   "modules": [
+    "work/workplace-rights"
+   ]
+  },
+  {
+   "term": "Escalation ladder",
+   "definition": "The ordered sequence of pressure in a campaign: private ask, public ask, allies and media, institutional levers, collective action. Skipping rungs burns leverage.",
+   "hall": "civic",
+   "modules": [
+    "civic/organising-and-advocacy"
+   ]
+  },
+  {
+   "term": "Estranged student",
+   "definition": "A student with no contact with either parent, entitling them to be assessed independently for funding. A status you must claim, not one anyone offers.",
+   "hall": "passages",
+   "modules": [
+    "passages/becoming-an-adult"
+   ]
+  },
+  {
+   "term": "Externality",
+   "definition": "A cost paid by someone other than the buyer or seller — pollution, depleted aquifers, low wages. The central mechanism behind cheap goods.",
+   "hall": "earth",
+   "modules": [
+    "earth/where-things-come-from",
+    "earth/climate-literacy"
+   ]
+  },
+  {
+   "term": "Falsifiability",
+   "definition": "Whether any observation could contradict a claim. A belief nothing could refute cannot be tested, and cannot be trusted.",
+   "hall": "mind",
+   "modules": [
+    "mind/thinking-clearly",
+    "systems/science-and-evidence"
+   ]
+  },
+  {
+   "term": "FAST",
+   "definition": "Face drooping, Arm weakness, Speech difficulty, Time to call — the stroke check. Stroke treatment is strictly time-limited.",
+   "hall": "body",
+   "modules": [
+    "body/first-aid-and-emergencies"
+   ]
+  },
+  {
+   "term": "Fibre",
+   "definition": "Indigestible plant material that supports gut function, satiety and cholesterol. Most people get roughly half the recommended 25–30g a day.",
+   "hall": "body",
+   "modules": [
+    "body/food-and-nutrition"
+   ]
+  },
+  {
+   "term": "Finitude",
+   "definition": "The fact of a limited life, and the frame that makes time management a question of selection rather than throughput.",
+   "hall": "meaning",
+   "modules": [
+    "meaning/time-and-mortality"
+   ]
+  },
+  {
+   "term": "Fixed cost",
+   "definition": "A cost that arrives whether or not you had a good month: rent, utilities, insurance, subscriptions, debt payments.",
+   "hall": "money",
+   "modules": [
+    "money/budgeting-and-cashflow"
+   ]
+  },
+  {
+   "term": "Fixes that fail",
+   "definition": "A symptomatic fix that relieves pressure to solve the real problem, so underlying capability atrophies and dependence grows.",
+   "hall": "systems",
+   "modules": [
+    "systems/systems-thinking"
+   ]
+  },
+  {
+   "term": "Flooding",
+   "definition": "Physiological arousal high enough that you cannot process new information or be fair. Continuing past this point does damage; twenty minutes is the minimum to come down.",
+   "hall": "mind",
+   "modules": [
+    "people/conflict-and-repair",
+    "mind/emotions-and-regulation"
+   ]
+  },
+  {
+   "term": "Flow",
+   "definition": "The rate at which something enters or leaves a stock. The only thing you can actually act on.",
+   "hall": "systems",
+   "modules": [
+    "systems/systems-thinking"
+   ]
+  },
+  {
+   "term": "Fluency illusion",
+   "definition": "Mistaking recognition for the ability to produce. Highlighting a page creates recognition and almost no competence.",
+   "hall": "mind",
+   "modules": [
+    "mind/learning-how-to-learn"
+   ]
+  },
+  {
+   "term": "Freedom of information request",
+   "definition": "A statutory right to ask a public body for the documents it holds. Free, under-used, and the fastest way to find out who actually decided something.",
+   "hall": "civic",
+   "modules": [
+    "civic/how-power-works",
+    "civic/organising-and-advocacy"
+   ]
+  },
+  {
+   "term": "Frost date",
+   "definition": "The average last spring and first autumn frost for your area. The single page of information that separates growers from hopeful people.",
+   "hall": "earth",
+   "modules": [
+    "earth/growing-food"
+   ]
+  },
+  {
+   "term": "Fundamental attribution error",
+   "definition": "Explaining other people's behaviour by their character and your own by your circumstances.",
+   "hall": "mind",
+   "modules": [
+    "mind/thinking-clearly",
+    "people/conflict-and-repair"
+   ]
+  },
+  {
+   "term": "Gas safety certificate",
+   "definition": "The annual record proving gas appliances were checked by a registered engineer. Landlords must provide it, and missing safety documents can block an eviction.",
+   "hall": "home",
+   "modules": [
+    "home/housing-and-renting",
+    "home/repairs-and-maintenance"
+   ]
+  },
+  {
+   "term": "Goodhart's law",
+   "definition": "When a measure becomes a target it stops being a good measure. Rediscovered by every performance regime ever built.",
+   "hall": "systems",
+   "modules": [
+    "systems/systems-thinking",
+    "civic/how-power-works"
+   ]
+  },
+  {
+   "term": "Greenhouse effect",
+   "definition": "Gases transparent to incoming sunlight absorbing outgoing infrared, so heat is retained. Established in the nineteenth century.",
+   "hall": "earth",
+   "modules": [
+    "earth/climate-literacy"
+   ]
+  },
+  {
+   "term": "Grievance procedure",
+   "definition": "The formal internal route for raising a complaint at work. Following it exactly matters, because tribunals look at procedure as well as substance.",
+   "hall": "work",
+   "modules": [
+    "work/workplace-rights"
+   ]
+  },
+  {
+   "term": "Grip strength",
+   "definition": "Hand strength, and one of the better single predictors of how the last decades of a life go. Trained by carrying heavy things.",
+   "hall": "body",
+   "modules": [
+    "body/movement-and-strength",
+    "passages/ageing-and-the-end"
+   ]
+  },
+  {
+   "term": "Gross pay",
+   "definition": "What you earned before deductions. The figure in the job advert.",
+   "hall": "money",
+   "modules": [
+    "money/tax-and-payslips"
+   ]
+  },
+  {
+   "term": "Guarantor",
+   "definition": "Someone who agrees to pay a debt if the borrower does not. Signing as one makes the debt yours, in full, with no benefit to you.",
+   "hall": "money",
+   "modules": [
+    "passages/becoming-an-adult",
+    "home/housing-and-renting"
+   ]
+  },
+  {
+   "term": "Hallucination",
+   "definition": "Confident fabrication by a language model — invented citations, cases, quotes, statistics, in perfect format. Structural, not a bug awaiting a patch.",
+   "hall": "systems",
+   "modules": [
+    "systems/ai-literacy"
+   ]
+  },
+  {
+   "term": "Handrail",
+   "definition": "A linear feature you follow — a wall, stream or ridge — instead of navigating by bearing alone.",
+   "hall": "earth",
+   "modules": [
+    "earth/weather-and-navigation"
+   ]
+  },
+  {
+   "term": "Health visitor",
+   "definition": "A community nurse for families with young children, and the route into support that people otherwise never find.",
+   "hall": "passages",
+   "modules": [
+    "passages/becoming-a-parent"
+   ]
+  },
+  {
+   "term": "Heat stroke",
+   "definition": "Confusion and collapse with failure of temperature regulation. A medical emergency needing aggressive cooling and an ambulance.",
+   "hall": "earth",
+   "modules": [
+    "earth/wilderness-basics",
+    "body/first-aid-and-emergencies"
+   ]
+  },
+  {
+   "term": "Hidden job market",
+   "definition": "Roles filled by referral or direct approach before they are ever advertised. A large share of all hiring, and invisible to anyone only applying online.",
+   "hall": "work",
+   "modules": [
+    "work/finding-work"
+   ]
+  },
+  {
+   "term": "Hinge",
+   "definition": "A hip-driven lift pattern — deadlift, kettlebell swing, picking up a heavy box correctly. The movement that protects your back for life.",
+   "hall": "body",
+   "modules": [
+    "body/movement-and-strength"
+   ]
+  },
+  {
+   "term": "Holding deposit",
+   "definition": "A payment to reserve a property before the tenancy starts, capped in some jurisdictions and refundable in defined circumstances. Never pay one without written terms.",
+   "hall": "passages",
+   "modules": [
+    "passages/moving-out",
+    "home/housing-and-renting"
+   ]
+  },
+  {
+   "term": "House agreement",
+   "definition": "A written understanding between housemates covering bills, cleaning, guests, noise and what happens when someone leaves. Awkward in week one, invaluable in month six.",
+   "hall": "passages",
+   "modules": [
+    "passages/moving-out"
+   ]
+  },
+  {
+   "term": "Hypothermia",
+   "definition": "Dangerous loss of core temperature, and the main outdoor killer in temperate climates. Shivering, then fumbling, stumbling, mumbling — and crucially, poor decisions.",
+   "hall": "earth",
+   "modules": [
+    "earth/wilderness-basics"
+   ]
+  },
+  {
+   "term": "Illegal eviction",
+   "definition": "Removing a tenant without the legal process — changing locks, removing belongings, harassment. A criminal offence in most jurisdictions.",
+   "hall": "home",
+   "modules": [
+    "home/housing-and-renting"
+   ]
+  },
+  {
+   "term": "Incubation",
+   "definition": "Problem-solving that happens while you are not working on it — walking, showering, sleeping. Requires unfilled time.",
+   "hall": "craft",
+   "modules": [
+    "craft/creativity-and-practice",
+    "meaning/rest-and-play"
+   ]
+  },
+  {
+   "term": "Index fund",
+   "definition": "A fund that holds every company in a market index rather than picking. Very low cost, and over long periods most active managers fail to beat the relevant index after fees.",
+   "hall": "money",
+   "modules": [
+    "money/saving-and-investing"
+   ]
+  },
+  {
+   "term": "Inflation",
+   "definition": "The rate at which money loses purchasing power. Why cash held for decades is not actually safe.",
+   "hall": "money",
+   "modules": [
+    "money/saving-and-investing",
+    "systems/numbers-and-statistics"
+   ]
+  },
+  {
+   "term": "Informed consent",
+   "definition": "Agreement that is freely given, informed, specific, current and reversible. Silence, sleep, intoxication and prior agreement are not consent.",
+   "hall": "people",
+   "modules": [
+    "people/boundaries-and-consent"
+   ]
+  },
+  {
+   "term": "Interleaving",
+   "definition": "Mixing related problem types instead of drilling one. Harder in practice, better in results.",
+   "hall": "mind",
+   "modules": [
+    "mind/learning-how-to-learn"
+   ]
+  },
+  {
+   "term": "Intestacy",
+   "definition": "Dying without a valid will, so statutory rules decide who inherits — frequently not what you would have chosen, and unmarried partners often receive nothing.",
+   "hall": "passages",
+   "modules": [
+    "passages/ageing-and-the-end"
+   ]
+  },
+  {
+   "term": "Inventory",
+   "definition": "The dated record of a property's condition at check-in. Photographs and meter readings on day one are what decide deposit disputes at the end.",
+   "hall": "home",
+   "modules": [
+    "home/housing-and-renting",
+    "passages/moving-out"
+   ]
+  },
+  {
+   "term": "Inverted pyramid",
+   "definition": "Conclusion first, then support, then detail. The structure for anything read by busy people who may stop early.",
+   "hall": "craft",
+   "modules": [
+    "craft/writing-clearly"
+   ]
+  },
+  {
+   "term": "Invisible labour",
+   "definition": "The unseen work of running a life — appointments, remembering, planning, emotional management. A major and frequently unacknowledged source of resentment.",
+   "hall": "people",
+   "modules": [
+    "people/love-and-partnership",
+    "passages/becoming-a-parent"
+   ]
+  },
+  {
+   "term": "Jig",
+   "definition": "A setup that makes a repeated operation consistent without concentration. The physical version of a template.",
+   "hall": "craft",
+   "modules": [
+    "craft/tools-and-craftsmanship"
+   ]
+  },
+  {
+   "term": "Joint tenancy",
+   "definition": "One tenancy held by several people, each liable for the whole rent. If a housemate stops paying, the others owe it.",
+   "hall": "home",
+   "modules": [
+    "home/housing-and-renting",
+    "passages/moving-out"
+   ]
+  },
+  {
+   "term": "Kitchen-sinking",
+   "definition": "Bringing every grievance to one argument. Guarantees nothing gets resolved.",
+   "hall": "people",
+   "modules": [
+    "people/conflict-and-repair"
+   ]
+  },
+  {
+   "term": "Large language model",
+   "definition": "A system trained to predict likely continuations of text. It has no database of facts to consult, which is why fluency and accuracy are separate properties.",
+   "hall": "systems",
+   "modules": [
+    "systems/ai-literacy"
+   ]
+  },
+  {
+   "term": "Lasting power of attorney",
+   "definition": "Legal authority for someone to act for you on finance or on health and welfare. Must be made while you have capacity; afterwards it requires a slow, expensive court application.",
+   "hall": "passages",
+   "modules": [
+    "passages/ageing-and-the-end"
+   ]
+  },
+  {
+   "term": "Late payment interest",
+   "definition": "Statutory interest you are entitled to charge on overdue commercial invoices. Rarely claimed, and effective simply for being mentioned in your terms.",
+   "hall": "work",
+   "modules": [
+    "work/self-employment"
+   ]
+  },
+  {
+   "term": "Latency",
+   "definition": "Delay, as distinct from capacity. Video calls fail on latency; downloads fail on bandwidth.",
+   "hall": "systems",
+   "modules": [
+    "systems/how-computers-work"
+   ]
+  },
+  {
+   "term": "Lateral reading",
+   "definition": "Leaving a page to find out what other sources say about it, rather than evaluating it on its own presentation. The single habit that separates fact-checkers from everyone else.",
+   "hall": "civic",
+   "modules": [
+    "civic/media-and-information-literacy"
+   ]
+  },
+  {
+   "term": "Layering",
+   "definition": "Wicking base, insulating mid, windproof and waterproof shell, adjusted to avoid sweating — because sweat wets you from the inside.",
+   "hall": "earth",
+   "modules": [
+    "earth/wilderness-basics",
+    "home/clothes-and-kit"
+   ]
+  },
+  {
+   "term": "Legal aid",
+   "definition": "State funding for legal help, still available for defined categories such as some housing, domestic abuse and child protection matters. Check rather than assume.",
+   "hall": "civic",
+   "modules": [
+    "civic/rights-and-the-law"
+   ]
+  },
+  {
+   "term": "Letter of wishes",
+   "definition": "A non-binding note covering funeral, organ donation, digital accounts, who to tell and where everything is. Not legally required, and enormously kind.",
+   "hall": "passages",
+   "modules": [
+    "passages/ageing-and-the-end"
+   ]
+  },
+  {
+   "term": "Leverage point",
+   "definition": "A place where a small change produces a large effect. Usually the goal, the rules or the flow of information — rarely the visible variable everyone is pushing on.",
+   "hall": "systems",
+   "modules": [
+    "systems/systems-thinking"
+   ]
+  },
+  {
+   "term": "Life file",
+   "definition": "One folder holding every essential document — ID, tenancy, insurance, medical, qualifications — that one other person knows how to find.",
+   "hall": "home",
+   "modules": [
+    "home/admin-and-paperwork",
+    "passages/ageing-and-the-end"
+   ]
+  },
+  {
+   "term": "Limitation period",
+   "definition": "The deadline after which a claim cannot be brought at all. Roughly three months for employment tribunals, three years for personal injury, six for many contract claims. Merit becomes irrelevant once it passes.",
+   "hall": "civic",
+   "modules": [
+    "civic/rights-and-the-law",
+    "work/workplace-rights"
+   ]
+  },
+  {
+   "term": "Limited company",
+   "definition": "A separate legal entity that owns its own debts. More administration, more reporting, and a liability shield that has real limits.",
+   "hall": "work",
+   "modules": [
+    "work/self-employment"
+   ]
+  },
+  {
+   "term": "Magnetic declination",
+   "definition": "The angle between magnetic north and true north, varying by place and over time. Matters over long compass legs.",
+   "hall": "earth",
+   "modules": [
+    "earth/weather-and-navigation"
+   ]
+  },
+  {
+   "term": "Maillard reaction",
+   "definition": "The browning that produces most savoury flavour. Needs a dry surface, a hot pan and space — which is why crowding the pan ruins it.",
+   "hall": "home",
+   "modules": [
+    "home/cooking-without-recipes"
+   ]
+  },
+  {
+   "term": "Manufactured doubt",
+   "definition": "Deliberately amplifying uncertainty about settled evidence to delay action. A documented industry tactic, from tobacco onward.",
+   "hall": "civic",
+   "modules": [
+    "civic/media-and-information-literacy",
+    "systems/science-and-evidence"
+   ]
+  },
+  {
+   "term": "Means-tested",
+   "definition": "An entitlement that depends on your income and capital. Worth checking rather than assuming, because thresholds move and large sums go unclaimed.",
+   "hall": "money",
+   "modules": [
+    "passages/caring-for-someone",
+    "civic/rights-and-the-law"
+   ]
+  },
+  {
+   "term": "Median",
+   "definition": "The middle value, unaffected by extremes. Always ask for it where the distribution is skewed, as with income.",
+   "hall": "systems",
+   "modules": [
+    "systems/numbers-and-statistics"
+   ]
+  },
+  {
+   "term": "Meta-analysis",
+   "definition": "Statistically combining results from multiple studies to estimate an overall effect.",
+   "hall": "systems",
+   "modules": [
+    "systems/science-and-evidence"
+   ]
+  },
+  {
+   "term": "Metadata",
+   "definition": "The record of who contacted whom, when and from where, as distinct from content. Frequently more revealing than the message itself.",
+   "hall": "civic",
+   "modules": [
+    "civic/digital-safety-and-privacy"
+   ]
+  },
+  {
+   "term": "Mitigation",
+   "definition": "Reducing emissions to limit further warming. Distinct from adaptation, and both are now necessary.",
+   "hall": "earth",
+   "modules": [
+    "earth/climate-literacy"
+   ]
+  },
+  {
+   "term": "Money mule",
+   "definition": "Someone who moves criminal funds through their own bank account, usually recruited by a fake job. Prosecuted as money laundering — the mule is the one charged.",
+   "hall": "money",
+   "modules": [
+    "money/scams-and-consumer-rights",
+    "work/finding-work"
+   ]
+  },
+  {
+   "term": "Moral licensing",
+   "definition": "Doing one good thing and then permitting yourself a lapse.",
+   "hall": "meaning",
+   "modules": [
+    "meaning/ethics-in-practice"
+   ]
+  },
+  {
+   "term": "Moral luck",
+   "definition": "How much of what we praise and blame depends on circumstances outside anyone's control. The reason judging people purely by outcomes is unfair.",
+   "hall": "meaning",
+   "modules": [
+    "meaning/ethics-in-practice"
+   ]
+  },
+  {
+   "term": "Motivated reasoning",
+   "definition": "Reasoning competently in whichever direction you already wanted. Intelligence makes this worse, not better.",
+   "hall": "mind",
+   "modules": [
+    "mind/thinking-clearly"
+   ]
+  },
+  {
+   "term": "Movement snack",
+   "definition": "A short burst of activity, three of which give most of the benefit of one long session. Useful when a 30-minute block is not available.",
+   "hall": "body",
+   "modules": [
+    "body/movement-and-strength"
+   ]
+  },
+  {
+   "term": "Naismith's rule",
+   "definition": "Roughly 4km/h on the flat plus about a minute per 10m of ascent. Turns a route into a time, which is a navigation tool in fog.",
+   "hall": "earth",
+   "modules": [
+    "earth/weather-and-navigation"
+   ]
+  },
+  {
+   "term": "Net pay",
+   "definition": "What actually arrives in your account after tax, social insurance, pension and other deductions.",
+   "hall": "money",
+   "modules": [
+    "money/tax-and-payslips"
+   ]
+  },
+  {
+   "term": "Nominalisation",
+   "definition": "A verb turned into a noun — conduct an investigation instead of investigate. Adds length, removes force, hides who acted.",
+   "hall": "craft",
+   "modules": [
+    "craft/writing-clearly"
+   ]
+  },
+  {
+   "term": "Non-priority debt",
+   "definition": "Credit cards, overdrafts, personal loans, buy-now-pay-later. Serious, but the consequence is credit damage and collection, not immediate loss of home.",
+   "hall": "money",
+   "modules": [
+    "money/debt-and-credit"
+   ]
+  },
+  {
+   "term": "Notice period",
+   "definition": "How much warning either side must give before ending employment. Resigning without it can be a breach of contract; being dismissed without it may be a claim.",
+   "hall": "work",
+   "modules": [
+    "work/workplace-rights"
+   ]
+  },
+  {
+   "term": "Offsetting",
+   "definition": "Paying for emissions reductions elsewhere to counterbalance your own. Quality varies enormously and many schemes do not deliver; not a substitute for reduction.",
+   "hall": "earth",
+   "modules": [
+    "earth/climate-literacy"
+   ]
+  },
+  {
+   "term": "Ombudsman",
+   "definition": "A free independent adjudicator for complaints against a sector — financial, housing, energy, health. Usually requires you to complete the organisation's own complaints process first.",
+   "hall": "civic",
+   "modules": [
+    "civic/rights-and-the-law",
+    "money/scams-and-consumer-rights"
+   ]
+  },
+  {
+   "term": "One-to-one",
+   "definition": "A structured individual conversation to find out what someone actually cares about and whether they will act. The basic unit of organising, and the part broadcast cannot replace.",
+   "hall": "civic",
+   "modules": [
+    "civic/organising-and-advocacy",
+    "people/conversation-and-listening"
+   ]
+  },
+  {
+   "term": "Ongoing charge figure",
+   "definition": "The annual percentage a fund takes from your money. The single most predictive number about your long-run return, and it compounds against you.",
+   "hall": "money",
+   "modules": [
+    "money/saving-and-investing"
+   ]
+  },
+  {
+   "term": "Operating system",
+   "definition": "The software that manages hardware and keeps programs separated from each other.",
+   "hall": "systems",
+   "modules": [
+    "systems/how-computers-work"
+   ]
+  },
+  {
+   "term": "Order of magnitude",
+   "definition": "A factor of ten. Estimating to within one is enough to catch most nonsense claims instantly.",
+   "hall": "systems",
+   "modules": [
+    "systems/numbers-and-statistics"
+   ]
+  },
+  {
+   "term": "Packet",
+   "definition": "A small labelled piece of your data, routed independently across a network and reassembled at the far end. Nothing online is a continuous pipe.",
+   "hall": "systems",
+   "modules": [
+    "systems/how-computers-work"
+   ]
+  },
+  {
+   "term": "Palliative care",
+   "definition": "Treatment focused on symptoms and quality of life. Not giving up; it can begin alongside active treatment and sometimes extends life.",
+   "hall": "meaning",
+   "modules": [
+    "passages/ageing-and-the-end"
+   ]
+  },
+  {
+   "term": "Passive voice",
+   "definition": "A construction that omits or demotes the actor. Sometimes correct, frequently used to avoid saying who did it.",
+   "hall": "craft",
+   "modules": [
+    "craft/writing-clearly"
+   ]
+  },
+  {
+   "term": "Password manager",
+   "definition": "An encrypted store that generates and remembers a unique password per account. Solves password reuse, which is the largest single cause of account compromise.",
+   "hall": "civic",
+   "modules": [
+    "civic/digital-safety-and-privacy"
+   ]
+  },
+  {
+   "term": "PAYE",
+   "definition": "Pay As You Earn — tax deducted at source by an employer, so an employee never files a return for that income.",
+   "hall": "money",
+   "modules": [
+    "money/tax-and-payslips"
+   ]
+  },
+  {
+   "term": "Peer review",
+   "definition": "Assessment by other specialists before publication. A filter that catches some problems and misses many.",
+   "hall": "systems",
+   "modules": [
+    "systems/science-and-evidence"
+   ]
+  },
+  {
+   "term": "Perennial",
+   "definition": "A plant that returns for years without resowing. Far better value for effort than annuals.",
+   "hall": "earth",
+   "modules": [
+    "earth/growing-food"
+   ]
+  },
+  {
+   "term": "Perinatal mental illness",
+   "definition": "Mental illness in pregnancy or the year after birth, affecting a substantial minority of mothers and also non-birth partners. Common, hidden, treatable.",
+   "hall": "mind",
+   "modules": [
+    "passages/becoming-a-parent",
+    "mind/mental-health-and-getting-help"
+   ]
+  },
+  {
+   "term": "Perpetual problem",
+   "definition": "A disagreement that will never be solved and must instead be managed with humour and respect. Most long-term conflicts are these.",
+   "hall": "people",
+   "modules": [
+    "people/love-and-partnership"
+   ]
+  },
+  {
+   "term": "Personal allowance",
+   "definition": "The amount you can earn before income tax applies at all.",
+   "hall": "money",
+   "modules": [
+    "money/tax-and-payslips"
+   ]
+  },
+  {
+   "term": "Phishing",
+   "definition": "A message engineered to make you enter credentials on a fake page or hand over a code. Verify out of band — never through a link in the message.",
+   "hall": "civic",
+   "modules": [
+    "civic/digital-safety-and-privacy",
+    "money/scams-and-consumer-rights"
+   ]
+  },
+  {
+   "term": "Physiological sigh",
+   "definition": "Two inhales through the nose then one long slow exhale. The fastest reliable way to lower physiological arousal, and it works anywhere.",
+   "hall": "mind",
+   "modules": [
+    "mind/emotions-and-regulation"
+   ]
+  },
+  {
+   "term": "Planning fallacy",
+   "definition": "Systematically underestimating how long things take. Double your estimate and it will still often be short.",
+   "hall": "meaning",
+   "modules": [
+    "meaning/time-and-mortality",
+    "craft/making-things"
+   ]
+  },
+  {
+   "term": "Policy resistance",
+   "definition": "A system holding its state because multiple actors pull towards their own goals. Push one and the others compensate.",
+   "hall": "systems",
+   "modules": [
+    "systems/systems-thinking",
+    "civic/how-power-works"
+   ]
+  },
+  {
+   "term": "Postpartum psychosis",
+   "definition": "A rare, rapid-onset psychiatric emergency in the days after birth, with confusion, hallucinations or grandiosity. Requires immediate medical help.",
+   "hall": "passages",
+   "modules": [
+    "passages/becoming-a-parent"
+   ]
+  },
+  {
+   "term": "Pre-mortem",
+   "definition": "Imagining a decision has already failed and asking why, before committing. Surfaces risks that optimistic planning hides.",
+   "hall": "mind",
+   "modules": [
+    "mind/thinking-clearly",
+    "systems/systems-thinking"
+   ]
+  },
+  {
+   "term": "Prepayment meter",
+   "definition": "A utility meter paid in advance, usually at a higher unit cost. Often switchable, and worth checking on any new tenancy.",
+   "hall": "home",
+   "modules": [
+    "passages/moving-out",
+    "home/housing-and-renting"
+   ]
+  },
+  {
+   "term": "Preprint",
+   "definition": "A paper published before peer review. Fast and useful, and not yet vetted.",
+   "hall": "systems",
+   "modules": [
+    "systems/science-and-evidence"
+   ]
+  },
+  {
+   "term": "Priority debt",
+   "definition": "A debt where non-payment costs you something essential — your home, your energy supply, your liberty. Paid first regardless of interest rate or how loud the letters are.",
+   "hall": "money",
+   "modules": [
+    "money/debt-and-credit"
+   ]
+  },
+  {
+   "term": "Probate",
+   "definition": "The legal process of administering someone's estate after death. More work than people expect, and much easier with a list of accounts.",
+   "hall": "passages",
+   "modules": [
+    "passages/ageing-and-the-end"
+   ]
+  },
+  {
+   "term": "Probation period",
+   "definition": "An initial stretch with shorter notice and sometimes reduced benefits. It does not remove statutory rights such as minimum wage or protection from discrimination.",
+   "hall": "work",
+   "modules": [
+    "work/workplace-rights",
+    "passages/starting-work"
+   ]
+  },
+  {
+   "term": "Process",
+   "definition": "A running program, as opposed to the file it was loaded from. A file has no power until something executes it.",
+   "hall": "systems",
+   "modules": [
+    "systems/how-computers-work"
+   ]
+  },
+  {
+   "term": "Professional indemnity insurance",
+   "definition": "Cover for claims that your advice or work caused a client loss. Compulsory in some professions and prudent in most.",
+   "hall": "work",
+   "modules": [
+    "work/self-employment"
+   ]
+  },
+  {
+   "term": "Progressive overload",
+   "definition": "Doing slightly more than last time — more weight, reps or control. The entire principle behind getting stronger.",
+   "hall": "body",
+   "modules": [
+    "body/movement-and-strength"
+   ]
+  },
+  {
+   "term": "Progressive taxation",
+   "definition": "Higher rates apply only to income above each threshold, not to your whole income. This is why a pay rise can never leave you worse off through tax alone.",
+   "hall": "money",
+   "modules": [
+    "money/tax-and-payslips",
+    "systems/numbers-and-statistics"
+   ]
+  },
+  {
+   "term": "Prolonged grief disorder",
+   "definition": "Persistent, intense, functionally disabling grief beyond many months. A recognised clinical category, and treatable.",
+   "hall": "mind",
+   "modules": [
+    "meaning/grief-and-loss",
+    "mind/mental-health-and-getting-help"
+   ]
+  },
+  {
+   "term": "Protected characteristic",
+   "definition": "A ground on which discrimination is prohibited: age, disability, gender reassignment, marriage or civil partnership, pregnancy and maternity, race, religion or belief, sex, sexual orientation.",
+   "hall": "work",
+   "modules": [
+    "work/workplace-rights",
+    "civic/rights-and-the-law"
+   ]
+  },
+  {
+   "term": "Prototype",
+   "definition": "The cheapest version that makes contact with reality. Paper before code, cardboard before wood, outline before chapters.",
+   "hall": "craft",
+   "modules": [
+    "craft/making-things"
+   ]
+  },
+  {
+   "term": "Psychological detachment",
+   "definition": "Being genuinely off duty rather than merely away from work. The studied ingredient that makes recovery work.",
+   "hall": "meaning",
+   "modules": [
+    "meaning/rest-and-play"
+   ]
+  },
+  {
+   "term": "Public liability insurance",
+   "definition": "Cover for injury or damage caused to other people or their property by your work. The baseline policy for most trades.",
+   "hall": "work",
+   "modules": [
+    "work/self-employment"
+   ]
+  },
+  {
+   "term": "Publication bias",
+   "definition": "Positive and novel results getting published while null results do not, so the literature systematically overstates effects.",
+   "hall": "systems",
+   "modules": [
+    "systems/science-and-evidence"
+   ]
+  },
+  {
+   "term": "Publicity test",
+   "definition": "Would you be content for your actual reasoning to be published? Hidden reasoning is the reliable warning sign.",
+   "hall": "meaning",
+   "modules": [
+    "meaning/ethics-in-practice"
+   ]
+  },
+  {
+   "term": "RAM",
+   "definition": "Fast volatile memory holding what a program is currently working with. Lost on power off, and distinct from storage.",
+   "hall": "systems",
+   "modules": [
+    "systems/how-computers-work"
+   ]
+  },
+  {
+   "term": "Randomised controlled trial",
+   "definition": "A study allocating participants to groups by chance, which distributes unknown confounders evenly and so can support causal claims.",
+   "hall": "systems",
+   "modules": [
+    "systems/science-and-evidence"
+   ]
+  },
+  {
+   "term": "Reappraisal",
+   "definition": "Genuinely reframing a situation, which lowers physiological load. Distinct from suppression, which raises it.",
+   "hall": "mind",
+   "modules": [
+    "mind/emotions-and-regulation"
+   ]
+  },
+  {
+   "term": "Reasonable adjustment",
+   "definition": "A change an employer must make so a disabled worker is not disadvantaged — equipment, hours, duties, environment. A legal duty, not a favour.",
+   "hall": "work",
+   "modules": [
+    "work/workplace-rights"
+   ]
+  },
+  {
+   "term": "Recovery position",
+   "definition": "Rolling an unconscious but breathing person onto their side so the airway stays clear. The default while waiting for help.",
+   "hall": "body",
+   "modules": [
+    "body/first-aid-and-emergencies"
+   ]
+  },
+  {
+   "term": "Register",
+   "definition": "The level of formality a situation calls for. A tribunal letter, a funding bid and a text to a friend have different rules and all reward clarity.",
+   "hall": "craft",
+   "modules": [
+    "craft/writing-clearly"
+   ]
+  },
+  {
+   "term": "Regression to the mean",
+   "definition": "The tendency of extreme results to be followed by less extreme ones for statistical reasons alone. Masquerades as the intervention having worked.",
+   "hall": "systems",
+   "modules": [
+    "systems/numbers-and-statistics"
+   ]
+  },
+  {
+   "term": "Regulatory capture",
+   "definition": "The drift by which a regulator comes to see the industry's interests as its own. A normal institutional failure mode rather than a conspiracy.",
+   "hall": "civic",
+   "modules": [
+    "civic/how-power-works",
+    "systems/systems-thinking"
+   ]
+  },
+  {
+   "term": "Reinforcing loop",
+   "definition": "Feedback that amplifies — compound interest, viral spread, accumulating advantage.",
+   "hall": "systems",
+   "modules": [
+    "systems/systems-thinking"
+   ]
+  },
+  {
+   "term": "Relative risk",
+   "definition": "A change expressed as a proportion of the original risk — up 50%. Used precisely because it sounds larger than the absolute change behind it.",
+   "hall": "systems",
+   "modules": [
+    "systems/numbers-and-statistics"
+   ]
+  },
+  {
+   "term": "Repair attempt",
+   "definition": "Any move that de-escalates mid-conflict — humour, a hand, let me start again. Whether repair attempts are accepted matters more than the argument's content.",
+   "hall": "people",
+   "modules": [
+    "people/conflict-and-repair"
+   ]
+  },
+  {
+   "term": "Replication crisis",
+   "definition": "The finding that a substantial share of published results do not reproduce. A reason to treat single striking studies as hypotheses.",
+   "hall": "systems",
+   "modules": [
+    "systems/science-and-evidence"
+   ]
+  },
+  {
+   "term": "Respite",
+   "definition": "Planned time away from caring. Part of a care plan rather than an indulgence, because carer breakdown harms the person cared for too.",
+   "hall": "passages",
+   "modules": [
+    "passages/caring-for-someone"
+   ]
+  },
+  {
+   "term": "Retaliatory eviction",
+   "definition": "Eviction in response to a tenant complaining about conditions. Restricted in some jurisdictions, which is why complaints should always be in writing and dated.",
+   "hall": "home",
+   "modules": [
+    "home/housing-and-renting"
+   ]
+  },
+  {
+   "term": "Retention period",
+   "definition": "How long you must keep a document. Tax records six years; property papers for the duration plus six; anything in dispute, indefinitely.",
+   "hall": "home",
+   "modules": [
+    "home/admin-and-paperwork"
+   ]
+  },
+  {
+   "term": "Retrieval practice",
+   "definition": "Pulling information out of memory rather than putting it in again. Far more effective than re-reading, and it feels harder while you do it.",
+   "hall": "mind",
+   "modules": [
+    "mind/learning-how-to-learn"
+   ]
+  },
+  {
+   "term": "Retrieval-augmented generation",
+   "definition": "Giving a model live documents to work from. Better grounded, and still only as good as its summary of what it found.",
+   "hall": "systems",
+   "modules": [
+    "systems/ai-literacy"
+   ]
+  },
+  {
+   "term": "Revealed values",
+   "definition": "What your calendar and bank statement show you actually value, as distinct from what you say you value. The useful diagnostic.",
+   "hall": "meaning",
+   "modules": [
+    "meaning/purpose-and-values"
+   ]
+  },
+  {
+   "term": "Right to repair",
+   "definition": "Legislation requiring manufacturers to make parts, tools and information available. Expanding because repair had been systematically restricted.",
+   "hall": "earth",
+   "modules": [
+    "earth/where-things-come-from",
+    "home/repairs-and-maintenance"
+   ]
+  },
+  {
+   "term": "Rising damp",
+   "definition": "Groundwater drawn up through masonry. Genuinely uncommon, frequently diagnosed by people selling the remedy.",
+   "hall": "home",
+   "modules": [
+    "home/repairs-and-maintenance"
+   ]
+  },
+  {
+   "term": "Route card",
+   "definition": "A note of where you are going, which way, when you will be back and who with, left with someone who would notice. The most effective free safety measure available.",
+   "hall": "earth",
+   "modules": [
+    "earth/wilderness-basics"
+   ]
+  },
+  {
+   "term": "Rule of 70",
+   "definition": "Divide 70 by a growth rate to get the approximate doubling time. The fastest way to feel what compounding does.",
+   "hall": "systems",
+   "modules": [
+    "systems/numbers-and-statistics",
+    "money/saving-and-investing"
+   ]
+  },
+  {
+   "term": "Rumination",
+   "definition": "Repeatedly retelling the story of a difficulty. What extends an emotional surge from minutes into hours.",
+   "hall": "mind",
+   "modules": [
+    "mind/emotions-and-regulation"
+   ]
+  },
+  {
+   "term": "Safer sleep",
+   "definition": "Evidence-based infant sleep guidance: on the back, in their own clear flat space, in your room for six months, never on a sofa. Saves lives and is specific.",
+   "hall": "passages",
+   "modules": [
+    "passages/becoming-a-parent"
+   ]
+  },
+  {
+   "term": "Safety plan",
+   "definition": "A written plan made while well: warning signs, what helps, who to call, how to make your environment safer, and reasons to stay. Give a copy to someone.",
+   "hall": "mind",
+   "modules": [
+    "mind/mental-health-and-getting-help"
+   ]
+  },
+  {
+   "term": "Salary sacrifice",
+   "definition": "Giving up gross pay for a benefit — usually pension — which reduces the tax and social insurance charged on it.",
+   "hall": "money",
+   "modules": [
+    "money/tax-and-payslips"
+   ]
+  },
+  {
+   "term": "Satiety",
+   "definition": "The feeling of having eaten enough. Protein, fibre and volume raise it; ultra-processed formulations are built to bypass it.",
+   "hall": "body",
+   "modules": [
+    "body/food-and-nutrition"
+   ]
+  },
+  {
+   "term": "Scope creep",
+   "definition": "Work expanding beyond what was agreed and paid for. Prevented by writing the scope down, not by goodwill.",
+   "hall": "work",
+   "modules": [
+    "work/self-employment",
+    "craft/making-things"
+   ]
+  },
+  {
+   "term": "Self-assessment",
+   "definition": "Declaring and paying your own tax, required if you are self-employed or have untaxed income. Deadlines carry automatic penalties.",
+   "hall": "money",
+   "modules": [
+    "work/self-employment",
+    "money/tax-and-payslips"
+   ]
+  },
+  {
+   "term": "Settlement agreement",
+   "definition": "A contract ending an employment claim in exchange for payment. Requires independent advice to be binding, which the employer usually pays for.",
+   "hall": "work",
+   "modules": [
+    "work/workplace-rights"
+   ]
+  },
+  {
+   "term": "Signposting",
+   "definition": "Telling a listener what is coming, delivering it, then reminding them what you said. A reader can re-read; a listener cannot.",
+   "hall": "craft",
+   "modules": [
+    "craft/speaking-and-presenting"
+   ]
+  },
+  {
+   "term": "SIM swap",
+   "definition": "An attacker taking control of your phone number to intercept SMS codes. The reason app-based two-factor beats text messages.",
+   "hall": "civic",
+   "modules": [
+    "civic/digital-safety-and-privacy"
+   ]
+  },
+  {
+   "term": "Sinking fund",
+   "definition": "Money saved monthly for a known annual cost — insurance, Christmas, a car service. Turns a predictable shock into a non-event.",
+   "hall": "money",
+   "modules": [
+    "money/budgeting-and-cashflow"
+   ]
+  },
+  {
+   "term": "Sinking the plate",
+   "definition": "Kitchen shorthand for crowding a pan so food steams instead of browning. The commonest cause of bland home cooking.",
+   "hall": "home",
+   "modules": [
+    "home/cooking-without-recipes"
+   ]
+  },
+  {
+   "term": "Sleep apnoea",
+   "definition": "Repeated interruption of breathing during sleep, often signalled by heavy snoring and waking unrefreshed. Treatable, and genuinely dangerous untreated.",
+   "hall": "body",
+   "modules": [
+    "body/sleep"
+   ]
+  },
+  {
+   "term": "Sleep debt",
+   "definition": "Accumulated shortfall from too little sleep. Partially repayable, and a weekend lie-in also delays your clock and worsens Monday.",
+   "hall": "body",
+   "modules": [
+    "body/sleep"
+   ]
+  },
+  {
+   "term": "Sleep pressure",
+   "definition": "The build-up of adenosine that makes you sleepy the longer you are awake. Caffeine blocks the signal without removing the tiredness.",
+   "hall": "body",
+   "modules": [
+    "body/sleep"
+   ]
+  },
+  {
+   "term": "Snowball method",
+   "definition": "Paying off the smallest balance first. Costs slightly more in interest and has better completion rates, because early wins keep people going.",
+   "hall": "money",
+   "modules": [
+    "money/debt-and-credit"
+   ]
+  },
+  {
+   "term": "Soft start-up",
+   "definition": "Opening a difficult conversation with your own feeling and need rather than an accusation. The first sixty seconds predict the rest.",
+   "hall": "people",
+   "modules": [
+    "people/conflict-and-repair"
+   ]
+  },
+  {
+   "term": "Sole trader",
+   "definition": "The simplest self-employed structure: you and the business are the same legal person, so business debts are personal debts.",
+   "hall": "work",
+   "modules": [
+    "work/self-employment"
+   ]
+  },
+  {
+   "term": "Spaced repetition",
+   "definition": "Spreading study over increasing intervals so you forget a little and recover it. Produces dramatically more durable memory than cramming the same total hours.",
+   "hall": "mind",
+   "modules": [
+    "mind/learning-how-to-learn"
+   ]
+  },
+  {
+   "term": "STAR method",
+   "definition": "Situation, Task, Action, Result — the structure for answering behavioural interview questions. Keep Action longest; it is the only part about you.",
+   "hall": "work",
+   "modules": [
+    "work/applications-and-interviews"
+   ]
+  },
+  {
+   "term": "Statement of terms",
+   "definition": "The written summary of your job's terms that most jurisdictions require on or before day one. If you never received one, that is itself a breach.",
+   "hall": "work",
+   "modules": [
+    "work/workplace-rights",
+    "passages/starting-work"
+   ]
+  },
+  {
+   "term": "Statistical significance",
+   "definition": "That data would be unlikely under the null hypothesis. Says nothing about effect size or whether the finding matters.",
+   "hall": "systems",
+   "modules": [
+    "systems/science-and-evidence",
+    "systems/numbers-and-statistics"
+   ]
+  },
+  {
+   "term": "Statutory instrument",
+   "definition": "Detailed law made by ministers under powers granted by an Act. Where a great deal of the rules that affect you actually live, with minimal scrutiny.",
+   "hall": "civic",
+   "modules": [
+    "civic/how-power-works"
+   ]
+  },
+  {
+   "term": "Steelmanning",
+   "definition": "Stating the strongest version of a position you disagree with, and getting the other person to confirm you have it right, before responding.",
+   "hall": "mind",
+   "modules": [
+    "mind/thinking-clearly",
+    "people/conflict-and-repair"
+   ]
+  },
+  {
+   "term": "Stock",
+   "definition": "An accumulation — water in a bath, debt, trust, skill, carbon in the atmosphere. Cannot be changed instantly, only through its flows.",
+   "hall": "systems",
+   "modules": [
+    "systems/systems-thinking"
+   ]
+  },
+  {
+   "term": "Stonewalling",
+   "definition": "Withdrawing and shutting down during conflict. Legible to the other person, corrosive over time, and different from a stated pause.",
+   "hall": "people",
+   "modules": [
+    "people/conflict-and-repair"
+   ]
+  },
+  {
+   "term": "STOP protocol",
+   "definition": "Stop, Think, Observe, Plan. What to do the moment you realise you are lost, instead of continuing to move while disoriented.",
+   "hall": "earth",
+   "modules": [
+    "earth/wilderness-basics"
+   ]
+  },
+  {
+   "term": "Stopcock",
+   "definition": "The valve that shuts off water to your home, often under the kitchen sink. Find it before you need it; in a leak, thirty seconds matters.",
+   "hall": "home",
+   "modules": [
+    "home/repairs-and-maintenance"
+   ]
+  },
+  {
+   "term": "Story-topping",
+   "definition": "Responding to someone's experience with your own, larger version. Feels like connection, reads as competition.",
+   "hall": "people",
+   "modules": [
+    "people/conversation-and-listening"
+   ]
+  },
+  {
+   "term": "Subject access request",
+   "definition": "A statutory right to demand a copy of the personal data an organisation holds about you, usually free and time-limited for response.",
+   "hall": "civic",
+   "modules": [
+    "civic/digital-safety-and-privacy",
+    "civic/rights-and-the-law"
+   ]
+  },
+  {
+   "term": "Suboptimisation",
+   "definition": "Improving a part at the expense of the whole. Every department hitting target while the organisation fails.",
+   "hall": "systems",
+   "modules": [
+    "systems/systems-thinking"
+   ]
+  },
+  {
+   "term": "Sunk cost fallacy",
+   "definition": "Continuing because of what you have already spent. Past cost is information, never a reason.",
+   "hall": "mind",
+   "modules": [
+    "mind/thinking-clearly"
+   ]
+  },
+  {
+   "term": "Surrogate outcome",
+   "definition": "A measurable marker standing in for what you actually care about — cholesterol rather than heart attacks. Frequently improved by treatments that change nothing that matters.",
+   "hall": "body",
+   "modules": [
+    "systems/science-and-evidence",
+    "body/navigating-healthcare"
+   ]
+  },
+  {
+   "term": "Survivorship bias",
+   "definition": "Seeing only what survived. The failures did the same things and are invisible, which is why success advice is unreliable.",
+   "hall": "mind",
+   "modules": [
+    "mind/thinking-clearly",
+    "systems/numbers-and-statistics"
+   ]
+  },
+  {
+   "term": "Swipe file",
+   "definition": "A collection of work you admire, kept to study its construction. Copying a paragraph by hand teaches rhythm the way scales teach music.",
+   "hall": "craft",
+   "modules": [
+    "craft/writing-clearly",
+    "craft/creativity-and-practice"
+   ]
+  },
+  {
+   "term": "Systematic review",
+   "definition": "A structured synthesis of all studies meeting stated criteria. The strongest ordinary evidence available, and usually free to read in summary.",
+   "hall": "systems",
+   "modules": [
+    "systems/science-and-evidence"
+   ]
+  },
+  {
+   "term": "Taste gap",
+   "definition": "The stretch where you can recognise good work but cannot yet make it. A normal stage, and the most common point at which people quit.",
+   "hall": "craft",
+   "modules": [
+    "craft/creativity-and-practice"
+   ]
+  },
+  {
+   "term": "Tax code",
+   "definition": "The instruction telling your employer how much tax to deduct. A wrong code is the most common cause of overpaying tax, and refunds are usually reclaimable for several past years.",
+   "hall": "money",
+   "modules": [
+    "money/tax-and-payslips"
+   ]
+  },
+  {
+   "term": "Tax wrapper",
+   "definition": "An account that shelters investments from tax — an ISA or pension in the UK, a 401(k) or IRA in the US. Using the wrapper is usually worth more than clever investment selection.",
+   "hall": "money",
+   "modules": [
+    "money/saving-and-investing",
+    "money/tax-and-payslips"
+   ]
+  },
+  {
+   "term": "Tenancy agreement",
+   "definition": "The contract governing your right to occupy a home. Probably the largest contract you will sign before a mortgage, and most people sign it unread.",
+   "hall": "home",
+   "modules": [
+    "home/housing-and-renting"
+   ]
+  },
+  {
+   "term": "Thin file",
+   "definition": "Having too little borrowing history to score, which lenders treat as risk. Common for young adults and recent arrivals, and fixed by time plus being on the electoral register.",
+   "hall": "money",
+   "modules": [
+    "money/debt-and-credit",
+    "passages/becoming-an-adult"
+   ]
+  },
+  {
+   "term": "Threat model",
+   "definition": "An explicit statement of who you are protecting what from. Without one, security advice is either paranoid or useless.",
+   "hall": "civic",
+   "modules": [
+    "civic/digital-safety-and-privacy"
+   ]
+  },
+  {
+   "term": "Time horizon",
+   "definition": "How long until you need the money. It decides the asset: cash for under five years, broad equities for twenty.",
+   "hall": "money",
+   "modules": [
+    "money/saving-and-investing"
+   ]
+  },
+  {
+   "term": "TLS",
+   "definition": "The encryption behind the padlock icon. It protects the connection and authenticates the server; it says nothing about whether the site is honest.",
+   "hall": "systems",
+   "modules": [
+    "systems/how-computers-work",
+    "civic/digital-safety-and-privacy"
+   ]
+  },
+  {
+   "term": "Tragedy of the commons",
+   "definition": "Depletion of a shared resource when each user gains individually from taking more. Solved by rules, ownership or norms, not by exhortation.",
+   "hall": "systems",
+   "modules": [
+    "systems/systems-thinking",
+    "earth/climate-literacy"
+   ]
+  },
+  {
+   "term": "Training cut-off",
+   "definition": "The date after which a model has no knowledge, unless it is retrieving live sources.",
+   "hall": "systems",
+   "modules": [
+    "systems/ai-literacy"
+   ]
+  },
+  {
+   "term": "Transistor",
+   "definition": "An electrical switch. Combine enough of them and you have logic, arithmetic, memory, and eventually every computer that has ever existed.",
+   "hall": "systems",
+   "modules": [
+    "systems/how-computers-work"
+   ]
+  },
+  {
+   "term": "Trap",
+   "definition": "The U-bend directly under a sink, which holds water to block drain smells and catches almost every blockage. It unscrews.",
+   "hall": "home",
+   "modules": [
+    "home/repairs-and-maintenance"
+   ]
+  },
+  {
+   "term": "Triage",
+   "definition": "Sorting by clinical urgency rather than arrival order. Downplaying symptoms to be polite is how people get triaged too low.",
+   "hall": "body",
+   "modules": [
+    "body/navigating-healthcare"
+   ]
+  },
+  {
+   "term": "Tribunal",
+   "definition": "A specialist forum designed to be used without a lawyer — employment, welfare, immigration, special educational needs. Deadlines are short and strictly enforced.",
+   "hall": "civic",
+   "modules": [
+    "civic/rights-and-the-law",
+    "work/workplace-rights"
+   ]
+  },
+  {
+   "term": "Two-factor authentication",
+   "definition": "A second proof of identity beyond your password, usually an app code or hardware key. Removes most realistic account compromise. Never read a code to anyone.",
+   "hall": "civic",
+   "modules": [
+    "civic/digital-safety-and-privacy"
+   ]
+  },
+  {
+   "term": "Ultra-processed food",
+   "definition": "Industrially formulated food engineered to override satiety. The problem is the design rather than any single ingredient.",
+   "hall": "body",
+   "modules": [
+    "body/food-and-nutrition"
+   ]
+  },
+  {
+   "term": "Unlawful deduction",
+   "definition": "Money taken from your wages without a contractual or statutory basis — till shortfalls, breakages, training costs. Recoverable, with short deadlines.",
+   "hall": "money",
+   "modules": [
+    "work/workplace-rights",
+    "money/tax-and-payslips"
+   ]
+  },
+  {
+   "term": "Use-by versus best-before",
+   "definition": "Use-by is a safety deadline; best-before is a quality estimate. Confusing them is a major source of household food waste.",
+   "hall": "home",
+   "modules": [
+    "home/cooking-without-recipes",
+    "earth/where-things-come-from"
+   ]
+  },
+  {
+   "term": "Variable reward",
+   "definition": "Unpredictable rewards, which build far stronger habits than predictable ones. The mechanism shared by slot machines and social feeds.",
+   "hall": "mind",
+   "modules": [
+    "mind/attention-and-focus"
+   ]
+  },
+  {
+   "term": "Version control",
+   "definition": "Keeping earlier states of your work so you can go back. What makes bold experiments safe.",
+   "hall": "craft",
+   "modules": [
+    "craft/tools-and-craftsmanship",
+    "systems/how-computers-work"
+   ]
+  },
+  {
+   "term": "Virtue ethics",
+   "definition": "Asking what a person of good character would do, and what an act makes of you. Strong on a whole life; weak on adjudicating hard cases.",
+   "hall": "meaning",
+   "modules": [
+    "meaning/ethics-in-practice"
+   ]
+  },
+  {
+   "term": "Weak ties",
+   "definition": "Acquaintances rather than close friends. They hold information you do not and no competing claim on the same opportunities, which is why most jobs arrive through them.",
+   "hall": "work",
+   "modules": [
+    "work/finding-work",
+    "people/friendship-and-community"
+   ]
+  },
+  {
+   "term": "Whistleblowing",
+   "definition": "Reporting genuine wrongdoing through a protected route, which shields you from dismissal or detriment for having reported it.",
+   "hall": "work",
+   "modules": [
+    "work/workplace-rights",
+    "meaning/ethics-in-practice"
+   ]
+  },
+  {
+   "term": "Winnable ask",
+   "definition": "A specific, attributable demand a named person has the power to grant. Campaigns without one become general grievance.",
+   "hall": "civic",
+   "modules": [
+    "civic/organising-and-advocacy"
+   ]
+  },
+  {
+   "term": "Young carer",
+   "definition": "A child or young person providing unpaid care. Large in number, usually invisible, with specific rights at school and from the local authority.",
+   "hall": "passages",
+   "modules": [
+    "passages/caring-for-someone"
+   ]
+  },
+  {
+   "term": "Zero-hours contract",
+   "definition": "An arrangement with no guaranteed hours. Still carries minimum wage, holiday pay and rest break rights for anyone with worker status.",
+   "hall": "work",
+   "modules": [
+    "work/workplace-rights"
+   ]
+  }
+ ]
+}

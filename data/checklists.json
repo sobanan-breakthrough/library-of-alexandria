@@ -1,0 +1,403 @@
+{
+ "checklists": [
+  {
+   "id": "first-week-adult",
+   "title": "The adulthood starter set",
+   "hall": "passages",
+   "modules": [
+    "passages/becoming-an-adult"
+   ],
+   "blurb": "Everything nobody sends you a list for. Most of it is free and takes minutes.",
+   "items": [
+    "Register to vote at your current address",
+    "Register with a local GP practice",
+    "Register with a local dentist",
+    "Find your National Insurance / social security number and store it",
+    "Open a current account and a separate savings account",
+    "Put every essential document in one folder (ID, birth certificate, qualifications)",
+    "Photograph your ID and store a copy somewhere other than your phone",
+    "Check your tax code against your circumstances",
+    "Set up a password manager",
+    "Turn on two-factor authentication for your email",
+    "Write your one-page emergency sheet and give a copy to someone",
+    "Run a free benefits and entitlements check",
+    "Read one contract you have signed, all the way through",
+    "Learn five meals, one wash cycle and one repair"
+   ]
+  },
+  {
+   "id": "move-in-day",
+   "title": "Move-in day",
+   "hall": "home",
+   "modules": [
+    "passages/moving-out",
+    "home/housing-and-renting"
+   ],
+   "blurb": "Thirty minutes of work on day one that decides your deposit dispute two years later.",
+   "items": [
+    "Video a continuous walk-through, narrating the date and every defect",
+    "Photograph every room wide, plus close-ups of all existing damage",
+    "Photograph gas, electricity and water meter readings, legibly",
+    "Photograph appliance model numbers and the boiler service label",
+    "Test every smoke alarm and the carbon monoxide alarm",
+    "Email the whole set to yourself and the landlord, same day",
+    "Confirm the deposit is in a protection scheme and get the reference",
+    "Locate and label the water stopcock",
+    "Locate the consumer unit and identify the main isolator",
+    "Locate the gas emergency control valve",
+    "Set up utilities in your name from the move-in date",
+    "Set up broadband (book early — installation can take weeks)",
+    "Check whether it is a prepayment meter and whether you can switch",
+    "Arrange contents insurance",
+    "Register for council tax and check for any discount you qualify for",
+    "Update your address: bank, employer, doctor, licence, electoral roll",
+    "Introduce yourself to one neighbour",
+    "Diarise the end of the fixed term, three months ahead"
+   ]
+  },
+  {
+   "id": "job-application",
+   "title": "Before you send the application",
+   "hall": "work",
+   "modules": [
+    "work/applications-and-interviews",
+    "work/finding-work"
+   ],
+   "blurb": "Ten minutes of checks that move you from the reject pile to the maybe pile.",
+   "items": [
+    "Taken the advert's five requirements and written one piece of evidence against each",
+    "Mirrored the advert's exact keywords, not synonyms",
+    "Led each role with achievements and numbers, not duties",
+    "Cut it to two pages (one if early career)",
+    "Removed tables, columns, headers and graphics that parsers mangle",
+    "Named the file professionally: Surname-Firstname-CV-Role.pdf",
+    "Written a one-page letter naming this organisation specifically",
+    "Researched what they do, a recent change, and the language they use",
+    "Checked every date and every claim is true",
+    "Read the whole thing aloud once",
+    "Asked one other person to read it",
+    "Diarised a single polite follow-up for one week from now"
+   ]
+  },
+  {
+   "id": "interview-prep",
+   "title": "Interview preparation",
+   "hall": "work",
+   "modules": [
+    "work/applications-and-interviews",
+    "craft/speaking-and-presenting"
+   ],
+   "blurb": "The night before, and the hour before.",
+   "items": [
+    "Six stories written out: success, failure, conflict, leadership, learning, pressure",
+    "Each story rehearsed aloud to about 90 seconds",
+    "'Tell me about yourself' rehearsed to 90 seconds, without notes",
+    "Three researched questions to ask them",
+    "An answer for your biggest gap or weakness, with what you did about it",
+    "Salary band researched, with a source",
+    "Route and travel time checked, plus a fallback",
+    "Name and job title of who you are meeting",
+    "Printed copy of your CV and the job advert",
+    "For video: camera at eye height, light on your face, background checked, audio tested",
+    "Outfit tried on, clean and fitting — not discovered on the morning",
+    "Thank-you email drafted in advance, ready to personalise"
+   ]
+  },
+  {
+   "id": "money-triage",
+   "title": "Money emergency triage",
+   "hall": "money",
+   "modules": [
+    "money/debt-and-credit",
+    "money/budgeting-and-cashflow"
+   ],
+   "blurb": "When there is not enough. In order — stabilise before you optimise.",
+   "items": [
+    "List every debt: who, how much, interest rate, minimum payment",
+    "Mark which are priority debts (home, energy, council tax, court fines, tax)",
+    "Work out your bare-bones monthly survival number",
+    "Call a free debt charity — StepChange, National Debtline or Citizens Advice",
+    "Ask about statutory breathing space if you are being chased",
+    "Run a benefits and entitlements calculator — large sums go unclaimed",
+    "Contact priority creditors first, in writing, and offer what you can sustain",
+    "Ask every non-priority creditor for an interest freeze",
+    "Cancel any subscription you cannot justify this month",
+    "Check whether you qualify for a hardship fund, energy grant or council support",
+    "Open a separate account for bills so essentials cannot be spent",
+    "Do not borrow to pay borrowing, and do not pay for debt advice"
+   ]
+  },
+  {
+   "id": "annual-money-review",
+   "title": "The annual money hour",
+   "hall": "money",
+   "modules": [
+    "home/admin-and-paperwork",
+    "money/saving-and-investing"
+   ],
+   "blurb": "Same date every year. Probably the highest hourly rate you will ever earn.",
+   "items": [
+    "Home, car and travel insurance: get competing quotes, cancel auto-renewal",
+    "Broadband and mobile: check you are out of contract and re-quote",
+    "Energy tariff: compare, and check your meter readings are actual not estimated",
+    "Every subscription listed from the statement, not from memory",
+    "Savings interest rate checked against current best-buy",
+    "Pension: contribution level, employer match captured in full, fund fee checked",
+    "Credit report pulled and errors challenged",
+    "Tax code checked; refund claimed if owed",
+    "National Insurance / social security record checked for gaps",
+    "Benefits entitlement re-checked (circumstances change)",
+    "Will reviewed after any marriage, birth, death or move",
+    "Emergency fund topped back up to target"
+   ]
+  },
+  {
+   "id": "emergency-kit",
+   "title": "The home emergency kit",
+   "hall": "body",
+   "modules": [
+    "body/first-aid-and-emergencies",
+    "home/repairs-and-maintenance"
+   ],
+   "blurb": "Assembled once, checked yearly. Cheap, and useless if you buy it during the emergency.",
+   "items": [
+    "Nitrile gloves",
+    "Large sterile dressings and a bandage",
+    "Adhesive plasters, various sizes",
+    "Triangular bandage",
+    "Foil survival blanket",
+    "Tweezers and blunt-nosed scissors",
+    "Digital thermometer",
+    "Antiseptic wipes",
+    "Any prescribed emergency medication, in date (inhaler, adrenaline auto-injector)",
+    "Head torch with working batteries",
+    "Battery or wind-up radio",
+    "Bottled water and three days of food that needs no cooking",
+    "Power bank, charged",
+    "Printed copy of your emergency sheet and key phone numbers",
+    "Spare keys with a trusted neighbour",
+    "Whistle",
+    "Checked and restocked on a fixed date each year"
+   ]
+  },
+  {
+   "id": "digital-hardening",
+   "title": "Digital hardening, in order of value",
+   "hall": "civic",
+   "modules": [
+    "civic/digital-safety-and-privacy"
+   ],
+   "blurb": "An afternoon that removes the overwhelming majority of realistic risk.",
+   "items": [
+    "Install a password manager and memorise one long passphrase",
+    "Change your email password to a unique generated one",
+    "Turn on app-based two-factor authentication for email",
+    "Turn on two-factor for banking and anything holding money",
+    "Print or write recovery codes and store them offline",
+    "Check your addresses on Have I Been Pwned and change anything exposed",
+    "Set up automatic backup for photos and documents",
+    "Add a second backup copy that is off-site",
+    "Turn on full-disk encryption and a screen lock on laptop and phone",
+    "Enable find-my-device and remote wipe",
+    "Audit app permissions: location, microphone, camera, contacts",
+    "Delete accounts you no longer use",
+    "Ask your mobile provider for a SIM-swap block or account PIN",
+    "Update every device and turn on automatic updates",
+    "Agree a family safe word for urgent money requests"
+   ]
+  },
+  {
+   "id": "leaving-hospital",
+   "title": "Leaving hospital or a diagnosis appointment",
+   "hall": "body",
+   "modules": [
+    "body/navigating-healthcare",
+    "passages/caring-for-someone"
+   ],
+   "blurb": "What to have written down before you walk out, while someone is still there to ask.",
+   "items": [
+    "The diagnosis, spelled out, in writing",
+    "What the plan is, and what happens next",
+    "Which medications, what dose, how long, and what they are for",
+    "Which medications to stop, and whether they need tapering",
+    "What symptoms mean 'come back urgently'",
+    "Who to phone with questions, and their hours",
+    "Whether a follow-up is booked, and when",
+    "What to do about work, driving, lifting or alcohol",
+    "Whether a carer's assessment or home support has been considered",
+    "A copy of the discharge summary or clinic letter",
+    "Whether anything needs to go to your GP, and whether it has been sent",
+    "What you should not do while you wait"
+   ]
+  },
+  {
+   "id": "before-you-sign",
+   "title": "Before you sign anything",
+   "hall": "civic",
+   "modules": [
+    "civic/rights-and-the-law",
+    "home/housing-and-renting",
+    "work/workplace-rights"
+   ],
+   "blurb": "A universal pause. Applies to tenancies, jobs, loans, phone contracts and settlement agreements.",
+   "items": [
+    "Read the whole thing, including anything in smaller type",
+    "Total cost identified, not the monthly figure",
+    "Length of commitment and the exit terms",
+    "What happens if you pay late or want to leave early",
+    "Automatic renewal or price escalation clauses",
+    "Any personal guarantee, or joint liability with someone else",
+    "What the other side must do, and by when",
+    "How disputes are resolved, and in which jurisdiction",
+    "Anything you were told verbally that is not in the document",
+    "Whether you are entitled to independent advice (and who pays for it)",
+    "Taken 24 hours where the other side is applying urgency",
+    "Kept a signed copy, and proof of what you were given"
+   ]
+  },
+  {
+   "id": "weekly-reset",
+   "title": "The weekly twenty minutes",
+   "hall": "home",
+   "modules": [
+    "home/admin-and-paperwork",
+    "money/budgeting-and-cashflow"
+   ],
+   "blurb": "Same day, same time. This is the habit that keeps small things from becoming letters.",
+   "items": [
+    "Open every piece of post and every official email",
+    "Decide for each: act now, file, or bin",
+    "Check balances and the next two weeks of bills",
+    "Look at what is coming in the calendar",
+    "Move any deadline into the calendar with a two-week reminder",
+    "Cancel or query one recurring cost",
+    "Write down next week's single most important task",
+    "Do one thing on a checklist you have started"
+   ]
+  },
+  {
+   "id": "day-pack",
+   "title": "The day pack that never gets unpacked",
+   "hall": "earth",
+   "modules": [
+    "earth/wilderness-basics",
+    "earth/weather-and-navigation"
+   ],
+   "blurb": "Built once. The point is that you stop deciding what to bring.",
+   "items": [
+    "Waterproof jacket that actually still keeps water out",
+    "Warm insulating layer, not cotton",
+    "Hat and gloves, all year",
+    "Head torch with fresh batteries",
+    "Whistle",
+    "Water, and a means of treating more",
+    "Food, including something you will still eat when miserable",
+    "Small first aid kit",
+    "Foil or bivvy survival bag",
+    "Paper map of the area and a compass",
+    "Fully charged phone plus a power bank",
+    "Sun protection and, if relevant, insect repellent",
+    "Route card left with someone who would notice",
+    "Checked and restocked after every trip"
+   ]
+  },
+  {
+   "id": "kitchen-shelf",
+   "title": "The twenty-item shelf",
+   "hall": "home",
+   "modules": [
+    "home/cooking-without-recipes"
+   ],
+   "blurb": "Stock these and you can make dinner without shopping or a recipe.",
+   "items": [
+    "Cooking oil",
+    "Vinegar (any) and lemons",
+    "Salt and black pepper",
+    "Tinned tomatoes",
+    "Tinned beans (two kinds)",
+    "Dried lentils",
+    "Rice",
+    "Pasta",
+    "Onions",
+    "Garlic",
+    "Stock cubes or paste",
+    "Two or three spice mixes you actually like",
+    "Frozen mixed vegetables",
+    "Frozen spinach",
+    "Eggs",
+    "Tinned fish",
+    "Hard cheese",
+    "Plain yoghurt",
+    "Bread (freezes well)",
+    "One sharp knife, kept sharp"
+   ]
+  },
+  {
+   "id": "caring-first-month",
+   "title": "The first month of caring for someone",
+   "hall": "passages",
+   "modules": [
+    "passages/caring-for-someone",
+    "passages/ageing-and-the-end"
+   ],
+   "blurb": "The paperwork that is easy now and impossible later.",
+   "items": [
+    "Call yourself a carer, on forms and to professionals",
+    "Request a needs assessment for the person you care for",
+    "Request a carer's assessment for yourself",
+    "Run a benefits check for both of you",
+    "Set up lasting power of attorney for finance, while capacity is clear",
+    "Set up lasting power of attorney for health and welfare",
+    "Ask about an advance decision and record their wishes",
+    "Get consent recorded so services can share information with you",
+    "Build one folder: conditions, medications and doses, consultants, appointments",
+    "Write an emergency plan for if you were suddenly unable to care",
+    "Tell your employer and ask about carer's leave and flexible working",
+    "Find your local carers' organisation and one peer group",
+    "Book respite before you need it",
+    "Keep your own GP and dental appointments"
+   ]
+  },
+  {
+   "id": "before-you-share",
+   "title": "Before you share it",
+   "hall": "civic",
+   "modules": [
+    "civic/media-and-information-literacy"
+   ],
+   "blurb": "Sixty seconds. Applies to the thing you are angriest about.",
+   "items": [
+    "Checked the date — is this actually recent?",
+    "Opened a new tab and searched the claim plus 'fact check'",
+    "Searched the outlet or account name to see who they are",
+    "Clicked through to the original study, document or footage",
+    "Checked whether the headline matches the source's own conclusion",
+    "Looked for the denominator behind any percentage",
+    "Reverse image searched anything striking",
+    "Noticed whether it made you feel indignant — and waited anyway",
+    "Asked whether you would share it if it targeted your own side"
+   ]
+  },
+  {
+   "id": "end-of-life-documents",
+   "title": "The four documents",
+   "hall": "passages",
+   "modules": [
+    "passages/ageing-and-the-end"
+   ],
+   "blurb": "Awkward for an afternoon. Not having them is awkward for years.",
+   "items": [
+    "A current will, reviewed after any marriage, divorce, birth or death",
+    "Lasting power of attorney for property and finance",
+    "Lasting power of attorney for health and welfare",
+    "An advance decision recording any treatment you would refuse",
+    "A letter of wishes: funeral, organ donation, who to tell",
+    "One list of accounts, policies, pensions, debts and subscriptions",
+    "Digital access: how someone reaches your email and photographs",
+    "Told at least one person where all of it is kept",
+    "Registered an organ donation preference and told your family",
+    "Had the conversation out loud with the people affected"
+   ]
+  }
+ ]
+}

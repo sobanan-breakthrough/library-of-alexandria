@@ -1,8 +1,10 @@
 # The curriculum
 
-_Generated from `data/curriculum.json` by `tools/build_index.py`. Do not edit by hand._
+_Generated from the files in `data/` by `tools/build_index.py`. Do not edit by hand._
 
 **12 halls · 63 modules · ~55 hours of reading · 8 pathways**
+
+Plus **294 glossary terms**, **315 self-check questions**, **16 checklists** (211 items), **26 templates**, **165 catalogued sources** and an **emergency directory** of 12 situations.
 
 Levels: **Foundation** — assume nothing · **Practical** — do it today · **Deep** — the model underneath.
 
@@ -297,3 +299,100 @@ Adulthood, moving out, starting work, parenthood, caring, ageing and the end.
 | [Ageing & The End](content/passages/ageing-and-the-end.md) | Deep | 55 min | Wills, wishes, decline, dying — the conversations to have early. |
 
 _6 modules · ~305 minutes_
+
+## Reference layers
+
+### Checklists
+
+| Checklist | Items | What it is for |
+| --- | --- | --- |
+| The adulthood starter set | 14 | Everything nobody sends you a list for. Most of it is free and takes minutes. |
+| Move-in day | 18 | Thirty minutes of work on day one that decides your deposit dispute two years later. |
+| Before you send the application | 12 | Ten minutes of checks that move you from the reject pile to the maybe pile. |
+| Interview preparation | 12 | The night before, and the hour before. |
+| Money emergency triage | 12 | When there is not enough. In order — stabilise before you optimise. |
+| The annual money hour | 12 | Same date every year. Probably the highest hourly rate you will ever earn. |
+| The home emergency kit | 17 | Assembled once, checked yearly. Cheap, and useless if you buy it during the emergency. |
+| Digital hardening, in order of value | 15 | An afternoon that removes the overwhelming majority of realistic risk. |
+| Leaving hospital or a diagnosis appointment | 12 | What to have written down before you walk out, while someone is still there to ask. |
+| Before you sign anything | 12 | A universal pause. Applies to tenancies, jobs, loans, phone contracts and settlement agreements. |
+| The weekly twenty minutes | 8 | Same day, same time. This is the habit that keeps small things from becoming letters. |
+| The day pack that never gets unpacked | 14 | Built once. The point is that you stop deciding what to bring. |
+| The twenty-item shelf | 20 | Stock these and you can make dinner without shopping or a recipe. |
+| The first month of caring for someone | 14 | The paperwork that is easy now and impossible later. |
+| Before you share it | 9 | Sixty seconds. Applies to the thing you are angriest about. |
+| The four documents | 10 | Awkward for an afternoon. Not having them is awkward for years. |
+
+### Templates and scripts
+
+| Template | Kind | When to use it |
+| --- | --- | --- |
+| Reporting disrepair to a landlord | letter | Something the landlord is responsible for is broken. Send this even after a phone call — the written record is what protects you later. |
+| Disputing a deposit deduction | letter | A landlord or agent proposes deductions from your deposit that you do not accept. |
+| Asking a creditor for a payment plan or interest freeze | letter | You cannot afford current payments. Send it early — before default, not after. |
+| Claiming a refund or repair for faulty goods | letter | Something you bought is faulty, not as described, or unfit for purpose. |
+| Raising a formal grievance at work | letter | Informal resolution has failed and you need to use the employer's formal procedure. |
+| Requesting flexible working | letter | You want a change to hours, days, times or location — including for caring responsibilities. |
+| Asking for a pay rise | script | You have evidence, a researched market band, and a meeting booked for the purpose. |
+| The three lines to open a medical appointment | script | Any appointment where you need to be taken seriously and have about eight minutes. |
+| Saying no, and holding a boundary | script | You are being asked for something you do not want to give, or a limit is being tested. |
+| Opening a difficult conversation, and repairing after one | script | Something needs to be said, or something has already gone badly and needs repair. |
+| What to say to someone bereaved | script | Someone has died and you do not know what to say. Send something anyway. |
+| Subject access request (get your own data) | letter | You want to know what an organisation holds about you — an employer, landlord, insurer, platform, public body. |
+| Freedom of information request | letter | You want the documents behind a public body's decision. |
+| Challenging a benefit or entitlement decision | letter | You have been refused an entitlement, or awarded less than you expected. |
+| Chasing an unpaid invoice | letter | An invoice is past its due date. Chase on day one after, not week three. |
+| Asking someone for 20 minutes about their work | letter | You want into a field and need information, not a favour. Most people say yes to this. |
+| After an interview: thank-you, and asking for feedback after a no | letter | Within 24 hours of an interview, and again if you are rejected. |
+| Resignation letter | letter | You have a signed offer elsewhere, or have taken advice. Keep it short and unemotional. |
+| A quote and scope of work that prevents disputes | form | Any paid job, however small, and especially for friends. |
+| Housemate agreement | form | Week one of any shared house. Awkward now, invaluable in month six. |
+| Move-in and move-out evidence protocol | form | The day you get the keys, and the day you hand them back. |
+| Your one-page emergency sheet | form | Fill it in once. Give a copy to one person you trust, and keep one where you would find it in a hurry. |
+| Cancelling an auto-renewal and switching supplier | letter | Annual renewal season for insurance, broadband, mobile or energy. One of the highest-return hours in personal finance. |
+| The first hour after a scam or account compromise | form | You have sent money, given card or login details, or clicked something you should not have. |
+| Requesting a carer's assessment and a needs assessment | letter | You provide regular unpaid care. Ask for both assessments in writing, and keep the date. |
+| The newborn night plan | form | Fill it in before the birth. Revise it weekly afterwards, out loud, together. |
+
+### Emergency directory
+
+- **I am thinking about ending my life** — 4 immediate steps, 4 contacts
+- **Someone else is at risk of suicide** — 6 immediate steps, 3 contacts
+- **Medical emergency** — 6 immediate steps, 3 contacts
+- **I am being hurt, threatened or controlled at home** — 5 immediate steps, 4 contacts
+- **I have been raped or sexually assaulted** — 5 immediate steps, 3 contacts
+- **I have nowhere to sleep tonight** — 4 immediate steps, 3 contacts
+- **I have no money for food or energy** — 5 immediate steps, 3 contacts
+- **I have been scammed or my account is compromised** — 6 immediate steps, 3 contacts
+- **I have been arrested** — 5 immediate steps, 2 contacts
+- **I have been sacked, suspended or my pay has stopped** — 5 immediate steps, 3 contacts
+- **Someone has died** — 5 immediate steps, 4 contacts
+- **I am lost or in trouble outdoors** — 5 immediate steps, 2 contacts
+
+### Glossary
+
+294 terms, each linked to the modules that use it. The full text lives in `data/glossary.json`; the site renders it with an A-Z index at `#/glossary`.
+
+**Body** — AED, Agonal breathing, Anaphylaxis, CBT-I, Chaperone, Circadian rhythm, Continuity of care, DR ABC, FAST, Fibre, Grip strength, Hinge, Movement snack, Progressive overload, Recovery position, Satiety, Sleep apnoea, Sleep debt, Sleep pressure, Surrogate outcome, Triage, Ultra-processed food
+
+**Mind** — Affect labelling, Attention residue, Availability heuristic, Base rate, Calibration, Confirmation bias, Default mode network, Desirable difficulty, Elaboration, Emotional granularity, Falsifiability, Flooding, Fluency illusion, Fundamental attribution error, Interleaving, Motivated reasoning, Perinatal mental illness, Physiological sigh, Pre-mortem, Prolonged grief disorder, Reappraisal, Retrieval practice, Rumination, Safety plan, Spaced repetition, Steelmanning, Sunk cost fallacy, Survivorship bias, Variable reward
+
+**Money** — APR, Advance fee fraud, Arrears, Authorised push payment fraud, Avalanche method, Bare-bones budget, Breathing space, Buy now pay later, Cashflow, Chargeback, Compounding, Cooling-off period, Credit file, Default, Diversification, Emergency fund, Employer match, Fixed cost, Gross pay, Guarantor, Index fund, Inflation, Means-tested, Money mule, Net pay, Non-priority debt, Ongoing charge figure, PAYE, Personal allowance, Priority debt, Progressive taxation, Salary sacrifice, Self-assessment, Sinking fund, Snowball method, Tax code, Tax wrapper, Thin file, Time horizon, Unlawful deduction
+
+**Work** — Anchoring, Applicant tracking system, Automatically unfair dismissal, BATNA, Constructive dismissal, Day rate, Done-log, Employment status, Grievance procedure, Hidden job market, Late payment interest, Limited company, Notice period, Probation period, Professional indemnity insurance, Protected characteristic, Public liability insurance, Reasonable adjustment, STAR method, Scope creep, Settlement agreement, Sole trader, Statement of terms, Weak ties, Whistleblowing, Zero-hours contract
+
+**People** — Active listening, Anticipatory grief, Attachment style, Bid for connection, Boundary, Chosen family, Coercive control, Contempt, Differentiation, Disenfranchised grief, Informed consent, Invisible labour, Kitchen-sinking, Perpetual problem, Repair attempt, Soft start-up, Stonewalling, Story-topping
+
+**Home** — Bleeding a radiator, Circuit breaker, Condensation damp, Consumer unit, Cost per wear, Cut-and-come-again, Deposit protection scheme, Disrepair, Gas safety certificate, Illegal eviction, Inventory, Joint tenancy, Life file, Maillard reaction, Prepayment meter, Retaliatory eviction, Retention period, Rising damp, Sinking the plate, Stopcock, Tenancy agreement, Trap, Use-by versus best-before
+
+**Civic** — 3-2-1 backup, Agenda-setting, Civil law, Concentrated interest, Criminal law, Escalation ladder, Freedom of information request, Lateral reading, Legal aid, Limitation period, Manufactured doubt, Metadata, Ombudsman, One-to-one, Password manager, Phishing, Regulatory capture, SIM swap, Statutory instrument, Subject access request, Threat model, Tribunal, Two-factor authentication, Winnable ask
+
+**Systems** — Absolute risk, Algorithmic bias, Automation bias, Balancing loop, Bounded rationality, Confidence interval, Conflict of interest, Confounder, DNS, Denominator, Effect size, Fixes that fail, Flow, Goodhart's law, Hallucination, Large language model, Latency, Leverage point, Median, Meta-analysis, Operating system, Order of magnitude, Packet, Peer review, Policy resistance, Preprint, Process, Publication bias, RAM, Randomised controlled trial, Regression to the mean, Reinforcing loop, Relative risk, Replication crisis, Retrieval-augmented generation, Rule of 70, Statistical significance, Stock, Suboptimisation, Systematic review, TLS, Tragedy of the commons, Training cut-off, Transistor
+
+**Craft** — Build log, Deliberate practice, Incubation, Inverted pyramid, Jig, Nominalisation, Passive voice, Prototype, Register, Signposting, Swipe file, Taste gap, Version control
+
+**Meaning** — Burnout, Coherence, Consequentialism, Deontology, Diffusion of responsibility, Finitude, Moral licensing, Moral luck, Palliative care, Planning fallacy, Psychological detachment, Publicity test, Revealed values, Virtue ethics
+
+**Earth** — Adaptation, Aiming off, Catching feature, Cold front, Compost, Contour line, Crop rotation, Cumulative emissions, Doomism, Embedded water, Externality, Frost date, Greenhouse effect, Handrail, Heat stroke, Hypothermia, Layering, Magnetic declination, Mitigation, Naismith's rule, Offsetting, Perennial, Right to repair, Route card, STOP protocol
+
+**Passages** — Advance decision, Care leaver, Carer's assessment, Deprivation of assets, Estranged student, Health visitor, Holding deposit, House agreement, Intestacy, Lasting power of attorney, Letter of wishes, Postpartum psychosis, Probate, Respite, Safer sleep, Young carer
