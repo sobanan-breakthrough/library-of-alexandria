@@ -40,6 +40,29 @@ If any of the above is country-specific, say which country and which year, and t
 reader to find their local equivalent. Delete if universal.
 :::
 
+## Worked example
+
+A named situation, walked through in steps. Where it helps, show the version that fails
+alongside the version that works — people learn the difference faster than the rule.
+
+::: numbers Figures that change a decision
+- **A number** — what it is, labelled honestly, hedged where the evidence is thin.
+- **Another** — with the unit and the population it applies to.
+:::
+
+::: script Say it like this
+**The situation**
+"The verbatim sentence. Not a paraphrase — the actual words, ready to use."
+
+**When they push back**
+"The second sentence, for when the first is not accepted."
+:::
+
+## Do this week
+
+- [ ] A task item. These persist in the reader's browser and print cleanly.
+- [ ] Another, ordered as someone would actually do them.
+
 ## Go deeper
 
 - [Free authoritative source](https://example.org/) — one clause on what it is and why.

@@ -42,6 +42,51 @@ You know roughly how many weeks you have used, you have two or three named prior
 Persistent, distressing preoccupation with death — or thoughts of ending your life — is different from reflection on finitude and deserves support. See [Mental Health & Getting Help](#/module/mind/mental-health-and-getting-help).
 :::
 
+## Numbers worth knowing
+
+
+::: numbers The arithmetic, done once
+- **~4,000 weeks** in eighty years. At forty, roughly 2,000 remain.
+- **~940 weeks** between a child's birth and their eighteenth birthday. If they are six, about 620 are left.
+- **Parents at 70, seen four times a year**: at a UK life expectancy, that is roughly 50–60 more visits. Not "plenty".
+- **A 30-minute commute, five days a week** is about 250 hours a year — six working weeks.
+- **Two hours of scrolling a day** is roughly 30 full days a year, awake.
+- **20%** — the share of your remaining life you are likely to spend asleep, which is not wasted, and is why [Sleep](#/module/body/sleep) is in this library.
+:::
+
+## Worked example
+
+
+**Doing the arithmetic, and what changed.** Not a thought experiment — an afternoon with a calculator.
+
+::: example One person's numbers
+Age 43. Assumed span 84. **Weeks remaining: about 2,100.** Weeks used: about 2,240. Just over halfway, which was the first shock.
+
+**Mother, 71, seen at Christmas and one summer week.** Two visits a year. Even optimistically, that is **20–30 more visits**. Written down, this was unbearable in a useful way.
+
+**Children, 9 and 12.** About **470 weeks** until the younger leaves home; the older, **310**. Of those, the ones where they still want to spend Saturday with him are probably fewer than half.
+
+**What actually changed, concretely:**
+- Visits to his mother went from 2 a year to 6, with two of them just him and her. Frequency, not grandeur.
+- Saturday mornings became unbookable. Not "family time" as an aspiration — an actual refusal to schedule anything.
+- He wrote and sent two letters he had been composing in his head for years: one of thanks, one of apology. Both landed well. One recipient died fourteen months later.
+- He stopped a professional qualification he had been half-doing for three years out of sunk cost. That was the hardest, and it freed six hours a week.
+- He wrote a will and a letter of wishes, which he had been deferring since his first child was born.
+
+None of it required a life change. It required choosing, which is what the arithmetic forces.
+:::
+
+## Do the arithmetic yourself
+
+
+- [ ] Calculate your weeks used and weeks remaining
+- [ ] Calculate remaining visits with the people you love, at your current rate
+- [ ] Name two or three priorities for this season of life — and what you are not doing
+- [ ] Put the important non-urgent thing in the calendar before the demands arrive
+- [ ] Say one true thing to someone this month that you could have deferred
+- [ ] Close one open loop you have been carrying
+- [ ] Write your will and a letter of wishes
+
 ## Go deeper
 
 - *Four Thousand Weeks*, Oliver Burkeman — the best modern treatment of finitude.

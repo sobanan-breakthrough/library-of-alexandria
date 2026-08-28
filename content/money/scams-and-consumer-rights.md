@@ -54,6 +54,49 @@ You never act on an inbound message without independently verifying, you know yo
 Contact your bank immediately — speed matters for recovery. Then report to your national fraud body (UK: Action Fraud, 0300 123 2040; US: FTC at reportfraud.ftc.gov). Change passwords on affected accounts. It is a crime committed against you, not a failure by you.
 :::
 
+## Worked example
+
+
+**"This is your bank's fraud team."** The call comes at 4:50pm on a Friday, from a number that matches the one on the card.
+
+What actually happened, step by step, and where it could have been stopped:
+
+1. **"We've spotted a fraudulent payment of £2,400 to a device in Manchester."** Fear first. Authority established.
+2. **"I need to verify you — I'll read out the last four digits of your card."** They already have some of your data from a breach. Correct information does not prove identity.
+3. **"Do not discuss this with branch staff, the investigation is confidential."** *This is the tell.* Secrecy has no legitimate purpose here.
+4. **"I'm sending a code to verify it's you. Read it back to me."** **Stop.** No legitimate organisation ever asks for a code. Reading it out authorises the payment.
+5. **"We need to move your balance to a safe account while we secure yours."** No bank has ever asked this of anyone.
+
+The intervention at any step is the same single sentence: **"I'm going to hang up and call you back on the number on my card."** A real fraud team will thank you. A criminal will apply pressure — which is itself the answer.
+
+::: example What to do with the pressure
+Say it out loud: "If this is genuine, it will still be genuine in ten minutes." Then hang up, wait, and dial the number printed on your card. Use a different phone if you can, because some scams stay on the line.
+:::
+
+## Your rights, in the order you use them
+
+
+| Situation | Your first move | If refused |
+| --- | --- | --- |
+| Faulty goods, within 30 days | Ask the retailer for a full refund | Chargeback via your card provider |
+| Faulty later | Ask for repair or replacement | Then a refund; then the ombudsman |
+| Not as described | Reject and demand a refund | Trading standards, small claims |
+| Bought online, changed your mind | Cancel within the cooling-off period | Quote the regulations in writing |
+| Service done badly | Ask for it redone or a price reduction | The relevant ombudsman |
+| Scam payment you authorised | Report to the bank immediately | Financial Ombudsman if reimbursement is refused |
+| Unauthorised card payment | Bank must generally refund | Financial Ombudsman |
+| Subscription you cannot cancel | Cancel in writing and revoke continuous payment authority via the bank | Ombudsman; the bank must act on a revocation |
+
+## Harden yourself this week
+
+
+- [ ] Adopt the rule out loud: "I never act on an incoming contact"
+- [ ] Save your bank's official number in your phone under a name you trust
+- [ ] Agree a family safe word for urgent money requests
+- [ ] Turn on app-based two-factor authentication for banking and email
+- [ ] Learn the sentence: "A real bank will never ask me to move money"
+- [ ] Find your national fraud reporting route and save it
+
 ## Go deeper
 
 - [Citizens Advice — consumer rights](https://www.citizensadvice.org.uk/consumer/) — including template complaint letters.

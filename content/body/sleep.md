@@ -39,6 +39,43 @@ You wake within 20 minutes of the same time without an alarm, feel functional wi
 You snore heavily and wake unrefreshed (possible sleep apnoea — treatable, and dangerous untreated), you fall asleep involuntarily in the day, or insomnia persists beyond three months. Ask your doctor about **CBT-I** (cognitive behavioural therapy for insomnia), which is the recommended first-line treatment ahead of sleeping pills.
 :::
 
+## Numbers worth knowing
+
+
+::: numbers The figures that decide your night
+- **7–9 hours** — the range most adults need. Under 6 on a regular basis is associated with measurable cognitive and metabolic cost.
+- **5–6 hours** — caffeine's half-life. A 200mg coffee at 4pm leaves roughly 100mg at 10pm and 50mg at 4am.
+- **~10,000 lux** — outdoor light on an overcast day. A bright office is about 500. Your clock notices the difference by a factor of twenty.
+- **16–19°C** — the bedroom range most sleep guidance converges on. Core temperature has to fall for sleep to start.
+- **15–20 minutes** — how long to lie awake before getting up. Longer teaches your brain that bed means wakefulness.
+- **90 minutes** — roughly one sleep cycle, which is why waking mid-cycle feels worse than waking after a shorter but complete one.
+:::
+
+## Worked example
+
+
+**The 1am scroll, fixed in fourteen days.** Sam falls asleep at 1am, gets up at 7am, and feels destroyed by Wednesday. The instinct is to go to bed earlier — which fails, because there is no sleep pressure at 11pm and lying awake makes it worse.
+
+What actually works, in order:
+
+1. **Days 1–3: fix the wake time only.** 6:45am every day, alarm across the room, curtains open. Bedtime is allowed to stay at 1am. Sam feels worse. This is expected and it is the mechanism working — sleep pressure is being rebuilt.
+2. **Days 1–14: ten minutes outside before 8am.** Not a walk with a podcast at first; just outside, ideally facing the sky, coffee in hand.
+3. **Day 4: move caffeine.** Last coffee at 11am, counted back ten hours from a target 9pm–10pm sleep onset.
+4. **Day 5: the phone leaves the room.** A cheap alarm clock costs less than a week of bad decisions. This is the single hardest step and the one that carries the rest.
+5. **Days 7–14: bedtime drifts down on its own** to about 11:30pm, because the sleep pressure now arrives at a sensible hour. Sam does not have to force it, which is the point.
+
+By day 14 the pattern usually holds without effort. If it does not, the problem is more likely apnoea, pain, a medication, or anxiety about sleep itself than a lack of discipline — see the safety note above.
+
+## Do this tonight
+
+
+- [ ] Set tomorrow's alarm for the wake time you intend to keep all week
+- [ ] Put a charger in another room and move your phone to it
+- [ ] Note the time of your last caffeine today, and count back ten hours from bedtime
+- [ ] Turn the heating down or open a window in the bedroom
+- [ ] Decide the 30-minute landing strip: what you will actually do, in order
+- [ ] Write tomorrow's first task on paper, so your brain can stop holding it
+
 ## Go deeper
 
 - [NHS — Sleep and tiredness](https://www.nhs.uk/live-well/sleep-and-tiredness/) — free, plain-language, clinically reviewed.

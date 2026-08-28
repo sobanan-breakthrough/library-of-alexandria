@@ -46,6 +46,48 @@ Climate change will shape your working life, your costs, your food, your insuran
 
 You can explain the greenhouse mechanism in three sentences, you know your own largest emission source, and you have taken one structural action (insulation, switching, pension, or collective) rather than only symbolic ones.
 
+## Numbers worth knowing
+
+
+::: numbers The figures that survive scrutiny
+- **~1.2–1.3°C** — warming above pre-industrial levels so far, at a rate unprecedented in the relevant record.
+- **1.5°C and "well below 2°C"** — the international targets. Current policies point higher.
+- **~50 GtCO₂e** — annual global greenhouse gas emissions, dominated by energy, then industry, then agriculture and land use.
+- **~4–5 tCO₂e** — a rough UK per-person annual footprint including imports; the global average is lower, and rich-country averages far higher than poor-country ones.
+- **~1 tCO₂e** — a single long-haul return flight, which can exceed a whole year of everything else for a modest household.
+- **Cheapest new generation** — solar and wind, in most markets, now. The constraints are grids, storage, industrial heat, cement, aviation and politics, not the price of panels.
+:::
+
+## Where a household's emissions actually are
+
+
+Ordered by typical size in a rich country. Most people are wrong about their own biggest source, which is why calculating it once is worth more than any general resolution.
+
+| Source | Typical share | The lever that actually moves it |
+| --- | --- | --- |
+| Flying | Can dominate everything else if you fly long-haul | Fewer flights; there is no efficient version of this |
+| Car use | Large | Fewer miles; electrify at end-of-life, not by scrapping a working car |
+| Home heating | Large in cold climates | Insulate and draught-proof first, then heat pump |
+| Diet | Moderate | Less beef and lamb specifically; dairy next |
+| Electricity | Falling as grids clean up | A credible tariff; reduce peak use |
+| Goods and clothing | Moderate and rising | Buy less, keep longer, repair |
+| Where your money sits | Frequently larger than everything above | Pension and savings fund choice |
+
+::: example The pension point, which surprises people
+For many households, the emissions financed by their pension exceed their entire domestic footprint. It is a single form to change the fund, takes about twenty minutes, and it is rarely mentioned in advice about carbon.
+:::
+
+## Do this once, then act on it
+
+
+- [ ] Calculate your own footprint with a reputable calculator
+- [ ] Identify your single largest source, honestly
+- [ ] Insulate and draught-proof before considering new heating equipment
+- [ ] Check what your pension is invested in, and switch the fund if you want to
+- [ ] Switch to a credible renewable tariff
+- [ ] Find out your area's flood and heat risk
+- [ ] Do one collective thing: a consultation response, a group, a vote, your employer
+
 ## Go deeper
 
 - [IPCC reports — Summary for Policymakers](https://www.ipcc.ch/) — the authoritative synthesis; the summaries are readable.

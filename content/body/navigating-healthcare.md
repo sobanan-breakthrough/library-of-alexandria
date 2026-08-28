@@ -39,6 +39,58 @@ You can describe a symptom in 30 seconds, you leave every appointment knowing th
 Chest pain or pressure, sudden weakness or drooping on one side, difficulty speaking, difficulty breathing, uncontrolled bleeding, a first seizure, sudden severe headache, thoughts of ending your life. Call your local emergency number.
 :::
 
+## Say it like this
+
+
+::: script The sentences that change a consultation
+**Opening, in the first minute**
+"The main thing is [X]. It started [when]. It's stopping me [doing what]. I'm worried it might be [Y]."
+
+**When you have several problems**
+"I have three things. The important one is the first."
+
+**When you are not being heard**
+"I understand it may be nothing. I'd like it recorded that I've raised it, and I'd like to know what would make you reconsider."
+"Can you help me understand what else it could be?"
+
+**Asking for what you are entitled to**
+"Could I have that in writing?" · "I'd like a second opinion." · "I need an interpreter." · "I'd like a chaperone." · "Could I have a copy of my records?" · "Can I have a longer appointment next time?"
+
+**Before you leave — the three safety questions**
+"What do you think is most likely?" · "What else could it be?" · "What should make me come back sooner?"
+
+**Confirming the plan**
+"So the plan is [X], and if it's no better by [date], I come back. Have I got that right?"
+
+**If you stopped a medication**
+"I stopped taking [X] three weeks ago because [reason]. I wanted you to know so we can work from what's true."
+:::
+
+## Worked example
+
+
+**Six months of "probably nothing".** Amina has been tired for six months, with heavy periods and breathlessness on stairs. Two appointments have produced "you're a busy mum, try to rest".
+
+What she changes for the third appointment:
+
+1. **She writes three lines.** "Tired for six months, getting worse. I can't carry my toddler up the stairs without stopping. My periods have been soaking through overnight protection since March. I'm worried I'm anaemic or something is bleeding."
+2. **She leads with function, not feeling.** "Can't carry my child upstairs" is a clinical observation. "Tired" is a symptom that a hundred people report that morning.
+3. **She names her fear out loud.** This is not embarrassing; it tells the clinician which possibilities to actively exclude.
+4. **She asks the three safety questions**, and writes the answers on her phone.
+5. **She asks for the plan in writing** — which produces a blood test the same week rather than a review "if it doesn't settle".
+
+Nothing here required medical knowledge. It required specificity, one number, and a stated worry.
+
+## Prepare for your next appointment
+
+
+- [ ] Write the three lines: what changed, how it limits you, what you fear
+- [ ] Put your conditions, medications and doses in a note on your phone
+- [ ] List your questions, most important first
+- [ ] Decide whether to take someone with you
+- [ ] Plan to ask the three safety questions before you leave
+- [ ] Note the name of whoever you spoke to, and the date
+
 ## Go deeper
 
 - [NHS — Health A to Z](https://www.nhs.uk/conditions/) — symptom-by-symptom, clinically reviewed.

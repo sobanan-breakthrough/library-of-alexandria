@@ -40,6 +40,69 @@ Self-employment offers autonomy and uncapped upside, and removes almost every pr
 
 You know your minimum day rate and why, your tax pot covers your next bill, every current job has a written scope, and you have never been more than 30 days unpaid without chasing.
 
+## Worked example
+
+
+**Why £200 a day is not £200 a day.** Jess leaves a £34,000 job to freelance. £34,000 is about £131 a day across 260 working days, so £200 feels like a rise.
+
+| What the salary quietly included | Annual cost as a freelancer |
+| --- | --- |
+| 28 days' holiday | 28 days unbilled |
+| Bank holidays | 8 days unbilled |
+| Sick days (say 5) | 5 days unbilled |
+| Employer pension (5%) | £1,700 to replicate |
+| Admin, invoicing, chasing, bookkeeping | ~20 days unbilled |
+| Marketing and proposals | ~15 days unbilled |
+| Training | ~5 days unbilled |
+| Insurance, software, equipment, accountant | ~£2,400 |
+| Gaps between contracts | ~20 days unbilled |
+
+Billable days left: roughly **160**, not 260. To clear the equivalent of £34,000 plus the costs, Jess needs roughly **£265 a day** — and that is before tax is set aside or any profit. £200 a day is a pay cut of about a quarter.
+
+::: numbers The arithmetic to do before you quit
+- **160** — realistic billable days in a freelance year, not 260.
+- **2–3×** — the rough multiple of a salaried daily rate that a sustainable freedom rate lands on.
+- **25–30%** — a common tax-pot percentage to set aside from every payment. Check your own rates.
+- **3–6 months** of personal costs in cash, plus a business buffer, because feast and famine is structural.
+- **33%** — a normal deposit for project work.
+- **Day 1** — when you chase an overdue invoice. Not week three.
+:::
+
+## Say it like this
+
+
+::: script The conversations that protect the business
+**Quoting, with the scope attached**
+"That's £1,850 for the work as described in the attached scope. Anything outside it I'll quote separately before starting, so there are no surprises for either of us."
+
+**Being asked to lower the price**
+"I can't reduce the price for that scope. I can reduce the scope — if we drop [X], it comes to £1,400."
+
+**Asking for a deposit**
+"I take a third up front to book the dates, with the balance within 14 days of completion. Shall I send the invoice?"
+
+**Scope creep, mid-project**
+"Happy to do that. It's outside the original scope, so it's an extra [£X] and [Y] days — shall I send a variation?"
+
+**Chasing, warmly, on day one**
+"Invoice 104 was due yesterday — could you confirm when it'll be paid, or let me know if anything's holding it up?"
+
+**A friend who wants it free**
+"I'd love to help. I do two favours a year and I've used both — but I can give you an hour on the phone to point you in the right direction."
+:::
+
+## Set the business up properly
+
+
+- [ ] Register with the tax authority and diarise the filing deadline
+- [ ] Open a business account and a separate tax pot
+- [ ] Work out your real minimum day rate, from your actual billable days
+- [ ] Write a scope-and-quote template you will actually use
+- [ ] Get the insurance your work requires
+- [ ] Put two hours of admin in the calendar, weekly, same slot
+- [ ] Set up a pension and pay into it monthly
+- [ ] Decide your deposit and payment terms, and put them on every quote
+
 ## Go deeper
 
 - [GOV.UK — set up as self-employed](https://www.gov.uk/set-up-self-employed) — registration and obligations.

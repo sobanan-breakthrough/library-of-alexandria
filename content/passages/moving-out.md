@@ -54,6 +54,62 @@ You know your total monthly cost including bills, you have dated photographs of 
 Do not become homeless quietly. Contact the council's housing team immediately — they have legal prevention duties — and get free advice from [Shelter](https://england.shelter.org.uk/) (0808 800 4444) or Citizens Advice. Early contact keeps options open that later contact closes.
 :::
 
+## The real cost of the first place
+
+
+Worked for a one-bedroom flat at £850 a month. Adjust the numbers; keep the categories, because these are the ones that produce surprise debt.
+
+| Item | Typical | Notes |
+| --- | --- | --- |
+| Deposit (5 weeks) | £980 | Must be protected in a scheme |
+| First month's rent in advance | £850 | |
+| Holding deposit | (offset) | Capped at 1 week; usually credited |
+| Council tax, first month | £120 | Check single-occupancy 25% discount |
+| Energy, first month | £95 | Photograph the meters on day one |
+| Broadband install | £30–£70 | Book early; installs take weeks |
+| Contents insurance | £12/month | Cheaper than one theft or one leak |
+| Bed and mattress | £150–£400 | The one thing worth buying new-ish |
+| Bedding, towels | £60 | |
+| Kitchen basics | £80 | Pan, knife, board, plates, cutlery |
+| Cleaning kit and bin | £30 | |
+| Curtains or blinds | £40 | Rarely included, always needed |
+| Light bulbs | £15 | Every fitting. Genuinely. |
+| Van or removal | £60–£250 | |
+| **Buffer to first payday** | **£300** | The line most people omit |
+| **Realistic total** | **£2,900–£3,300** | Against a headline "deposit and first month" of £1,830 |
+
+::: example What secondhand does to that figure
+Bed, table, chairs, pans, plates, curtains and a lamp, sourced from charity shops, marketplace apps, community reuse schemes and local giveaway groups: roughly £150 instead of £700. The buffer is what you protect with the saving — not a nicer sofa.
+:::
+
+## What to check at a viewing
+
+
+- [ ] Damp: smell it, and look behind furniture and inside wardrobes
+- [ ] Mould around windows and in the bathroom ceiling
+- [ ] Water pressure: run the shower and a tap together
+- [ ] Heating: turn it on, even in summer, and feel every radiator
+- [ ] Window locks, and whether the windows open at all
+- [ ] Smoke alarms and a carbon monoxide alarm, tested
+- [ ] Meter type — prepayment usually costs more, and may be switchable
+- [ ] Energy rating, and where the draughts are
+- [ ] Mobile signal, in the room you would sleep in
+- [ ] Noise: visit once in the evening
+- [ ] Who the landlord actually is, and whether the deposit will be protected
+- [ ] Total monthly cost including every bill, not just rent
+
+## Do this in order
+
+
+- [ ] Write the full move-in budget, including the unglamorous list, plus 20%
+- [ ] View at least three places, one in the evening or in rain
+- [ ] Take someone with you
+- [ ] Read the tenancy agreement before signing anything
+- [ ] Never pay a holding deposit without written terms
+- [ ] Photograph and video everything on day one, including meters
+- [ ] Set up a bills pot with a standing order for every fixed cost
+- [ ] Write a house agreement with any housemates in week one
+
 ## Go deeper
 
 - [Shelter — moving in checklist](https://england.shelter.org.uk/housing_advice) — free and thorough.

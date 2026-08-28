@@ -40,6 +40,54 @@ Being able to explain something to a room decides which ideas get funded, which 
 
 You can say your key message in one sentence, you rehearse aloud, you finish on time, and you can take a hostile question without becoming defensive.
 
+## Worked example
+
+
+**A five-minute talk, built in an hour.** The topic: asking a committee to fund a youth session.
+
+::: example The build
+**Minute 0–10: the one sentence.** "Forty young people have nowhere to go on a Friday, and £3,000 would open the hall." Everything else serves that sentence.
+
+**Minute 10–25: three points, no more.**
+1. The need — with one number and one person's story.
+2. The plan — what £3,000 buys, specifically.
+3. The evidence — what happened when we ran it for six weeks last year.
+
+**Minute 25–35: the opening thirty seconds, learned by heart.**
+"Last Friday I counted forty-one young people on the wall outside the shop, because there is nowhere else. I'm asking for £3,000 to open the church hall on Friday nights. I want to tell you what that money does."
+
+**Minute 35–45: one story and one number, paired.** The number makes it credible; the story makes it memorable. Either alone is weaker.
+
+**Minute 45–50: prepare the three hardest questions.**
+"Why should we fund it rather than the council?" · "What happens when the money runs out?" · "How do you know it reduces antisocial behaviour?" — with "I don't know, but here's what we'd measure" as an honest answer to the third.
+
+**Minute 50–60: stand up and say it aloud three times.** Not read — said. It comes in at 4 minutes 20, so nothing needs cutting.
+:::
+
+## Numbers worth knowing
+
+
+::: numbers The mechanics
+- **3** — points an audience retains. Choosing them is most of the preparation.
+- **30 seconds** — how long you have to establish why they should care.
+- **90 seconds** — how long nerves usually take to fall once you have started. Learn your first line by heart to get through it.
+- **20%** — cut this from your rehearsed length. Overrunning is the most common and most resented error.
+- **1 idea per slide.** If a slide needs reading aloud, it is a document, not a slide.
+- **3 rehearsals, out loud, standing up.** Silent review does not prepare your breathing or your mouth.
+:::
+
+## Prepare properly
+
+
+- [ ] Write the one sentence you want remembered a week later
+- [ ] Choose exactly three points
+- [ ] Write and memorise your first thirty seconds
+- [ ] Pair one story with one number
+- [ ] Rehearse aloud, standing, three times, and time it
+- [ ] Cut 20%
+- [ ] Prepare answers to the three hardest questions, including one "I don't know"
+- [ ] Record yourself once, and watch it
+
 ## Go deeper
 
 - *Talk Like TED*, Carmine Gallo — patterns from the most-watched talks.

@@ -49,6 +49,68 @@ The gap between "can do the job" and "can get the job" is pure technique, and it
 
 You have a targeted CV per role, six rehearsed stories, three prepared questions, and you can answer "tell me about yourself" in 90 seconds without notes.
 
+## Worked example
+
+
+**Turning a duty into an achievement.** Same job, same person, two CVs.
+
+::: example Before, and after
+**Before:** "Responsible for stock management and customer service in a busy retail environment."
+
+**After:** "Managed stock for a £1.2m-turnover store. Cut stock discrepancies from 4% to 1.5% in six months by rebuilding the weekly count process, which the area manager rolled out to three other branches."
+
+Same facts. The second version names a number, an action, a result and evidence that someone else valued it. It took ten minutes and a look at the old rota.
+:::
+
+## The six stories, worked
+
+
+Prepare these once and reshape them for almost any question.
+
+| Story | The question it answers | What it must contain |
+| --- | --- | --- |
+| A success | "Tell me about an achievement" | A number, and what *you* did |
+| A failure | "Tell me about a mistake" | What went wrong, what you changed, no blame |
+| A conflict | "A difficult colleague" | Their view, stated fairly, and the resolution |
+| A leadership moment | "When did you take initiative?" | Nobody asked you to do it |
+| A learning moment | "How do you develop?" | A specific skill, and how you know it improved |
+| A pressure moment | "Working under pressure" | What you deprioritised, and why that was right |
+
+## Say it like this
+
+
+::: script The awkward questions
+**"Tell me about yourself" — 90 seconds, three beats**
+"I'm a [role] with [X years] in [field]. Most recently I [one concrete achievement with a number]. I'm looking to move because [forward-looking reason], and this role stood out because [specific thing about them]."
+
+**"What's your weakness?" — real, plus the remedy**
+"I've been slow to delegate, because it felt faster to do it myself. On my last project I deliberately handed the reporting to a colleague and coached her through the first two rounds. It cost me a week and saved me a month."
+
+**"Why did you leave?" — never badmouth**
+"The team was restructured and my role went with it." · "I'd learned what I could there, and I want to move towards [X]."
+
+**A gap, or a record**
+"I was out for a year with a health problem, which is resolved. During it I [specific thing]." Then stop.
+
+**Salary, when asked first**
+"I'd rather understand the role fully first — but I'm targeting the [£A–£B] range, based on what similar roles are advertised at."
+
+**Your questions for them**
+"What does success look like in the first six months?" · "What's the hardest part of this job that isn't in the advert?" · "Who would I be working with day to day?" · "Why is the role open?"
+:::
+
+## Before you apply and before you go in
+
+
+- [ ] Master CV written, then a targeted version for this role
+- [ ] Advert's requirements listed with evidence against each
+- [ ] Every achievement leads with action and result, not duty
+- [ ] Six stories written and read aloud to 90 seconds each
+- [ ] Three researched questions ready
+- [ ] One mock interview done out loud, ideally recorded
+- [ ] Route, name, time and printed CV sorted the night before
+- [ ] Thank-you email drafted in advance
+
 ## Go deeper
 
 - [National Careers Service — interviews](https://nationalcareers.service.gov.uk/careers-advice) — free templates and guidance (UK).

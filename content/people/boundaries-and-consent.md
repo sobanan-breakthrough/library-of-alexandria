@@ -42,6 +42,62 @@ You can decline without an explanation. You have enforced a stated consequence. 
 Escalating pressure, threats, following, monitoring, sharing images without consent, or any sexual contact without consent are crimes in most jurisdictions. UK: Rape Crisis **0808 500 2222**; National Domestic Abuse Helpline **0808 2000 247**. Elsewhere: [Find a Helpline](https://findahelpline.com/). You do not need to have decided whether to report in order to get support.
 :::
 
+## Worked example
+
+
+**A boundary that finally held.** Sam's brother rings, usually late, usually drunk, usually to talk for ninety minutes about the same grievance. Sam had asked him "not to do that" four times, which changed nothing — because a request is not a boundary.
+
+::: example The difference
+**Request (changes nothing):** "Please don't ring me drunk at midnight."
+
+**Boundary (changes the situation):** "I love you and I want to talk to you. I'm not going to have these conversations after ten, or when you've been drinking. If you ring then, I'm going to say 'let's talk tomorrow' and hang up. I'll always ring you back the next day."
+
+Then — and this is the entire mechanism — the next time it happened, Sam said exactly that and hung up. And rang back the next day, as promised, which is what made it a boundary rather than a punishment.
+
+Three weeks of escalation followed: guilt, an accusation of abandonment, a message to their mother. Sam held it, without arguing about whether the boundary was fair. By week six the late calls stopped and the daytime ones got better.
+:::
+
+Two things worth noticing. The escalation was information about the pattern, not evidence that Sam was wrong. And the boundary included what Sam *would* do, which is what stopped it being a rejection.
+
+## Say it like this
+
+
+::: script Saying no, hearing no, and checking
+**The default: buy time**
+"Let me check and come back to you."
+
+**The plain no**
+"I can't do that." · "That doesn't work for me." · "I'm not able to take that on."
+
+**When pressed**
+"I understand it's difficult. My answer is still no." · "I'm not going to change my mind on this."
+
+**The boundary, with its consequence, said once**
+"If [X] happens, I'm going to [Y]." Then do Y, calmly, every time.
+
+**Declining without a reason, which you are allowed to do**
+"I'd rather not." · "No, thank you."
+
+**Checking, in intimate situations**
+"Is this okay?" · "Do you want to?" · "Do you want to stop?" · "What do you want?"
+
+**Receiving a no properly**
+"Thanks for telling me." Then nothing — no sulking, no re-asking, no persistence dressed as devotion.
+
+**When someone tests a boundary you have already set**
+"We talked about this. I'm going to [Y] now." No re-litigation.
+:::
+
+## Decide these while nothing is happening
+
+
+- [ ] Write your non-negotiables — the things you will not do, for anyone
+- [ ] Pick one boundary you have been requesting, and attach a consequence you will enforce
+- [ ] Practise "let me check and come back to you" out loud
+- [ ] Learn to decline without explaining
+- [ ] Notice your tells: the resentful yes, the stomach drop, the over-apology
+- [ ] Practise saying "thanks for telling me" when someone declines you
+
 ## Go deeper
 
 - *Set Boundaries, Find Peace*, Nedra Glover Tawwab — practical scripts.

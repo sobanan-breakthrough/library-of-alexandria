@@ -37,6 +37,51 @@ Missed deadlines produce fines, lost entitlements, cancelled insurance, credit d
 
 You can find your passport, tenancy and last payslip in under five minutes. Nothing unopened is older than a week. Your renewals are diarised. One other person knows where the file is.
 
+## The retention table
+
+
+| Document | Keep for | Why |
+| --- | --- | --- |
+| Tax returns and records | 6 years | The window in which you can be asked |
+| Payslips and annual statements | 6 years | Disputes, benefit claims, mortgage applications |
+| Bank statements | 2 years, longer if disputed | Evidence for almost everything |
+| Tenancy agreements and inventories | Tenancy + 6 years | Deposit and disrepair claims |
+| Mortgage and property papers | Ownership + 6 years | Sale, boundary and defect disputes |
+| Insurance policies | While active + claims history | Premiums and disputed claims |
+| Receipts for big purchases | Life of the item | Warranty and consumer rights |
+| Utility bills | 1 year | Switching evidence, billing disputes |
+| Medical and vaccination records | Indefinitely | Nobody else keeps a complete set for you |
+| Qualifications and certificates | Indefinitely | Replacing them is slow and sometimes impossible |
+| Wills, powers of attorney, deeds | Indefinitely, and tell someone where | Useless if nobody can find them |
+| Anything in a live dispute | Indefinitely | Obvious in hindsight, and often binned |
+
+## Worked example
+
+
+**A weekly twenty minutes, described honestly.** Thursday, 8pm, kettle on, one tray, one folder, one calendar.
+
+1. **Open everything.** Every envelope, every official email. This is the part people avoid and it is where fines are born.
+2. **Decide once per item:** act now, file, or bin. No third pile.
+3. **Act now** means under five minutes: a form signed, a meter reading submitted, a reply sent.
+4. **File** means scanned or dropped into the folder with a consistent name: `2026-03-14 - British Gas - annual statement.pdf`.
+5. **Diarise** anything with a date, with a reminder two weeks early. Renewals, expiry, appeal windows.
+6. **Check** the next two weeks of outgoings against the balance.
+7. **Cancel or query one recurring cost.** One a week, every week, is roughly £300 a year.
+
+Twenty minutes. The alternative is not zero minutes — it is a bad hour in six weeks' time, plus a fee.
+
+## Set the system up once
+
+
+- [ ] One physical tray and one digital folder. Nothing lives anywhere else.
+- [ ] A weekly 20-minute slot in the calendar, same day, same time
+- [ ] Every deadline in one calendar with a two-week reminder
+- [ ] A consistent file naming convention
+- [ ] The life file assembled: ID, tenancy, insurance, medical, qualifications
+- [ ] One trusted person told where the life file is
+- [ ] A password manager installed
+- [ ] An annual review date set: insurance, energy, broadband, subscriptions, benefits, will
+
 ## Go deeper
 
 - [Citizens Advice](https://www.citizensadvice.org.uk/) — free help with almost any official letter or process (UK).

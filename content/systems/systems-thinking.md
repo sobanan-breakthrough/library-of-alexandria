@@ -39,6 +39,49 @@ Most important problems — traffic, health services, poverty, climate, organisa
 
 You can name a reinforcing and a balancing loop in your own life, you ask about delays before judging an intervention, and you have predicted a perverse incentive before it happened.
 
+## Worked example
+
+
+**Why hiring more nurses did not clear the backlog.** A hospital adds twenty nurses to reduce a waiting list. Six months later the list is longer.
+
+::: example The loops nobody drew
+**The stock:** patients waiting. It only falls when the outflow (treated) exceeds the inflow (referred).
+
+**Loop 1, balancing but delayed.** More nurses raise capacity — but training and induction take three months, so the effect arrives after the measurement period. Judged at month three, the intervention "failed", and pressure mounted to try something else.
+
+**Loop 2, reinforcing, and invisible.** A shorter waiting list made referral more attractive to GPs, who had been rationing referrals informally. Inflow rose. This is policy resistance: the system had a hidden regulator, and removing the constraint released suppressed demand.
+
+**Loop 3, reinforcing, and destructive.** Reporting was by number treated per month. Staff met the target by taking quick cases first. Complex cases aged at the back of the list, then arrived as emergencies — costing far more capacity than the twenty nurses added. Goodhart's law, precisely.
+
+**Loop 4, delayed and expensive.** Six months of over-work to hit the target raised sickness absence and two nurses left. Net capacity gain: nine, not twenty.
+
+**Where the leverage actually was:** the referral criteria (the rules), the measure (Goodhart), and the information flow to GPs — not the number of nurses, which was the only visible variable.
+:::
+
+## The patterns, and where to look instead
+
+
+| Pattern | What you see | Where the leverage is |
+| --- | --- | --- |
+| Delay causes overshoot | Wild swings, boom and bust | Shorten the feedback, or damp the response |
+| Policy resistance | Nothing changes despite effort | Find who is compensating, and why |
+| Goodhart's law | The number improves, the goal does not | Change the measure, or measure less |
+| Suboptimisation | Every department succeeds, the whole fails | Align on a shared outcome |
+| Fixes that fail | Repeated firefighting, growing dependence | Treat the cause, accept short-term pain |
+| Tragedy of the commons | A shared resource degrades | Rules, ownership or enforced norms |
+| Escalation | An arms race nobody wants | Change the payoff, or exit |
+| Success to the successful | Advantage compounds | Redistribute the initial conditions |
+
+## Apply it to yourself
+
+
+- [ ] Draw one loop from your own life: stock, inflow, outflow, and the delay
+- [ ] Ask "and then what?" three times about a decision you are making
+- [ ] Find one metric in your work and ask how you could hit it without achieving the goal
+- [ ] Identify a fix you keep repeating, and name the cause you are avoiding
+- [ ] Run a pre-mortem on something before you start it
+- [ ] Notice one place where you blamed people and the structure was the cause
+
 ## Go deeper
 
 - *Thinking in Systems*, Donella Meadows — the definitive accessible introduction.

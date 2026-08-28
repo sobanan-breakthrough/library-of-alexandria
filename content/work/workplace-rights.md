@@ -43,6 +43,65 @@ The framework below is UK-based (2026). Almost every country has an equivalent s
 
 You know your employment status, your notice period, your holiday entitlement and your union or advice line number. You keep your own record of hours.
 
+## Numbers worth knowing
+
+
+::: numbers UK, 2026 — check your own jurisdiction
+- **Day one** — the deadline for a written statement of employment particulars.
+- **3 months less one day** — the general employment tribunal limit, with Acas early conciliation required first. Miss it and merit becomes irrelevant.
+- **2 years** — the usual service needed for ordinary unfair dismissal protection. Automatically unfair reasons need **no** service at all.
+- **5.6 weeks** — statutory paid holiday, including bank holidays, pro rata — including zero-hours and agency workers.
+- **20 minutes** — the rest break in a shift longer than six hours; **11 hours** between shifts; **one day off** a week.
+- **48 hours** — the average weekly working limit, averaged over 17 weeks, unless you have individually opted out in writing.
+- **£0** — what discrimination protection costs in service. It applies from recruitment onward.
+:::
+
+## Worked example
+
+
+**"You owe us £200 for the till shortfall."** Mia works in a shop. Her March payslip is £200 short, with "stock loss" as the reason.
+
+1. **She does not resign.** Resigning in anger removes her strongest claims. She writes things down instead.
+2. **She checks her contract** for a deduction clause. There is none.
+3. **She writes, factually.** "£200 was deducted from my March pay for stock loss. I can't find a term in my contract permitting this. Please could you point me to it, or refund it in the next pay run?"
+4. **She keeps her own records** — payslips, rota, the email — on her personal device, not the company system.
+5. **She notes the clock.** An unlawful deduction claim runs three months less one day from the deduction. She diarises a date six weeks out to decide.
+6. **She calls Acas**, free, and confirms the position before escalating.
+7. **She uses the grievance procedure** when the informal request is refused, following it exactly, and asks to be accompanied.
+
+Outcome in cases like this is usually a refund at step 3 or 6, without a tribunal — because the employer's position does not survive being asked to cite the term in writing.
+
+## Say it like this
+
+
+::: script Raising it without escalating it
+**An informal first ask, in writing**
+"On 3 March I worked an eleven-hour shift with no break. I understand a shift over six hours should include a 20-minute rest break. Could we look at how the rota is built?"
+
+**Asking for the contract you never got**
+"Could you send me my written statement of employment particulars? I don't think I received one when I started."
+
+**Requesting a reasonable adjustment**
+"My condition means [effect on work]. An adjustment that would help is [specific thing]. Could we discuss it, and would occupational health input be useful?"
+
+**Being invited to a meeting that might be disciplinary**
+"Could you confirm whether this is a formal meeting, what it concerns, and whether I have the right to be accompanied?"
+
+**Before signing a settlement agreement**
+"I'll need independent legal advice before signing, and I understand the employer usually contributes to that cost. Could you confirm the contribution?"
+:::
+
+## Know these about your own job
+
+
+- [ ] Your employment status: employee, worker, or genuinely self-employed
+- [ ] Your notice period, both ways
+- [ ] Your holiday entitlement, and how it is calculated if hours vary
+- [ ] Whether you have a written statement of terms
+- [ ] Whether you have opted out of the 48-hour average
+- [ ] Your union, or the free advice line for your country
+- [ ] Where you keep your own copies of payslips, rotas and correspondence
+
 ## Go deeper
 
 - [Acas](https://www.acas.org.uk/) — free, impartial, authoritative; the required first step for tribunal claims (UK).

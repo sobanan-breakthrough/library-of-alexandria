@@ -40,6 +40,71 @@ AI systems now sit between you and information, employment, credit, healthcare t
 
 You can name three things these systems are genuinely good at and three where they reliably fail, you verify anything consequential, and you have caught a confident error yourself.
 
+## Worked example
+
+
+**A fabricated citation, caught in ninety seconds.** Someone asks a model for research on whether a workplace intervention improves retention. It answers confidently and cites: *Harrison & Okafor (2019), "Structured onboarding and 24-month retention", Journal of Organizational Behavior, 40(3), 287–304.*
+
+The check:
+
+1. **Search the exact title in quotation marks.** Nothing.
+2. **Search the authors plus the journal.** No such paper.
+3. **Check the volume and issue.** Volume 40 issue 3 exists; its contents do not include this.
+4. **Ask the model for a link or DOI.** It produces a DOI. The DOI resolves to a completely different paper.
+
+The citation is a fabrication with correct formatting, a plausible journal, plausible authors, a plausible page range, and a plausible year. This is the characteristic failure: not obviously wrong, but confidently and specifically invented — and the format is exactly what makes people not check.
+
+::: example The rule that follows from this
+Anything going to a customer, a regulator, a court, a patient, a funder or the public gets checked against a primary source by a human. Write the rule down before you need it, because you will be busy and tired at the moment it matters.
+:::
+
+## What it is good at, and where it fails
+
+
+| Genuinely good at | Reliably weak at |
+| --- | --- |
+| First drafts you will edit | Anything where you cannot evaluate the answer |
+| Restructuring text you provide | Citations, references, quotations, case law |
+| Explaining a concept several ways | Precise arithmetic and counting |
+| Translation and tone adjustment | Knowing what it does not know |
+| Summarising a document you supply | Recent events without live retrieval |
+| Generating options to react to | Reasoning it cannot show you |
+| Naming what you already half-know | Being accountable for a decision |
+| Boilerplate and format conversion | Anything requiring physical presence or duty of care |
+
+## Say it like this
+
+
+::: script Prompts that measurably improve output
+**Give context, task, constraints and audience**
+"I'm a [role] writing for [audience]. I need [task]. Constraints: [length, tone, what to avoid]. Here's the source material: [paste]."
+
+**Ask for the reasoning, then check it**
+"Work through this step by step, and tell me which step you're least confident about."
+
+**Make it argue against itself**
+"What's the strongest objection to that answer? What would make it wrong?"
+
+**Force the uncertainty into the open**
+"Mark anything you're not confident about, and tell me what you'd need to verify it."
+
+**Demand checkable sources**
+"Give me sources I can verify, with links. If you're not certain a source exists, say so instead of providing one."
+
+**Refuse the fluent-but-empty answer**
+"That's too general to act on. Give me the specific version for [my situation]."
+:::
+
+## Use it well
+
+
+- [ ] Test it on a subject you know well, and note where it fails
+- [ ] Check every citation it gives you, once, to see what happens
+- [ ] Write your own verification rule for consequential work
+- [ ] Redact names and personal data before pasting anything
+- [ ] Ask it to argue against its own answer
+- [ ] Never use it for a decision you could not explain yourself afterwards
+
 ## Go deeper
 
 - [Elements of AI](https://www.elementsofai.com/) — free, non-technical, from the University of Helsinki.

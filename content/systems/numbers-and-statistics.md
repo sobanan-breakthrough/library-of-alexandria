@@ -40,6 +40,52 @@ Numbers are the primary vehicle of modern persuasion, in medicine, politics, adv
 
 You instinctively ask for the denominator, you can estimate an unfamiliar quantity to within a factor of ten, and you can explain why a 99% accurate test for a rare disease mostly returns false positives.
 
+## Worked example
+
+
+**The screening test everyone gets wrong.** A disease affects 1 in 1,000 people. A test detects 99% of cases and gives a false positive 1% of the time. You test positive. What is the chance you have it?
+
+Most people, including many clinicians in published studies, say 99%. Work it through with 100,000 people:
+
+| | Have the disease | Do not | Total |
+| --- | --- | --- | --- |
+| Test positive | 99 | 999 | 1,098 |
+| Test negative | 1 | 98,901 | 98,902 |
+| **Total** | **100** | **99,900** | **100,000** |
+
+Of 1,098 positive results, 99 are real. That is about **9%**, not 99%.
+
+Nothing changed about the test's accuracy. What dominates is the base rate: the 1% error applied to 99,900 healthy people produces ten times more false positives than there are true cases. This is why population screening for rare conditions is genuinely difficult, and why a positive result usually means "have another test", not "you have it".
+
+::: example The same shape, elsewhere
+A fraud detection system that is "99% accurate" flagging rare fraud. A security screening system looking for rare threats. A recruitment algorithm predicting a rare outcome. A drug test for a rare drug. In every case, most positives are false, and the people affected are real.
+:::
+
+## Spot the trick
+
+
+| What you see | What is missing | Ask |
+| --- | --- | --- |
+| "Risk doubles" | The absolute numbers | "From what to what?" |
+| "87% of users improved" | A control group | "Compared to what?" |
+| "Average salary £68,000" | The distribution | "What's the median?" |
+| "Cases up 200%" | The starting number | "From how many?" |
+| A chart that looks dramatic | A zero baseline | "Where does the axis start?" |
+| "Study of 47 people found…" | Statistical power | "How big was the effect, and the interval?" |
+| "The most successful people all…" | The failures | "What about those who did the same and failed?" |
+| "Since we introduced X, Y improved" | Everything else that changed | "What else happened that year?" |
+| "9 out of 10 dentists" | The denominator and the question asked | "Out of how many asked, and what exactly?" |
+
+## Practise this week
+
+
+- [ ] Convert one risk you read about into "out of 1,000 people"
+- [ ] Find a chart with a truncated axis and redraw it mentally from zero
+- [ ] Ask "out of what?" of every percentage you meet for one day
+- [ ] Estimate something unfamiliar, then look it up and see how close you were
+- [ ] Work out the doubling time of your own debt or savings with the rule of 70
+- [ ] Find the median as well as the mean for one figure that matters to you
+
 ## Go deeper
 
 - *The Art of Statistics*, David Spiegelhalter — the best general-audience book on this, by a statistician who cares about public understanding.

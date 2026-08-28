@@ -50,6 +50,56 @@ Cooking is the largest controllable variable in both your food budget and your d
 
 You can make dinner from what is in the cupboard without a recipe, you taste and adjust as you go, and your food waste is minimal.
 
+## The technique table
+
+
+Learn the column on the right and you stop needing recipes.
+
+| Technique | Heat | The rule that makes it work | What it turns into dinner |
+| --- | --- | --- | --- |
+| Boil / simmer | Rolling, then low | Salt the water like the sea for pasta and greens | Pasta, grains, pulses, eggs, soup |
+| Fry / sauté | High, then medium | Dry food, hot pan, do not crowd it | Onions, mince, eggs, greens, fish |
+| Roast | 200–220°C | Oil, salt, space on the tray | Any vegetable, chicken thighs, whole fish |
+| Braise / stew | Brown high, then very low | Brown first, then liquid, then leave it alone | Cheap cuts, dried pulses, tough greens |
+| Steam | Boiling water, lid on | Do not let the water touch the food | Greens, fish, dumplings |
+| Assemble raw | None | Balance: salt, fat, acid, crunch | Salads, dressings, mezze, sandwiches |
+
+::: numbers Ratios worth memorising
+- **Vinaigrette: 3 parts oil to 1 part acid**, plus salt and something sharp (mustard, garlic).
+- **Rice: 1 part rice to 1.5 parts water**, lid on, 10 minutes, then 10 minutes off the heat untouched.
+- **Dried lentils: 1 part lentils to 3 parts liquid**, 20–25 minutes. No soaking.
+- **Pasta water: 10 g salt per litre.** The only chance to season the pasta itself.
+- **Batter or pancake: 1 egg : 100 ml milk : 50 g flour.**
+- **Brine for chicken: 6% salt** (60 g per litre) for an hour. Transforms cheap breast.
+:::
+
+## Worked example
+
+
+**One pot of lentils, four dinners.** Cook 500g of dried lentils with an onion, garlic, and a bay leaf. Salt at the end. That is twenty-five minutes of mostly unattended time.
+
+- **Night 1 — stew.** Add tinned tomatoes, cumin, a spoon of harissa. Serve with rice and yoghurt.
+- **Night 2 — soup.** Blend half with stock and lemon. Bread, olive oil, black pepper.
+- **Night 3 — salad.** Cold lentils, vinaigrette, red onion, parsley, feta, whatever vegetable is dying in the drawer.
+- **Night 4 — fritters.** Mash with an egg and flour, fry in patties, eat with yoghurt and hot sauce.
+
+Four completely different meals, one pot, one shop, about £6. The skill is not four recipes; it is knowing that a cooked base plus one technique plus acid equals a meal.
+
+::: safety The short food safety rules
+Chill leftovers within two hours, eat within two to three days, reheat until steaming hot all the way through. Cook poultry, mince and pork right through. Do not wash raw chicken. Cool rice fast, refrigerate, reheat once. Separate boards for raw meat, or do meat last.
+:::
+
+## Do this week
+
+
+- [ ] Stock the twenty-item shelf
+- [ ] Learn one ratio by heart and use it
+- [ ] Cook one base and eat it three different ways
+- [ ] Taste and adjust at three points in one meal
+- [ ] Sharpen your knife, or buy one that is sharp
+- [ ] Roast a tray of whatever vegetables are cheapest, at 220°C, with oil and salt
+- [ ] Cook one dish from a cuisine you did not grow up with
+
 ## Go deeper
 
 - *Salt, Fat, Acid, Heat*, Samin Nosrat — the best explanation of *why* cooking works.

@@ -47,6 +47,63 @@ Read it, then book a hands-on course. You cannot learn compression depth or a re
 
 You can recite DR ABC, you know where the nearest AED is, and you have practised compressions on a manikin within the last three years.
 
+## Numbers worth knowing
+
+
+::: numbers Time is the whole subject
+- **~10% per minute** — the fall in survival chance in cardiac arrest for every minute without CPR and defibrillation.
+- **100–120 per minute** — compression rate. Roughly the tempo of *Stayin' Alive* or *Nellie the Elephant*.
+- **5–6 cm** — compression depth in an adult. Deeper than most people are willing to push.
+- **30:2** — compressions to rescue breaths if you are trained and willing. Compression-only CPR is far better than nothing and is what bystanders are now encouraged to do.
+- **20 minutes** — cool a burn under running water. Not two minutes.
+- **5 minutes** — the point at which a seizure becomes an emergency, or if a second one follows.
+- **5 back blows, 5 abdominal thrusts** — the choking sequence for an adult who cannot cough or speak, alternating.
+- **4 minutes** — roughly how long you have before brain injury becomes likely. Ambulances are rarely that fast. This is why bystanders matter.
+:::
+
+## What to say when you call
+
+
+::: script The call, in order
+1. **"Ambulance."** (Or fire, or police.)
+2. **The address**, and how to find it: "Flat 4, 12 Kings Road — the entry code is 1234, it's the door beside the chip shop."
+3. **What has happened**: "A man in his sixties has collapsed and is not breathing normally."
+4. **How many people** are hurt.
+5. **Your name and number.**
+
+Then: **"I'm going to put you on speaker and start compressions."** Do not hang up — the call handler will coach you through it and can tell you where the nearest defibrillator is.
+
+If you cannot speak safely (UK): dial 999, then **press 55** on a mobile.
+:::
+
+## Worked example
+
+
+**A collapse in a supermarket.** A woman drops in the next aisle. Bystanders form a ring and no one moves.
+
+1. **Danger** — nothing electrical, nothing spilled. Approach.
+2. **Response** — shout, shake the shoulders. Nothing.
+3. **Point at a specific person**: "You, in the blue coat — call 999 and put it on speaker. You, in the green — ask the staff for the defibrillator and come straight back." Naming individuals defeats diffusion of responsibility, which is the reason crowds freeze.
+4. **Airway** — tilt the head, lift the chin.
+5. **Breathing** — look, listen, feel for ten seconds. Two irregular gasps. That is agonal breathing, which is **not** breathing.
+6. **Compressions** — heel of the hand on the centre of the chest, other hand on top, arms straight, push hard and fast. Do not stop to check a pulse.
+7. **The AED arrives** — switch it on and do exactly what the voice says. Bare chest, pads as pictured, stand clear when told. It will not shock a heart that does not need it.
+8. **Keep going** until the ambulance crew takes over, or the person starts breathing normally. Swap with someone every two minutes; good compressions are exhausting.
+
+::: safety You will not be sued for helping
+Good Samaritan protections exist across most jurisdictions, and in the UK the Social Action, Responsibility and Heroism Act 2015 explicitly requires courts to consider that someone was acting for the benefit of others. The realistic risk is not legal — it is that nobody acts.
+:::
+
+## Get ready this month
+
+
+- [ ] Book a certified first aid course — half a day
+- [ ] Find the two nearest public defibrillators to home and to work
+- [ ] Register for emergency SMS if your area has poor signal
+- [ ] Build or restock a first aid kit and diarise a yearly check
+- [ ] Learn the compression rhythm with a song at 100–120 bpm
+- [ ] Teach one other person the DR ABC sequence
+
 ## Go deeper
 
 - [British Red Cross — First aid](https://www.redcross.org.uk/first-aid) — free step-by-step guides and courses.

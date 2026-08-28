@@ -39,6 +39,41 @@ You can work on one difficult thing for 45 minutes without touching your phone, 
 Persistent difficulty with attention, organisation and impulse across years and settings — especially since childhood — may be ADHD or another condition, not a habit problem. Assessment and treatment change lives. Start with your doctor. See [Mental Health & Getting Help](#/module/mind/mental-health-and-getting-help).
 :::
 
+## Numbers worth knowing
+
+
+::: numbers The cost of the interruption
+- **Minutes, not seconds** — the time to fully resume a complex task after an interruption. Studies of knowledge work put it in the tens of minutes for deep tasks.
+- **~50%** — the error-rate increase observed in some interrupted-task experiments.
+- **Zero** — genuine simultaneous processing of two language or decision tasks. You are alternating and paying a switching cost each way.
+- **90 minutes** — a realistic maximum for most people's sustained deep focus in one block; two such blocks a day is a productive day by any historical standard.
+- **20 seconds** — roughly the friction threshold that changes behaviour. Putting the phone in another room works because it costs more than twenty seconds to retrieve.
+:::
+
+## Worked example
+
+
+**Building one protected block into a genuinely busy week.** Priya has a job with meetings, two children, and no obvious empty hours. The mistake is looking for a free two hours; there are none.
+
+1. **Find the actual peak.** For a fortnight she notes when she does her best thinking. It turns out to be 6:30–8:00am, before the house wakes — hours she had been spending on email and news.
+2. **Defend it structurally, not with willpower.** Phone charges in the kitchen overnight. Laptop closed the night before with tomorrow's first sentence written on paper. No browser tabs left open.
+3. **Name the single task the night before.** One line, on paper, visible. Not a list — a task.
+4. **Accept 60 minutes, four days a week.** Not 90 minutes, seven days. The plan has to survive a bad night and a sick child, or it will be abandoned in week two.
+5. **Move the input to defined windows.** Messages and news at 12:30 and 5pm. Colleagues learn this within a fortnight and nothing breaks.
+6. **Park the place.** She stops mid-sentence rather than at a natural end, so re-entry the next morning takes seconds.
+
+The gain is not four hours of extra work. It is that the four hours that matter are no longer the ones being sacrificed.
+
+## Reduce the friction this week
+
+
+- [ ] Turn off all notifications except calls from people you would answer at midnight
+- [ ] Buy an alarm clock and charge the phone in another room
+- [ ] Delete two apps from your phone and use the browser instead
+- [ ] Identify your peak two hours and block them four days next week
+- [ ] Write tomorrow's single most important task on paper tonight
+- [ ] Take one walk with no headphones and no phone
+
 ## Go deeper
 
 - *Deep Work*, Cal Newport — the case for and practice of undistracted work.

@@ -40,6 +40,51 @@ Your tools — knives, drills, notebooks, software, spreadsheets — set a ceili
 
 You can sharpen an edge, you know your ten shortcuts, your tools are where you left them and in working order, and you have automated something you used to do by hand.
 
+## Worked example
+
+
+**Ten minutes of setup, repaid every day.** Two people do the same job. One never configured anything.
+
+| Task, done 20 times a week | Unconfigured | Configured | Saved per year |
+| --- | --- | --- | --- |
+| Navigate to the working folder | 8 clicks | A saved shortcut | ~14 hours |
+| Start a standard document | Copy an old one, delete the contents | A template | ~10 hours |
+| Rename a batch of files | One at a time | One command | ~20 hours |
+| Find a file by content | Guess where it is | One search command | ~15 hours |
+| Common formatting | Mouse to a menu | A keyboard shortcut | ~8 hours |
+| Back up the current work | Not done at all | Automatic | One catastrophe |
+
+Roughly two working weeks a year, from an afternoon of setup. The point is not the specific figure; it is that friction you have stopped noticing is still being paid.
+
+## Maintenance, by tool
+
+
+| Tool | Do this | How often |
+| --- | --- | --- |
+| Kitchen knife | Hone, then sharpen properly | Weekly / twice a year |
+| Chisel or plane | Sharpen and oil | Before each use |
+| Drill | Charge, clear the chuck, check bits | Monthly |
+| Saw | Clean, oil lightly, protect the teeth | After use |
+| Digital workspace | Clear the desktop, empty downloads, check backups | Weekly |
+| Files and folders | One naming convention, applied | Continuously |
+| Passwords and keys | Rotate anything exposed, check the vault | Yearly |
+| Safety kit | Replace worn gloves, check glasses, restock plugs | Yearly |
+
+::: safety The exposures that do not heal
+Hearing loss and lung damage are cumulative and permanent, and both arrive from short unprotected jobs — five minutes of cutting, one afternoon of sanding. Ear defenders and a proper mask cost less than a single lost decibel. Wear them for the five-minute job, which is exactly when people do not.
+:::
+
+## Set up once, then maintain
+
+
+- [ ] Learn ten keyboard shortcuts for the software you use most
+- [ ] Set up templates for the two documents you make most often
+- [ ] Learn to sharpen one edged tool properly
+- [ ] Buy and actually use the safety kit — eyes, ears, lungs, hands
+- [ ] Make a jig or template for something you repeat
+- [ ] Automate one repetitive task
+- [ ] Put a monthly tool check in the calendar
+
 ## Go deeper
 
 - [iFixit](https://www.ifixit.com/) — repair and maintenance guides, free.

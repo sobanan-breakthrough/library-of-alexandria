@@ -38,6 +38,55 @@ A culture that treats rest as laziness and play as childish produces exhausted a
 
 You can name what kind of tired you are. You have a protected recurring stop that you keep. You do at least one thing purely because you enjoy it. You can be unproductive without guilt.
 
+## Diagnose the tiredness
+
+
+The commonest mistake is treating every kind of tired with the same remedy — usually a screen, which fixes none of them.
+
+| Kind of tired | What it feels like | What actually helps | What makes it worse |
+| --- | --- | --- | --- |
+| Physical | Heavy limbs, aching | Sleep, a bath, lying down | Pushing through |
+| Mental | Cannot hold a thought, re-reading sentences | A walk, no input, a change of task | More screens |
+| Sensory | Irritable, want the lights off | Quiet, dark, no notifications | Scrolling in a dark room |
+| Emotional | Cannot be bothered with people you love | Solitude, or one safe person | Performing fine |
+| Social | Depleted after company, even good company | Alone time, unnegotiated | Another obligation |
+| Creative | Nothing comes; everything feels derivative | Input from a different field, wandering | Trying harder |
+| Moral | Cynical, detached, hollow | Naming the values conflict; sometimes changing the situation | A holiday and a return to the same conditions |
+
+::: numbers What recovery actually needs
+- **Detachment** is the studied ingredient. Time off spent thinking about work does not restore.
+- **Frequent and small** beats rare and large. Recovery works better in daily and weekly doses than in one annual fortnight.
+- **Burnout responds to workload, control, reward, community, fairness and values** — six organisational factors, not to a spa weekend.
+- **Sleep is the floor.** No amount of leisure compensates for chronic short sleep.
+- **Rest is unequally available.** People with caring responsibilities, insecure work or multiple jobs have far less of it, and that is structural rather than personal.
+:::
+
+## Worked example
+
+
+**A protected stop, defended for a year.** Every attempt at "resting more" had failed, because it was a hope rather than a slot.
+
+1. **Chose the smallest defensible unit:** Sunday from 4pm. Not a whole day, not a weekend.
+2. **Wrote what happens in it:** no admin, no email, no life-logistics conversations. Cooking allowed, because she likes it.
+3. **Told two people**, so it became a commitment rather than a preference.
+4. **Handled the guilt** by scheduling the admin explicitly on Saturday morning, so the mind had somewhere to put it.
+5. **Killed the collapse pattern** by writing tomorrow's first task before stopping — the note is what lets the mind release it.
+6. **Recovered something she loved at twelve:** drawing badly, on purpose, with no audience.
+7. **Reviewed after a month.** 4pm was too late; moved to 2pm. The review is why it survived.
+
+By month three it was the load-bearing hour of the week, and colleagues had learned it without being told twice.
+
+## Do this week
+
+
+- [ ] Diagnose which tiredness you actually have before choosing a remedy
+- [ ] Protect one recurring stop, and tell two people about it
+- [ ] Take one walk with no input at all
+- [ ] Write tomorrow's first task before you stop working
+- [ ] Do one thing badly on purpose
+- [ ] Recover one thing you loved at twelve
+- [ ] Notice guilt while resting, and name it rather than obeying it
+
 ## Go deeper
 
 - *Rest*, Alex Soojung-Kim Pang — the research on how serious workers actually rest.

@@ -36,6 +36,42 @@ Credentials are a proxy for ability, and an expensive, slow, unevenly distribute
 
 You can send someone a link or a document that shows what you can do, without explanation. You know what your next skill is and why. You have a done-log with numbers in it.
 
+## Evidence, by job
+
+
+The claim on the left is worthless. The evidence on the right is what gets you hired.
+
+| Instead of | Show this |
+| --- | --- |
+| "Hard worker" | "Covered 14 double shifts in six months with no sickness absence" |
+| "Organised" | "Ran the rota for 14 staff across two sites for a year" |
+| "Good with people" | "Handled complaints on a 200-cover Saturday; two written compliments" |
+| "Attention to detail" | "Reduced picking errors on my line from 3% to under 1% in eight weeks" |
+| "Team player" | "Trained four new starters; three still there after a year" |
+| "Problem solver" | "Redesigned the returns process; cut handling time by a third" |
+| "Caring" | "Supported a resident through end-of-life care alongside their family" |
+| "Tech skills" | A link to something working that you built |
+| "Creative" | Three finished pieces, and what you would change about each |
+
+::: example Portfolios for jobs nobody thinks have portfolios
+A cleaner: dated before-and-after photographs of a deep clean, plus a one-page method sheet for a difficult surface.
+A carer: an anonymised account of a difficult situation, what you did, and what the family said.
+An administrator: the spreadsheet you rebuilt, with a note on what it replaced and the time it saved.
+A driver: a clean licence record, fuel efficiency figures, and a route you re-planned.
+A parent returning to work: the household budget you ran on a fifth of the income, the appeal you won, the committee you chaired at the school.
+:::
+
+## Build the evidence
+
+
+- [ ] Audit honestly: can do unaided / can do with help / cannot do yet
+- [ ] Pick one skill for the next 90 days, chosen for demand
+- [ ] Write your one-page evidence sheet: five claims, five pieces of proof
+- [ ] Start a done-log — three things a month, with numbers
+- [ ] Ship one small finished thing this fortnight
+- [ ] Find one person better than you who will give you honest feedback
+- [ ] Write down what you learned outside paid work, and count it
+
 ## Go deeper
 
 - [freeCodeCamp](https://www.freecodecamp.org/) and [The Odin Project](https://www.theodinproject.com/) — free, project-based technical curricula.

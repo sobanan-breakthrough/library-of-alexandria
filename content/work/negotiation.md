@@ -39,6 +39,53 @@ A pay rise compounds: it raises every subsequent offer, pension contribution and
 
 You know the market band for your role, you have asked for more at least once, you have a written walk-away number, and you can sit through five seconds of silence.
 
+## Worked example
+
+
+**A £4,000 rise, in one conversation.** Tom is on £31,000, took on a supervisor's duties nine months ago when a colleague left, and has never had the title or the money.
+
+::: example What he did, in order
+**Research (a week before).** Advertised roles for the same scope in the same city: £34,000–£38,000. He screenshots three. He also learns the internal band exists and tops out at £37,500.
+
+**Three numbers, written down.** Target £37,000. Settle £35,000. Walk-away £33,500 — below which he starts looking, and he means it.
+
+**Booking it properly.** "Could we book 30 minutes to talk about my pay and role? I'd like to give you the evidence in advance." He sends a five-line summary the day before, so his manager is not ambushed and can pre-clear a number.
+
+**The conversation.**
+Tom: "Over the last nine months I've run the supervisor's duties on top of my own — the rota, the two new starters, and the audit that came back clean for the first time in three years. Advertised roles at this scope are £34,000 to £38,000, and I understand our internal band goes to £37,500. I'm asking for £37,000."
+Then he stops talking.
+Manager: "I can't do 37. I could probably do 34."
+Tom: "Thank you — that's a real move and I appreciate it. £34,000 is at the bottom of the market range for a job I'm already doing. Could we get to £36,000, and if the budget genuinely won't stretch, could we do £35,000 now with a review at six months and the title changed straight away?"
+Manager: "Let me check. Probably £35,000 and the title."
+
+**The close.** "That works. Could you confirm by email — the new salary, the title, the effective date, and the review date?"
+:::
+
+He gained £4,000 a year plus a title that raises every future offer. The whole thing took 25 minutes and the research took an hour.
+
+## Numbers worth knowing
+
+
+::: numbers Why one conversation compounds
+- **A £3,000 rise at 30**, carried forward with typical increases, is worth well over £100,000 across a working life — before pension effects.
+- **Employer pension contributions** are usually a percentage of salary, so a rise silently raises them too.
+- **5 seconds** — how long to stay silent after naming your number. It feels like a minute.
+- **1 number, 1 source** — the minimum preparation. Never open with a figure you cannot justify.
+- **24 hours** — the delay to request before accepting anything. Always available, always reasonable.
+:::
+
+## Prepare before you ask
+
+
+- [ ] Research the band from adverts, surveys, union rate cards or people
+- [ ] Write three numbers: target, settle, walk-away
+- [ ] List two or three pieces of evidence with numbers attached
+- [ ] Decide what non-pay items you would accept instead
+- [ ] Rehearse the ask out loud with someone
+- [ ] Book a specific meeting for the purpose
+- [ ] Plan the "what would need to be true?" follow-up for a no
+- [ ] Plan to ask for written confirmation
+
 ## Go deeper
 
 - *Getting to Yes*, Fisher & Ury — the foundational text on interest-based negotiation.

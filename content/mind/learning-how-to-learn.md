@@ -37,6 +37,41 @@ Most people were never taught how learning works, so they use the methods that *
 
 You can shut the book and reconstruct the argument. You feel mild discomfort while studying and confidence afterwards, rather than the reverse. You know what you got wrong last week.
 
+## Numbers worth knowing
+
+
+::: numbers What the research actually found
+- **Roughly double** — the retention advantage of retrieval practice over re-reading in repeated experiments, measured a week later.
+- **1 day → 1 week → 1 month** — a spacing ladder that works for almost anything. The exact intervals matter far less than the fact of spacing.
+- **~20 minutes** — the point at which unbroken passive reading starts losing most people. Retrieval resets attention.
+- **3–5 items** — roughly what working memory holds at once. This is why breaking material into chunks is not a study trick but a hard constraint.
+- **50–70%** — the recall accuracy that seems to produce the best learning. Getting everything right means the material is too easy; getting nothing right means the step is too big.
+:::
+
+## Worked example
+
+
+**Learning to read an electrical circuit diagram, over two weeks.** Not a school subject, and the method is identical.
+
+1. **Day 1, 25 minutes.** Read one explainer once. Then close it and draw, from memory, the five symbols you can remember and what they do. Check. Fill the gaps in a different colour. You will get three of five. That is the right difficulty.
+2. **Day 2, 10 minutes.** Draw all five from memory again, before looking. Then add three new symbols the same way.
+3. **Day 2, immediately after.** Do the thing: find a real diagram — a boiler manual, a car fuse box — and try to read it. Where you stall is your syllabus.
+4. **Day 4.** Interleave: mix the symbols with the two circuit *patterns* you have learned, rather than drilling symbols alone. Harder, and it is what builds the ability to recognise them in the wild.
+5. **Day 8.** Explain a circuit out loud to someone who does not know the subject. Where you go vague is where you do not understand.
+6. **Day 30.** One five-minute retrieval pass. This is the one people skip, and it is the one that turns two weeks of work into something you still have next year.
+
+Total time: under two hours, spread out. The same two hours in one sitting would produce a fraction of the retention.
+
+## Turn any material into a study plan
+
+
+- [ ] Turn every heading into a question you have to answer from memory
+- [ ] Do a blank-page recall after reading anything, before you re-read it
+- [ ] Schedule the four passes: same day, next day, one week, one month
+- [ ] Separate the facts (flashcards) from the understanding (explaining aloud)
+- [ ] Find one real task that uses the material and attempt it early
+- [ ] Keep a single log: what you studied, one thing you got wrong, next question
+
 ## Go deeper
 
 - *Make It Stick*, Brown, Roediger & McDaniel — the readable summary of the research base.

@@ -40,6 +40,58 @@ You can name what you feel with precision, you notice the surge before you act o
 If low mood, anxiety or anger is persistent, worsening, or you are having thoughts of harming yourself or someone else, that needs support, not self-management. See [Mental Health & Getting Help](#/module/mind/mental-health-and-getting-help).
 :::
 
+## A bigger vocabulary
+
+
+Precision is the whole skill. When people say "stressed" or "angry" they are usually feeling one of these, and each needs a different response.
+
+| Instead of "angry" | What it actually is | What it points at |
+| --- | --- | --- |
+| Frustrated | Blocked from a goal | The obstacle, not the person |
+| Resentful | Repeated unfairness, unspoken | A boundary you never set |
+| Indignant | A value was violated | Something worth naming out loud |
+| Humiliated | Diminished in front of others | Repair, and often distance |
+| Betrayed | Trust broken by someone close | A conversation, not a punishment |
+
+| Instead of "stressed" | What it actually is | What it points at |
+| --- | --- | --- |
+| Overwhelmed | Too many open loops | Write them down; triage |
+| Anxious | Anticipating a threat | Check the prediction against evidence |
+| Dreading | A specific future event | Preparation, or a decision to decline |
+| Depleted | Genuinely out of resources | Rest, food, sleep — not effort |
+| Trapped | No visible option | Someone else's eyes on the problem |
+
+## Say it like this
+
+
+::: script In the moment
+**Naming it, to yourself**
+"This is shame." · "This is dread." · "I'm depleted, not incapable."
+
+**Buying ninety seconds**
+"Give me a minute." · "I want to answer that properly — can I come back to you in five?"
+
+**Asking for what would help**
+"I don't need it fixed. I need you to sit here for ten minutes."
+"Can you take this decision? I don't trust my judgement right now."
+
+**Naming the signal without the story**
+"The signal is: I feel dismissed. The story I'm telling is that you always do this. I'd like to deal with the signal."
+
+**When someone else is flooded**
+"You don't have to be calm. Do you want company or space?"
+:::
+
+## Build the toolkit
+
+
+- [ ] Learn the physiological sigh and use it once today, deliberately
+- [ ] Write your own early-warning list: the five things you do before you blow
+- [ ] Pick three feelings you habitually call "stressed" and name them precisely
+- [ ] Try twenty minutes of unedited writing about something difficult
+- [ ] Agree the 90-second rule with yourself for messages and money
+- [ ] Ask someone "do you want thoughts, or do you want me to just listen?"
+
 ## Go deeper
 
 - *Permission to Feel*, Marc Brackett — emotional literacy, from the researcher who built the schools programme.

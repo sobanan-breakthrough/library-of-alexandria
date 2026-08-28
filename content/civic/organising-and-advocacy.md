@@ -40,6 +40,64 @@ Nearly every protection you currently take for granted — weekends, safety rule
 
 You can name your target and your ask in one sentence, three other people could run the next meeting without you, and you have written evidence you obtained yourself.
 
+## Worked example
+
+
+**A crossing outside a primary school, in eleven weeks.** Two near-misses, a petition that had been circulating for two years, and nothing had happened.
+
+::: example What changed
+**Week 1 — find the decision-maker.** Not "the council". A freedom of information request produced the road safety team's assessment criteria and the named officer who scores them. The scheme had been assessed and scored below threshold on pedestrian counts.
+
+**Week 2 — the winnable ask.** Not "make the road safe". "Re-survey pedestrian counts at 8:40am on a school day, and reassess against the criteria." Specific, cheap, and clearly within one officer's power.
+
+**Weeks 3–5 — twenty one-to-ones.** Not a petition. Conversations at the school gate that found: a nurse who had treated a child hit on that road, two parents willing to speak publicly, and a governor who knew the ward councillor.
+
+**Week 6 — evidence they cannot dismiss.** Parents counted crossings themselves for five mornings: 214 children in twenty minutes. The council's survey had been done at 11am in the school holidays. That single fact was the campaign.
+
+**Week 7 — escalate one rung.** A letter to the officer with the count, copied to the ward councillor, asking for the re-survey. Polite, factual, with a date.
+
+**Week 9 — turn up.** Nine parents at the committee meeting, one two-minute statement from the nurse. Almost nobody else attends these meetings, which is exactly why nine people is a lot.
+
+**Week 11 — the re-survey is agreed**, the score changes, the crossing enters the programme.
+:::
+
+The petition had 800 signatures and did nothing on its own. What worked was a named target, a re-survey they could not refuse, and nine bodies in a room.
+
+## Say it like this
+
+
+::: script Organising conversations
+**The one-to-one, which is the basic unit**
+"What's the thing about living here that bothers you most?" · "What have you tried?" · "If we did something about it, would you come to one meeting?"
+
+**The ask — always specific, always to a person**
+"Would you knock on ten doors on your street this week?" Not "get involved".
+
+**To a decision-maker**
+"We're asking you to [specific action] by [date]. Can you tell us whether you will, and if not, who can?"
+
+**Building a coalition on stated self-interest**
+"Here's what we want and why. What do you want out of this? I'd rather know now than find out later."
+
+**Handling a brush-off**
+"I understand the constraints. What would need to change for this to be possible, and who decides that?"
+
+**Claiming the win**
+"We got the re-survey. That happened because nine people turned up. Here's the next thing."
+:::
+
+## Start a campaign properly
+
+
+- [ ] Write it on one page: problem, target (a named person), ask, assets, next three actions
+- [ ] Have twenty one-to-one conversations before any public launch
+- [ ] File a freedom of information request early — documents take weeks
+- [ ] Gather one piece of evidence the other side cannot dismiss
+- [ ] Hold a first meeting that ends with decisions and jobs
+- [ ] Give every person a small, specific task
+- [ ] Turn up where the decision is actually made
+- [ ] Record and celebrate the win, however partial
+
 ## Go deeper
 
 - *Rules for Radicals*, Saul Alinsky — the foundational text on tactics and power.

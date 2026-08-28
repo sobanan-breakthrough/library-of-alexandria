@@ -42,6 +42,68 @@ You can name the moment you flood. You have apologised without a "but" this year
 Repair techniques do not apply to coercion, intimidation, threats, financial control, monitoring or violence. Those are not conflicts to negotiate. See [Boundaries & Consent](#/module/people/boundaries-and-consent), and contact a domestic abuse service — UK: **0808 2000 247**, 24 hours.
 :::
 
+## Worked example
+
+
+**The same argument, run twice.** The dishwasher has not been emptied. Again.
+
+::: example The version that escalates
+"You never do anything in this house. I do everything. You just sit there."
+"Oh here we go. I worked twelve hours today, what did you do?"
+"Don't you dare. Do you know what I did today?"
+*(Twenty minutes later nobody is talking about the dishwasher, three old grievances have been added, and one person has left the room.)*
+:::
+
+::: example The version that resolves
+"When I came in and the dishwasher was still full, I felt like the house runs on me. I know that's not all of it. Could we work out a system so it's not a thing we keep having?"
+"I'm tired and that landed as an accusation. Can I say something first?"
+"Go on."
+"I did mean to do it. I got in at nine and fell asleep on the sofa. I'm not pretending it's fine — I just don't want the whole day rewritten."
+"Fair. So it's not that you don't care, it's that nine o'clock is too late for it to happen."
+"Yes."
+"Then can it be mine on the days you're on lates, and yours otherwise? And if I'm annoyed, I'll say it that evening rather than saving it up."
+:::
+
+The second version has a soft start-up, one issue only, a repair attempt accepted, a check of understanding, and an agreement about the pattern rather than the incident.
+
+## Say it like this
+
+
+::: script The moves, in order
+**Soft start-up**
+"When [specific event], I felt [emotion], because [need]. Could we [request]?"
+
+**The stated pause — not disappearing**
+"I'm too heated to be fair. I need thirty minutes, and then I want to finish this."
+
+**Repair attempts, mid-argument**
+"That came out wrong — can I start again?" · "I don't want to win this." · "We're on the same side here." · "Can we sit down? I'm arguing standing up."
+
+**Accepting a repair attempt (this matters more than making one)**
+"Okay. Yes. Let's start again."
+
+**Checking before disagreeing**
+"Let me make sure I've got it. You're saying [X]. Have I got that right?"
+
+**A real apology**
+"I [what I did]. I can see it [impact]. I'm sorry. I'm going to [what changes]." No "but".
+
+**Naming a pattern rather than an incident**
+"This is the third time this month. I don't want to relitigate the others — I want to change the setup so it stops happening."
+:::
+
+## Do this in your next disagreement
+
+
+- [ ] Raise it at a time when nobody is hungry, drunk, exhausted or in public
+- [ ] Open with the specific event, your feeling and your need
+- [ ] One issue only — no kitchen-sinking
+- [ ] Notice your own flooding signs and take a stated pause
+- [ ] Summarise their position until they agree you have it
+- [ ] Make or accept one repair attempt
+- [ ] Repair within 24 hours, even partially
+- [ ] Write the difficult message tonight and send it tomorrow
+
 ## Go deeper
 
 - *Difficult Conversations*, Stone, Patton & Heen (Harvard Negotiation Project) — the best single book on this.

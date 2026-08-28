@@ -2,10 +2,11 @@
   "meta": {
     "title": "Library of Alexandria",
     "tagline": "Everything a person needs to thrive, in one open library.",
-    "version": "0.2.1",
+    "version": "0.3.0",
     "license": "CC BY-SA 4.0 (content) / MIT (code)",
     "updated": "2026-08-28",
-    "schema": 2
+    "schema": 2,
+    "timeBasis": "Estimated reading at 200 words per minute, plus time to do one practice from the module."
   },
   "levels": {
     "Foundation": "Assume nothing. This is the floor everyone deserves.",
@@ -211,7 +212,7 @@
           "id": "first-aid-and-emergencies",
           "title": "First Aid & Emergencies",
           "level": "Foundation",
-          "minutes": 60,
+          "minutes": 65,
           "summary": "The handful of actions that save lives in the first five minutes.",
           "tags": [
             "safety",
@@ -320,7 +321,7 @@
           "id": "mental-health-and-getting-help",
           "title": "Mental Health & Getting Help",
           "level": "Foundation",
-          "minutes": 45,
+          "minutes": 50,
           "summary": "Recognising trouble in yourself and others, and the routes to help.",
           "tags": [
             "wellbeing",
@@ -370,7 +371,7 @@
           "id": "debt-and-credit",
           "title": "Debt & Credit",
           "level": "Foundation",
-          "minutes": 60,
+          "minutes": 65,
           "summary": "How debt works, which kinds are emergencies, and how to get free.",
           "tags": [
             "money",
@@ -392,7 +393,7 @@
           "id": "tax-and-payslips",
           "title": "Tax & Payslips",
           "level": "Practical",
-          "minutes": 45,
+          "minutes": 50,
           "summary": "Read your payslip, understand deductions, claim what is yours.",
           "tags": [
             "money",
@@ -412,7 +413,7 @@
           "id": "saving-and-investing",
           "title": "Saving & Investing",
           "level": "Deep",
-          "minutes": 70,
+          "minutes": 75,
           "summary": "Compounding, index funds, risk, and ignoring almost everyone.",
           "tags": [
             "money",
@@ -435,7 +436,7 @@
           "id": "scams-and-consumer-rights",
           "title": "Scams & Consumer Rights",
           "level": "Practical",
-          "minutes": 40,
+          "minutes": 45,
           "summary": "Spot the con, refuse the pressure, get your money back.",
           "tags": [
             "money",
@@ -466,7 +467,7 @@
           "id": "finding-work",
           "title": "Finding Work",
           "level": "Practical",
-          "minutes": 55,
+          "minutes": 60,
           "summary": "Where jobs actually come from, and why applications alone fail.",
           "tags": [
             "work",
@@ -527,7 +528,7 @@
           "id": "workplace-rights",
           "title": "Workplace Rights",
           "level": "Foundation",
-          "minutes": 45,
+          "minutes": 50,
           "summary": "Contracts, pay, hours, discrimination, dismissal, and who to call.",
           "tags": [
             "work",
@@ -569,7 +570,7 @@
           "id": "self-employment",
           "title": "Self-Employment",
           "level": "Deep",
-          "minutes": 65,
+          "minutes": 70,
           "summary": "Being your own employer: pricing, invoicing, tax and feast-or-famine.",
           "tags": [
             "work",
@@ -621,7 +622,7 @@
           "id": "conflict-and-repair",
           "title": "Conflict & Repair",
           "level": "Practical",
-          "minutes": 55,
+          "minutes": 60,
           "summary": "Disagree without destroying. Repair after you have.",
           "tags": [
             "communication",
@@ -642,7 +643,7 @@
           "id": "friendship-and-community",
           "title": "Friendship & Community",
           "level": "Foundation",
-          "minutes": 45,
+          "minutes": 50,
           "summary": "Adult friendship does not happen by accident. Build it deliberately.",
           "tags": [
             "relationships",
@@ -661,7 +662,7 @@
           "id": "love-and-partnership",
           "title": "Love & Partnership",
           "level": "Deep",
-          "minutes": 60,
+          "minutes": 65,
           "summary": "Choosing well, staying well, and leaving well.",
           "tags": [
             "relationships",
@@ -702,7 +703,7 @@
           "id": "family-and-care",
           "title": "Family & Care",
           "level": "Deep",
-          "minutes": 55,
+          "minutes": 60,
           "summary": "The relationships you did not choose, and the duty you did.",
           "tags": [
             "relationships",
@@ -734,7 +735,7 @@
           "id": "cooking-without-recipes",
           "title": "Cooking Without Recipes",
           "level": "Foundation",
-          "minutes": 60,
+          "minutes": 65,
           "summary": "Six techniques and a stocked shelf beat a thousand recipes.",
           "tags": [
             "food",
@@ -753,7 +754,7 @@
           "id": "housing-and-renting",
           "title": "Housing & Renting",
           "level": "Foundation",
-          "minutes": 60,
+          "minutes": 65,
           "summary": "Deposits, contracts, disrepair, eviction — and your leverage.",
           "tags": [
             "housing",
@@ -773,7 +774,7 @@
           "id": "repairs-and-maintenance",
           "title": "Repairs & Maintenance",
           "level": "Practical",
-          "minutes": 55,
+          "minutes": 60,
           "summary": "Fuses, taps, drains, drills. Stop paying someone for ten minutes' work.",
           "tags": [
             "practical",
@@ -841,7 +842,7 @@
           "id": "rights-and-the-law",
           "title": "Rights & The Law",
           "level": "Foundation",
-          "minutes": 55,
+          "minutes": 60,
           "summary": "What law is, the rights you already hold, and how to get free advice.",
           "tags": [
             "law",
@@ -860,7 +861,7 @@
           "id": "how-power-works",
           "title": "How Power Works",
           "level": "Deep",
-          "minutes": 65,
+          "minutes": 70,
           "summary": "Institutions, money, media, incentives — who decides and why.",
           "tags": [
             "politics",
@@ -899,7 +900,7 @@
           "id": "digital-safety-and-privacy",
           "title": "Digital Safety & Privacy",
           "level": "Foundation",
-          "minutes": 50,
+          "minutes": 55,
           "summary": "Passwords, 2FA, backups, and reducing your attack surface.",
           "tags": [
             "tech",
@@ -919,7 +920,7 @@
           "id": "organising-and-advocacy",
           "title": "Organising & Advocacy",
           "level": "Deep",
-          "minutes": 55,
+          "minutes": 60,
           "summary": "How a handful of people actually shift a decision.",
           "tags": [
             "politics",
@@ -971,7 +972,7 @@
           "id": "how-computers-work",
           "title": "How Computers Work",
           "level": "Practical",
-          "minutes": 60,
+          "minutes": 65,
           "summary": "From transistor to internet, enough to stop being mystified.",
           "tags": [
             "tech",
@@ -990,7 +991,7 @@
           "id": "ai-literacy",
           "title": "AI Literacy",
           "level": "Foundation",
-          "minutes": 55,
+          "minutes": 60,
           "summary": "What these systems are, what they cannot do, and how to use them well.",
           "tags": [
             "tech",
@@ -1189,7 +1190,7 @@
           "id": "ethics-in-practice",
           "title": "Ethics in Practice",
           "level": "Deep",
-          "minutes": 60,
+          "minutes": 65,
           "summary": "Frameworks for real decisions where both options cost something.",
           "tags": [
             "ethics",
@@ -1208,7 +1209,7 @@
           "id": "time-and-mortality",
           "title": "Time & Mortality",
           "level": "Deep",
-          "minutes": 50,
+          "minutes": 55,
           "summary": "Roughly four thousand weeks. Spend them on purpose.",
           "tags": [
             "meaning",
@@ -1227,7 +1228,7 @@
           "id": "grief-and-loss",
           "title": "Grief & Loss",
           "level": "Foundation",
-          "minutes": 45,
+          "minutes": 50,
           "summary": "What grief actually does, and how to be useful to the grieving.",
           "tags": [
             "meaning",
@@ -1247,7 +1248,7 @@
           "id": "rest-and-play",
           "title": "Rest & Play",
           "level": "Foundation",
-          "minutes": 40,
+          "minutes": 45,
           "summary": "Not a reward for productivity. A requirement for being alive.",
           "tags": [
             "wellbeing",
@@ -1296,7 +1297,7 @@
           "id": "climate-literacy",
           "title": "Climate Literacy",
           "level": "Foundation",
-          "minutes": 55,
+          "minutes": 60,
           "summary": "The physics, the numbers, the honest levers, minus the noise.",
           "tags": [
             "environment",
@@ -1335,7 +1336,7 @@
           "id": "weather-and-navigation",
           "title": "Weather & Navigation",
           "level": "Practical",
-          "minutes": 50,
+          "minutes": 55,
           "summary": "Read the sky, read a map, find north without a phone.",
           "tags": [
             "practical",
@@ -1354,7 +1355,7 @@
           "id": "wilderness-basics",
           "title": "Wilderness Basics",
           "level": "Practical",
-          "minutes": 55,
+          "minutes": 60,
           "summary": "Water, warmth, shelter, signal — and not needing rescue.",
           "tags": [
             "outdoors",
@@ -1386,7 +1387,7 @@
           "id": "becoming-an-adult",
           "title": "Becoming an Adult",
           "level": "Foundation",
-          "minutes": 50,
+          "minutes": 55,
           "summary": "What changes legally and practically, and what nobody tells you.",
           "tags": [
             "transition",
@@ -1445,7 +1446,7 @@
           "id": "becoming-a-parent",
           "title": "Becoming a Parent",
           "level": "Deep",
-          "minutes": 60,
+          "minutes": 65,
           "summary": "The first year: survival, attachment, money, and your relationship.",
           "tags": [
             "transition",
@@ -1465,7 +1466,7 @@
           "id": "caring-for-someone",
           "title": "Caring for Someone",
           "level": "Deep",
-          "minutes": 50,
+          "minutes": 55,
           "summary": "Unpaid care: the practicalities, the rights, and not disappearing.",
           "tags": [
             "care",
@@ -1485,7 +1486,7 @@
           "id": "ageing-and-the-end",
           "title": "Ageing & The End",
           "level": "Deep",
-          "minutes": 55,
+          "minutes": 60,
           "summary": "Wills, wishes, decline, dying — the conversations to have early.",
           "tags": [
             "transition",

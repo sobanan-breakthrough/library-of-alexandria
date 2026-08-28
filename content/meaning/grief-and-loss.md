@@ -50,6 +50,57 @@ You can sit with someone in pain without trying to fix it, you can say the dead 
 UK: [Cruse Bereavement Support](https://www.cruse.org.uk/) 0808 808 1677; [Sands](https://www.sands.org.uk/) for pregnancy and baby loss; [Winston's Wish](https://www.winstonswish.org/) for bereaved children; [Samaritans](https://www.samaritans.org/) 116 123 at any hour. If you are having thoughts of ending your life, that is an emergency — contact a crisis line or emergency services now.
 :::
 
+## Worked example
+
+
+**Being useful to someone bereaved, over a year.** Most support arrives in week one and vanishes by week four, which is roughly when it starts to be needed.
+
+::: example A calendar of usefulness
+**Days 1–3.** Do not ask what they need; they do not know. Do a specific thing: food on the step, the school run, a lift to the registrar. Say the dead person's name.
+**Week 1.** Offer one concrete task and take it fully: "I'll handle notifying the utilities — send me the account numbers." Death admin is enormous and nobody warns you.
+**Weeks 2–4.** Keep turning up while everyone else stops. A text with no question in it: "Thinking of you. No need to reply."
+**Month 2.** Ask about them, not about how they are coping. "What was he like at twenty?" People are desperate to talk about the person and terrified of boring you.
+**Month 3.** Practical, unglamorous help. Probate paperwork, sorting a wardrobe if asked — never without being asked.
+**Month 6.** Note that the fog is often worse here than at the funeral, because the structure has gone and everyone assumes it is over.
+**Firsts.** Birthday, anniversary of the death, first Christmas. Diarise all three. Send something on the day.
+**One year.** "Thinking of you today. And of Michael." Almost nobody does this. It is remembered for the rest of the person's life.
+:::
+
+## Say it like this
+
+
+::: script What helps, and what to avoid
+**Instead of "let me know if you need anything"**
+"I'm dropping food round Thursday — I'll leave it on the step, no need to talk."
+"I can take the kids Saturday morning. Say the word."
+"I'm free to sit with you while you make those calls."
+
+**When you do not know what to say**
+"I don't know what to say, but I'm here and I'm not going anywhere."
+
+**Talking about the person**
+"I keep thinking about the time he…" · "What was she like when you met?" · Use their name.
+
+**If you are grieving, telling people what you need**
+"I don't want advice. I want to talk about him."
+"I need company but I don't want to talk. Can you just be here?"
+"I can't do the party. I'll see you next month."
+
+**Do not say**
+"At least…" · "Everything happens for a reason" · "They're in a better place" · "How are you?" as a formality · "You're so strong."
+:::
+
+## Do this
+
+
+- [ ] If someone you know is bereaved, do one specific thing this week
+- [ ] Diarise the anniversary, and send a message a year later
+- [ ] Say the dead person's name out loud to the person grieving
+- [ ] If you are grieving: lower the bar to eating, drinking, sleeping, medication
+- [ ] Postpone big decisions for a few months if you can
+- [ ] Tell one person exactly what you need, because they will not guess
+- [ ] Find a peer group of people who have been through the same thing
+
 ## Go deeper
 
 - *It's OK That You're Not OK*, Megan Devine — the best book on grief written for grievers rather than about them.

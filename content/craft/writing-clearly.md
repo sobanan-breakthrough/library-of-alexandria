@@ -41,6 +41,61 @@ Clear writing gets you jobs, funding, decisions, apologies accepted and complain
 
 You can state a document's purpose in one sentence, you routinely cut a quarter of your first draft, you read work aloud before sending, and people act on your emails without needing a follow-up call.
 
+## Worked example
+
+
+**The same email, three times.** A request to a landlord.
+
+::: example Draft one — the way most people write it
+"Hi, I hope this email finds you well. I am writing to you today regarding an issue which has unfortunately arisen in relation to the heating system at the property, which as you may be aware has been experiencing some difficulties over the course of the past several weeks, and which I had previously mentioned to you in passing during our conversation. I would be extremely grateful if it might be possible for someone to potentially take a look at it at some point if that would be convenient?"
+
+**73 words. No date, no fact, no request, no deadline.** It will be ignored, and the reader will not be able to say why.
+:::
+
+::: example Draft two — the point, first
+"The boiler has produced no hot water or heating since 4 March. There are two children in the flat.
+
+I reported this by phone on 5 March. Please confirm in writing when a contractor will attend. I can give access any weekday after 3pm."
+
+**44 words.** Conclusion first, one fact per sentence, active voice, a specific request, a specific constraint answered before it is raised.
+:::
+
+::: example Draft three — after reading it aloud
+"The boiler has produced no hot water or heating since 4 March. There are two children in the flat.
+
+I reported it by phone on 5 March. Please confirm in writing when a contractor will attend — I can give access any weekday after 3pm.
+
+Photographs and the thermostat reading are attached."
+
+**48 words**, and the third paragraph makes it a document rather than a complaint. This is what a landlord's agent forwards to a contractor without rewriting.
+:::
+
+## The edit pass, in order
+
+
+| Pass | What you are doing | Typical cut |
+| --- | --- | --- |
+| 1 | Move the conclusion to the top | — |
+| 2 | One idea per paragraph, in the first sentence | — |
+| 3 | Delete every "I am writing to", "it should be noted", "as you may be aware" | 5% |
+| 4 | Turn nominalisations back into verbs | 5% |
+| 5 | Cut adverbs and intensifiers: very, really, quite, extremely | 3% |
+| 6 | Make the passive active where the actor matters | — |
+| 7 | Replace abstractions with numbers and names | — |
+| 8 | Read it aloud and fix everything you stumble on | 10% |
+| 9 | Sleep on it, then re-read | 5% |
+
+## Do this with your next important message
+
+
+- [ ] Write the one-sentence purpose first: after reading this, the reader will ___
+- [ ] Draft it badly and fast, then edit slowly
+- [ ] Put the conclusion in the first sentence
+- [ ] Cut a quarter of the words
+- [ ] Read it aloud
+- [ ] Replace one abstraction with a number
+- [ ] If it is difficult or angry, sleep on it before sending
+
 ## Go deeper
 
 - *On Writing Well*, William Zinsser — the best single book on non-fiction prose.

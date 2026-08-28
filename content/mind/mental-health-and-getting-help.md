@@ -38,6 +38,69 @@ If you are thinking about ending your life, or you have a plan, or you have harm
 
 You know the number you would call, you have told at least one person the truth about how you are, and you can ask someone else the direct question without flinching.
 
+## Numbers worth knowing
+
+
+::: numbers Scale, and delay
+- **About 1 in 4** people experience a diagnosable mental health problem in any given year.
+- **Around half** of lifetime mental illness begins by the mid-teens, and most of the rest by the mid-twenties — which is why early help matters so much.
+- **Years, not weeks** — the typical delay between symptoms starting and help being sought.
+- **Weeks rather than days** — the duration that distinguishes illness from a hard patch, alongside intensity and impairment.
+- **116 123** — Samaritans, UK and Ireland, free, 24 hours, no referral, any reason.
+- **988** — the US Suicide and Crisis Lifeline, by call or text.
+:::
+
+## Say it like this
+
+
+::: script The sentences people cannot find
+**Telling someone, for the first time**
+"I'm not okay and I haven't told anyone. I don't need you to fix it. I just needed to say it to someone."
+
+**Asking a doctor for help**
+"For the last [six weeks] I've felt [hopeless / unable to sleep / unable to face work]. It's affecting [work, my relationship, my eating]. I would like help."
+
+**If you have thoughts of ending your life**
+"I've been having thoughts about killing myself." Say it plainly. Clinicians and crisis lines are not shocked, and plain words get the right response.
+
+**Asking someone else the direct question**
+"Are you thinking about killing yourself?"
+Then: "Thank you for telling me. I'm not going anywhere. Can we call someone together?"
+
+**When you want to say something and cannot**
+"Can I show you something I wrote down?" — then hand them your phone.
+
+**Asking for a specific thing, when everything feels too big**
+"Could you sit with me while I make this call?"
+:::
+
+## Worked example
+
+
+**A friend goes quiet for three weeks.** He stops replying to the group chat, cancels twice, and posts nothing. Two people say "he's probably just busy". One person does this instead:
+
+1. **Turns up rather than texting.** A knock, a walk, or "I'm outside with two coffees, no pressure to talk."
+2. **Notices out loud, without accusation.** "You've been quiet for a few weeks. I'm not annoyed — I'm just checking you're alright."
+3. **Waits.** Silence is where the real answer usually arrives.
+4. **Asks the direct question** when the answer is worrying. "Are you thinking about killing yourself?" He says yes, sort of, sometimes.
+5. **Does not promise secrecy about safety.** "I'm glad you told me. I'm not going to keep that a secret if you're in danger, because I want you here."
+6. **Makes the next step small and shared.** "Let's ring 111 together now" — or the GP in the morning, with the friend in the room.
+7. **Comes back on Thursday.** The single most useful thing is the second visit, and then the fifth.
+
+::: safety If you are supporting someone
+You cannot hold this alone, and you are not supposed to. Involve services, tell one other trusted person, and get support for yourself — Samaritans will talk to you about someone else's crisis, not only your own.
+:::
+
+## Do this while you are well
+
+
+- [ ] Save a crisis line into your phone now
+- [ ] Decide the one person you would tell, and tell them they are that person
+- [ ] Find your local self-referral talking therapies route and bookmark it
+- [ ] Write a safety plan: warning signs, what helps, who to call, reasons to stay
+- [ ] Give a copy of it to someone you trust
+- [ ] Learn the direct question, and practise saying it out loud once
+
 ## Go deeper
 
 - [Mind](https://www.mind.org.uk/) — plain-language information on every condition, treatment and right (UK).

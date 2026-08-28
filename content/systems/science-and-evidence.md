@@ -40,6 +40,52 @@ Almost every consequential decision — a medication, a diet, a policy, a buildi
 
 You can grade a claim's evidence level, you look for reviews before single studies, you check who was studied, and you are comfortable holding a provisional view.
 
+## How to read a paper in ten minutes
+
+
+Not the way you were taught — the order a practised reader actually uses.
+
+1. **Title and journal.** Predatory journals exist. If you have never heard of it, check whether it is indexed.
+2. **Abstract, last two sentences.** The claim. Note it, but do not trust it yet.
+3. **Methods: who was studied.** Number, age, sex, country, health status. Mice are not people; 22-year-old students are not the general population.
+4. **Methods: what design.** Randomised? Controlled? Blinded? Or observational — in which case causal language in the conclusion is a red flag.
+5. **Methods: what was measured.** A real outcome, or a surrogate? "Reduced a marker" is not "lived longer".
+6. **Methods: how long.** Six weeks tells you nothing about a chronic condition.
+7. **Results: the effect size and the interval.** Not the p-value. How big, and how uncertain?
+8. **Results: how many dropped out.** Heavy, unbalanced dropout can invert a result.
+9. **Funding and conflicts.** Usually at the end. Informative, not disqualifying.
+10. **Discussion: what the authors themselves say the limits are.** They are almost always more honest than the press release.
+
+::: example Press release versus paper
+Headline: "Vitamin D cuts risk of respiratory infection by a third."
+Paper: a meta-analysis, effect concentrated almost entirely in people who were deficient at baseline, no significant benefit in people with adequate levels, effect size small in absolute terms, and the authors say so in the discussion.
+Neither "vitamin D works" nor "it is useless" is the finding. The finding is a conditional one, which is harder to headline.
+:::
+
+## Grade the claim
+
+
+| Evidence you are shown | What it can support | What it cannot |
+| --- | --- | --- |
+| Systematic review or meta-analysis | A reasonable working conclusion | Certainty; it inherits the flaws of its inputs |
+| Large randomised controlled trial | Causal claims in that population | Generalising to very different people |
+| Cohort or observational study | Associations and hypotheses | "X causes Y" |
+| Case-control study | Leads on rare outcomes | Effect sizes you can rely on |
+| Case report | "This happened once" | Anything about frequency |
+| Animal or cell study | A mechanism worth testing | Any claim about humans |
+| Expert opinion | Where to look, and framing | The conclusion itself |
+| A single striking anecdote | Something to check | Nothing at all, statistically |
+
+## Practise this month
+
+
+- [ ] Read the methods section of one paper before its conclusion
+- [ ] Look for a systematic review before believing a single study
+- [ ] Find one press release and compare it with the actual paper
+- [ ] Check who was studied in a finding you already act on
+- [ ] Look up one paper's funding and conflict-of-interest statement
+- [ ] Change your mind about something in public, and say why
+
 ## Go deeper
 
 - *Bad Science*, Ben Goldacre — how evidence is distorted, entertainingly and rigorously.

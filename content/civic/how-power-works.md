@@ -39,6 +39,55 @@ Almost everything shaping your life — rent, wages, transport, healthcare waiti
 
 You can name who decides something that affects you, you know your local representatives, you have read a public document nobody sent you, and you belong to at least one collective body.
 
+## Worked example
+
+
+**A bus route was cut. Who actually decided?** The instinct is to blame "the council" or "the government". Neither is a decision-maker you can act on.
+
+::: example Tracing it, one page
+1. **The visible event.** The 47 stops running on Sundays.
+2. **Who operates it?** A private company under a contract.
+3. **Who pays for the Sunday service?** It was a supported route — the local transport authority subsidised it, because it is not commercially viable.
+4. **Who decided to stop paying?** A committee, at a meeting, with published minutes and a named report author.
+5. **Under what power, and with what money?** A budget line in the transport revenue budget, cut as part of a savings package agreed at full council in February.
+6. **Who bears the consequence?** Shift workers, hospital visitors, and people without cars — none of whom were at either meeting.
+7. **When is the next decision point?** The budget consultation in the autumn, and the contract retender in eighteen months.
+8. **Who can say yes?** Three named councillors on that committee, and the cabinet member for transport.
+
+That page turns "the council cut my bus" into: two dates, four names, one budget line, and a consultation with a deadline. Everything actionable came from published minutes and one freedom of information request.
+:::
+
+## Say it like this
+
+
+::: script Getting information and being heard
+**A freedom of information request**
+"Please provide all minutes, reports and correspondence relating to [decision] between [dates], and any impact assessment carried out."
+
+**Writing to a councillor or representative — be specific and local**
+"I live at [address, in your ward]. [Decision] affects me because [concrete, one sentence]. I am asking you to [specific action: ask a question at committee / call for a review]. Can you tell me what you will do?"
+
+**Speaking at a public meeting, in two minutes**
+"I'm [name], I live on [street]. [One concrete effect, with a number.] [One specific ask.] Thank you."
+
+**Asking for the reasons behind a decision**
+"Which policy or statutory power was this decision made under, and what were the reasons? Is there a right of review?"
+
+**Following up when ignored**
+"I wrote on [date] and haven't had a reply. Could you confirm receipt and when I can expect a response?"
+:::
+
+## Do this once
+
+
+- [ ] Read one set of minutes from your local council
+- [ ] Find out who your representatives are at every level, and their majorities
+- [ ] Map one decision that affects you: who decided, under what power, with what money
+- [ ] File one freedom of information request
+- [ ] Attend one public meeting — council, planning, school board or ward
+- [ ] Join one collective body: union, tenants' association, resident group or party
+- [ ] Find out when the next budget consultation in your area closes
+
 ## Go deeper
 
 - [WriteToThem](https://www.writetothem.com/) and [TheyWorkForYou](https://www.theyworkforyou.com/) — free tools for contacting and tracking representatives (UK).

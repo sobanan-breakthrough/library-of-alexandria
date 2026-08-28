@@ -554,14 +554,18 @@
       return true;
     });
 
+    // Terms starting with a digit or symbol group under '#'
+    function bucketOf(term) {
+      var c = term[0].toUpperCase();
+      return /[A-Z]/.test(c) ? c : '#';
+    }
     var letters = {};
-    terms.forEach(function (t) { letters[t.term[0].toUpperCase()] = true; });
-    var az = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
+    terms.forEach(function (t) { letters[bucketOf(t.term)] = true; });
+    var az = ['#'].concat('ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split(''));
 
     var groups = {};
     terms.forEach(function (t) {
-      var L = t.term[0].toUpperCase();
-      (groups[L] = groups[L] || []).push(t);
+      (groups[bucketOf(t.term)] = groups[bucketOf(t.term)] || []).push(t);
     });
 
     var html = crumbs([['Library', '#/'], ['Glossary', '']]) +
@@ -577,7 +581,8 @@
         '<span class="muted" style="font-size:.85rem">' + plural(terms.length, 'term') + ' shown</span>' +
       '</div>' +
       '<div class="azbar">' + az.map(function (L) {
-        return '<a href="#az-' + L + '" class="' + (letters[L] ? '' : 'off') + '">' + L + '</a>';
+        var anchor = L === '#' ? 'num' : L;
+        return '<a href="#az-' + anchor + '" class="' + (letters[L] ? '' : 'off') + '">' + L + '</a>';
       }).join('') + '</div>';
 
     if (!terms.length) {
@@ -586,7 +591,8 @@
     }
 
     Object.keys(groups).sort().forEach(function (L) {
-      html += '<h2 class="az-head" id="az-' + L + '">' + L + '</h2><div class="grid grid-2">' +
+      var anchor = L === '#' ? 'num' : L;
+      html += '<h2 class="az-head" id="az-' + anchor + '">' + L + '</h2><div class="grid grid-2">' +
         groups[L].map(function (t) {
           var hall = D.hallById[t.hall];
           var isFocus = focus && t.term.toLowerCase() === focus.toLowerCase();

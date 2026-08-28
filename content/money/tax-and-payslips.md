@@ -42,6 +42,58 @@ The mechanics below use the UK system as the worked example (as of 2026). The *s
 
 You can explain every line of your payslip, you know your tax code and why, you know your employer's pension match, and you have checked at least once whether you are owed a refund.
 
+## Read your payslip, line by line
+
+
+| Line you will see | What it means | What to check |
+| --- | --- | --- |
+| Gross pay | Earnings before deductions | Hours × rate, if hourly |
+| Tax code | The instruction for how much tax to deduct | That it matches your circumstances; query anything with BR, D0 or "emergency" |
+| Income tax | Deducted at source under PAYE | Roughly consistent month to month, unless pay varied |
+| National Insurance | Social insurance contribution | Builds state pension entitlement |
+| Pension (employee) | Your contribution | Is the employer also contributing, and at the maximum match? |
+| Pension (employer) | Their contribution | Free money; opting out forfeits it |
+| Student loan | Repayment above a threshold | Correct plan type (1, 2, 4 or 5) |
+| Salary sacrifice | Gross pay exchanged for a benefit | Reduces tax and NI — usually good |
+| Other deductions | Union, cycle scheme, season ticket | Anything you did not agree to is worth challenging |
+| Net pay | What arrives | Matches your bank statement |
+| Year to date | Cumulative totals | The figure to check against your annual statement |
+
+::: example The commonest costly error
+A new starter is put on an emergency tax code because a P45 arrived late. They overpay by £180 a month for four months. Nobody tells them; nobody refunds it automatically until the year-end reconciliation, and sometimes not then. Checking the code in month one takes ten minutes and recovers £720.
+:::
+
+## Say it like this
+
+
+::: script Payroll and the tax office
+**Querying a deduction**
+"Could you tell me what the £34 'other deduction' on my March payslip is for, and which agreement it's under?"
+
+**Querying a tax code**
+"My tax code is [X]. My circumstances are [only job / second job / no benefits in kind]. Could you confirm this is right, or should I contact the tax office?"
+
+**Asking about the pension match**
+"What's the maximum the employer will contribute, and what do I need to pay in to get all of it?"
+
+**An unlawful deduction**
+"£40 was deducted for a till shortfall. As I understand it, a deduction like that needs a written contractual term or statutory basis, and cannot take me below minimum wage. Please could you point me to the term, or refund it?"
+
+**Contacting the tax office about a refund**
+"I think I've overpaid tax in [year] because I was on an emergency code from [month] to [month]. Could you check and confirm whether a refund is due?"
+:::
+
+## Check these once
+
+
+- [ ] Read one payslip and name every line
+- [ ] Check your tax code against your circumstances
+- [ ] Confirm the employer pension match, and that you are getting all of it
+- [ ] Check the hourly maths against minimum wage for your age
+- [ ] Check your national insurance record for gaps
+- [ ] Look for unclaimed reliefs: uniform, professional fees, working from home
+- [ ] Save every payslip and annual statement somewhere you will find them
+
 ## Go deeper
 
 - [GOV.UK — income tax and payslips](https://www.gov.uk/browse/tax) — official, free, includes tax code checkers.

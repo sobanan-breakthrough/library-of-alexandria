@@ -38,6 +38,55 @@ Capability without direction produces exhausted, successful, unhappy people. And
 
 You can name three values and point to evidence of them in your calendar and bank statement. You have a regular commitment to someone beyond yourself. You can say what a good week looks like.
 
+## Worked example
+
+
+**Finding it by acting, not by thinking.** Rob, 41, made redundant from a logistics job, told by everyone to "find his passion". Six weeks of introspection produced nothing but dread.
+
+::: example What produced an answer
+**Instead of asking what he wanted, he ran five small experiments over three months.** Each was cheap, time-limited, and real.
+
+| Experiment | Cost | What it revealed |
+| --- | --- | --- |
+| Two Saturdays with a community repair café | Free | Loved teaching; did not much care about the objects |
+| Six weeks of an evening course in accounts | £90 | Competent, entirely uninterested |
+| Volunteered driving for a food bank, 4 weeks | Fuel | Liked the people, hated being alone in the van |
+| Helped a friend's teenager with maths, weekly | Free | This was the one. Time disappeared. |
+| Shadowed a day at a training provider | A day off | Saw a real route: functional skills tutor |
+
+The pattern was not "helping people" in the abstract. It was **explaining a thing to one person until it clicked** — visible in three of five experiments, and invisible from the armchair.
+
+He also checked his revealed values honestly: his last month's discretionary time had gone almost entirely on his own children's homework and a football forum. The homework was the signal; the forum was the noise.
+:::
+
+## The exercises, in order
+
+
+::: script Four questions worth writing answers to
+**Revealed values audit**
+"Where did my discretionary time and money actually go last month?" Then write your stated values beside it, and look at the gap without flinching.
+
+**The two eulogies**
+Write what would honestly be said about you now. Then what you would want said. The difference is your agenda — and it is usually smaller and more relational than you expect.
+
+**The 80-year-old test**
+"What will the version of me at eighty wish I had spent this decade on?" People answer this one very differently from "what do I want?"
+
+**The contribution question**
+"Who is my work for?" If the honest answer is nobody, that is worth knowing early rather than at retirement.
+:::
+
+## Do this quarter
+
+
+- [ ] Audit where last month's time and money actually went
+- [ ] Pick five values from a long list, then cut to three
+- [ ] Write both eulogies
+- [ ] Design three small, cheap, time-limited experiments
+- [ ] Note the moments you lose track of time, for a month
+- [ ] Set one regular contribution commitment to someone other than yourself
+- [ ] Diarise a review in three months
+
 ## Go deeper
 
 - *Man's Search for Meaning*, Viktor Frankl — the foundational account of meaning under extremity.

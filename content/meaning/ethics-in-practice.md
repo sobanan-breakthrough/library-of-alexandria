@@ -45,6 +45,48 @@ Most people use all three inconsistently. Using them deliberately, as three lens
 
 You can state your reasoning in a form you would publish, you can name the cost of your choice, you have written lines you will not cross, and you have changed a position because of an argument.
 
+## Worked example
+
+
+**A real dilemma, run through three lenses.** You are a supervisor. A colleague and friend has been falsifying timesheets — perhaps £400 over six months. She is a single parent, and dismissal is the likely outcome. You are the only person who knows.
+
+::: example Three lenses, three partial answers
+**Consequences.** Reporting: she probably loses her job; her children are affected; the team learns the rules are real. Not reporting: £400 continues or grows; other staff who suspect learn the rules are negotiable; if it later emerges, your own position and the team's trust are destroyed — a much larger harm than the original one.
+
+**Duties and rights.** You have a duty to your employer and to colleagues who do not falsify. She has a right to due process, which means an investigation, not your private verdict. Notably: covering it up removes her right to a fair process as much as it protects her.
+
+**Character.** What does each choice make of you? A supervisor who conceals theft by friends is a supervisor whose word means nothing. Also: a person who reports a friend without ever speaking to her is not someone you would admire either.
+
+**Where the three lenses agree**, which is usually where the answer is: speak to her first, directly and privately, then follow the process. Not a private amnesty, and not an anonymous report.
+
+**Tests applied.** *Publicity:* could you state your reasoning to the whole team, and to her? Yes, for that route; no, for concealment. *Reversibility:* if you were the other honest colleague, would you accept this handling? Yes.
+
+**Naming the cost, which is compulsory.** You will probably lose the friendship, and she may lose the job. Naming that stops you pretending there is a costless option — the pretence is what leads people into slow, deniable compromise.
+:::
+
+## The tests, written out
+
+
+| Test | The question | What it catches |
+| --- | --- | --- |
+| Publicity | Would you publish your actual reasoning? | Self-serving logic |
+| Reversibility | Would you accept this if roles were swapped, or randomly assigned? | Special pleading |
+| Named cost | What am I choosing to sacrifice here? | Pretending there is a free option |
+| Slow slide | Would I have accepted this two years ago? | Incremental drift |
+| Complicity | Am I doing, enabling, benefiting from, or failing to prevent? | False innocence |
+| Precedent | What rule am I setting for next time? | One-off exceptions that become policy |
+| Outside view | What would someone I admire, who disagrees with me, say? | Motivated reasoning |
+
+## Decide before you are tested
+
+
+- [ ] Write the lines you will not cross for money, a boss or a promotion
+- [ ] Run one current decision through all three lenses
+- [ ] Apply the publicity test to something you are avoiding
+- [ ] Name the cost of a choice you have already made
+- [ ] Get one outside view from someone who will disagree
+- [ ] Practise on something small this week
+
 ## Go deeper
 
 - [Stanford Encyclopedia of Philosophy — ethics](https://plato.stanford.edu/) — free and rigorous on every framework here.

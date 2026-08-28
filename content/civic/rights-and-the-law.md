@@ -42,6 +42,66 @@ Examples are UK-based (2026). Structures differ, but almost every country has: c
 
 You know the difference between criminal and civil, you know your local free advice numbers, you keep dated notes in a dispute, and you check limitation periods first.
 
+## Numbers worth knowing
+
+
+::: numbers Deadlines that end cases (UK, 2026)
+- **3 months less one day** — most employment tribunal claims, with Acas early conciliation required first.
+- **1 month** — the usual window to request a mandatory reconsideration of a benefit decision.
+- **3 years** — personal injury claims, generally from the date of injury or knowledge.
+- **6 years** — most contract and debt claims. After that a debt is usually statute-barred, though it may still appear on your file.
+- **14 days** — a typical window to respond to a county court claim form before judgment can be entered against you by default.
+- **6 months** — the usual limit for judicial review of a public body's decision, and often much shorter in practice.
+- **20 working days** — the deadline for a public body to answer a freedom of information request.
+
+Every one of these ends the claim when it passes, regardless of how right you are. Check the deadline before you gather evidence.
+:::
+
+## Worked example
+
+
+**A £600 claim, resolved without a lawyer.** A garage charged for a repair that was not carried out.
+
+1. **Write the chronology.** Dates, who said what, what was paid, what was promised. One page. Contemporaneous notes carry real weight.
+2. **Send a letter before action.** Factual: what was agreed, what happened, what you want, and a 14-day deadline. Keep proof of postage.
+3. **Check the escalation order.** Internal complaint → the trade body or ombudsman → small claims. Skipping steps usually gets a claim rejected or delayed.
+4. **Use the ombudsman first** where one exists. Free, and its decisions are binding on the business in many schemes.
+5. **If it goes to small claims:** the online service is designed for people without lawyers, fees are modest and recoverable, and hearings are informal. Bring the chronology, the letters and the receipts, in order, with copies for the judge and the other side.
+6. **Do not ignore anything with a court heading**, ever — in either direction. Default judgments are entered against people who do not respond.
+
+Most disputes like this settle at step 2 or 4, because a factual chronology with a deadline signals that you know the process.
+
+## Say it like this
+
+
+::: script Official letters that get answered
+**Letter before action**
+"On [date] I paid £[X] for [service]. [What was agreed.] [What actually happened.] I am asking for [remedy] within 14 days of this letter. If I do not receive a satisfactory response I will consider issuing a claim in the county court."
+
+**A formal complaint to any organisation**
+"I am making a formal complaint. Chronology: [dated facts]. What I want: [specific outcome]. Please confirm receipt, tell me your complaints timescale, and give me the reference."
+
+**Asking a public body for its reasons**
+"Please provide the reasons for this decision, the policy or statutory provision relied on, and details of how to appeal or request a review."
+
+**If stopped and searched (England & Wales)**
+"Am I being detained? What are your grounds for the search? Which power are you using? Could I have your name, shoulder number and station, and a record of the search?"
+
+**If arrested**
+"I would like the duty solicitor." Then say nothing else about the allegation until you have spoken to them.
+:::
+
+## Do this before you need it
+
+
+- [ ] Save four numbers: general advice, housing, debt, and a legal aid checker
+- [ ] Learn the escalation order: internal → regulator or ombudsman → court
+- [ ] Start a dated note whenever a dispute begins
+- [ ] Check the limitation period first, in any dispute
+- [ ] Find out whether an ombudsman covers your sector
+- [ ] Never sign a document you have not read, especially a settlement agreement
+- [ ] Read one statute that affects you, in the original
+
 ## Go deeper
 
 - [Citizens Advice](https://www.citizensadvice.org.uk/law-and-courts/) — free, comprehensive, and human.

@@ -2,7 +2,7 @@
 
 _Generated from the files in `data/` by `tools/build_index.py`. Do not edit by hand._
 
-**12 halls · 63 modules · ~55 hours of reading · 8 pathways**
+**12 halls · 63 modules · ~58 hours of reading · 8 pathways**
 
 Plus **294 glossary terms**, **315 self-check questions**, **16 checklists** (211 items), **26 templates**, **165 catalogued sources** and an **emergency directory** of 12 situations.
 
@@ -117,9 +117,9 @@ How to keep a human body running: sleep, food, movement, and knowing what to do 
 | [Food & Nutrition](content/body/food-and-nutrition.md) | Foundation | 60 min | Eat like an adult without a diet, an app, or a guru. |
 | [Movement & Strength](content/body/movement-and-strength.md) | Foundation | 50 min | Strong, mobile and hard to injure — on three hours a week. |
 | [Navigating Healthcare](content/body/navigating-healthcare.md) | Practical | 40 min | How to be taken seriously by a health system and get what you need. |
-| [First Aid & Emergencies](content/body/first-aid-and-emergencies.md) | Foundation | 60 min | The handful of actions that save lives in the first five minutes. |
+| [First Aid & Emergencies](content/body/first-aid-and-emergencies.md) | Foundation | 65 min | The handful of actions that save lives in the first five minutes. |
 
-_5 modules · ~255 minutes_
+_5 modules · ~260 minutes_
 
 ### 02 · Mind
 
@@ -133,9 +133,9 @@ Learning, attention, reasoning, emotion, and what to do when your mind stops coo
 | [Thinking Clearly](content/mind/thinking-clearly.md) | Deep | 75 min | Evidence, logic, bias, and the discipline of changing your mind. |
 | [Attention & Focus](content/mind/attention-and-focus.md) | Practical | 40 min | Defending the only resource that turns time into anything. |
 | [Emotions & Regulation](content/mind/emotions-and-regulation.md) | Foundation | 55 min | Feeling things fully without being driven by them. |
-| [Mental Health & Getting Help](content/mind/mental-health-and-getting-help.md) | Foundation | 45 min | Recognising trouble in yourself and others, and the routes to help. |
+| [Mental Health & Getting Help](content/mind/mental-health-and-getting-help.md) | Foundation | 50 min | Recognising trouble in yourself and others, and the routes to help. |
 
-_5 modules · ~275 minutes_
+_5 modules · ~280 minutes_
 
 ### 03 · Money
 
@@ -146,12 +146,12 @@ Cashflow, debt, tax, contracts and scams — the machinery of financial autonomy
 | Module | Level | Time | What it covers |
 | --- | --- | --- | --- |
 | [Budgeting & Cashflow](content/money/budgeting-and-cashflow.md) | Foundation | 50 min | Know where it goes. Everything else in this hall depends on it. |
-| [Debt & Credit](content/money/debt-and-credit.md) | Foundation | 60 min | How debt works, which kinds are emergencies, and how to get free. |
-| [Tax & Payslips](content/money/tax-and-payslips.md) | Practical | 45 min | Read your payslip, understand deductions, claim what is yours. |
-| [Saving & Investing](content/money/saving-and-investing.md) | Deep | 70 min | Compounding, index funds, risk, and ignoring almost everyone. |
-| [Scams & Consumer Rights](content/money/scams-and-consumer-rights.md) | Practical | 40 min | Spot the con, refuse the pressure, get your money back. |
+| [Debt & Credit](content/money/debt-and-credit.md) | Foundation | 65 min | How debt works, which kinds are emergencies, and how to get free. |
+| [Tax & Payslips](content/money/tax-and-payslips.md) | Practical | 50 min | Read your payslip, understand deductions, claim what is yours. |
+| [Saving & Investing](content/money/saving-and-investing.md) | Deep | 75 min | Compounding, index funds, risk, and ignoring almost everyone. |
+| [Scams & Consumer Rights](content/money/scams-and-consumer-rights.md) | Practical | 45 min | Spot the con, refuse the pressure, get your money back. |
 
-_5 modules · ~265 minutes_
+_5 modules · ~285 minutes_
 
 ### 04 · Work
 
@@ -161,14 +161,14 @@ Finding work, proving skill, being paid fairly, and knowing your rights.
 
 | Module | Level | Time | What it covers |
 | --- | --- | --- | --- |
-| [Finding Work](content/work/finding-work.md) | Practical | 55 min | Where jobs actually come from, and why applications alone fail. |
+| [Finding Work](content/work/finding-work.md) | Practical | 60 min | Where jobs actually come from, and why applications alone fail. |
 | [Skills & Portfolio](content/work/skills-and-portfolio.md) | Practical | 50 min | Proof beats claims. Build evidence you can hand someone. |
 | [Applications & Interviews](content/work/applications-and-interviews.md) | Practical | 60 min | The format, the story, the questions, the follow-up. |
-| [Workplace Rights](content/work/workplace-rights.md) | Foundation | 45 min | Contracts, pay, hours, discrimination, dismissal, and who to call. |
+| [Workplace Rights](content/work/workplace-rights.md) | Foundation | 50 min | Contracts, pay, hours, discrimination, dismissal, and who to call. |
 | [Negotiation](content/work/negotiation.md) | Deep | 55 min | Asking for more without burning the bridge. |
-| [Self-Employment](content/work/self-employment.md) | Deep | 65 min | Being your own employer: pricing, invoicing, tax and feast-or-famine. |
+| [Self-Employment](content/work/self-employment.md) | Deep | 70 min | Being your own employer: pricing, invoicing, tax and feast-or-famine. |
 
-_6 modules · ~330 minutes_
+_6 modules · ~345 minutes_
 
 ### 05 · People
 
@@ -179,13 +179,13 @@ Listening, conflict, intimacy, boundaries, and the long work of care.
 | Module | Level | Time | What it covers |
 | --- | --- | --- | --- |
 | [Conversation & Listening](content/people/conversation-and-listening.md) | Foundation | 45 min | The most underrated skill on earth, and it is learnable. |
-| [Conflict & Repair](content/people/conflict-and-repair.md) | Practical | 55 min | Disagree without destroying. Repair after you have. |
-| [Friendship & Community](content/people/friendship-and-community.md) | Foundation | 45 min | Adult friendship does not happen by accident. Build it deliberately. |
-| [Love & Partnership](content/people/love-and-partnership.md) | Deep | 60 min | Choosing well, staying well, and leaving well. |
+| [Conflict & Repair](content/people/conflict-and-repair.md) | Practical | 60 min | Disagree without destroying. Repair after you have. |
+| [Friendship & Community](content/people/friendship-and-community.md) | Foundation | 50 min | Adult friendship does not happen by accident. Build it deliberately. |
+| [Love & Partnership](content/people/love-and-partnership.md) | Deep | 65 min | Choosing well, staying well, and leaving well. |
 | [Boundaries & Consent](content/people/boundaries-and-consent.md) | Foundation | 45 min | Saying no, hearing no, and spotting coercion. |
-| [Family & Care](content/people/family-and-care.md) | Deep | 55 min | The relationships you did not choose, and the duty you did. |
+| [Family & Care](content/people/family-and-care.md) | Deep | 60 min | The relationships you did not choose, and the duty you did. |
 
-_6 modules · ~305 minutes_
+_6 modules · ~325 minutes_
 
 ### 06 · Home
 
@@ -195,13 +195,13 @@ Feeding yourself, keeping a roof, fixing what breaks, and taming paperwork.
 
 | Module | Level | Time | What it covers |
 | --- | --- | --- | --- |
-| [Cooking Without Recipes](content/home/cooking-without-recipes.md) | Foundation | 60 min | Six techniques and a stocked shelf beat a thousand recipes. |
-| [Housing & Renting](content/home/housing-and-renting.md) | Foundation | 60 min | Deposits, contracts, disrepair, eviction — and your leverage. |
-| [Repairs & Maintenance](content/home/repairs-and-maintenance.md) | Practical | 55 min | Fuses, taps, drains, drills. Stop paying someone for ten minutes' work. |
+| [Cooking Without Recipes](content/home/cooking-without-recipes.md) | Foundation | 65 min | Six techniques and a stocked shelf beat a thousand recipes. |
+| [Housing & Renting](content/home/housing-and-renting.md) | Foundation | 65 min | Deposits, contracts, disrepair, eviction — and your leverage. |
+| [Repairs & Maintenance](content/home/repairs-and-maintenance.md) | Practical | 60 min | Fuses, taps, drains, drills. Stop paying someone for ten minutes' work. |
 | [Admin & Paperwork](content/home/admin-and-paperwork.md) | Practical | 40 min | A system so letters, deadlines and IDs stop being a threat. |
 | [Clothes & Kit](content/home/clothes-and-kit.md) | Practical | 35 min | Buy less, repair more, look like you meant it. |
 
-_5 modules · ~250 minutes_
+_5 modules · ~265 minutes_
 
 ### 07 · Civic
 
@@ -211,13 +211,13 @@ Law, power, information, privacy, and how ordinary people change things.
 
 | Module | Level | Time | What it covers |
 | --- | --- | --- | --- |
-| [Rights & The Law](content/civic/rights-and-the-law.md) | Foundation | 55 min | What law is, the rights you already hold, and how to get free advice. |
-| [How Power Works](content/civic/how-power-works.md) | Deep | 65 min | Institutions, money, media, incentives — who decides and why. |
+| [Rights & The Law](content/civic/rights-and-the-law.md) | Foundation | 60 min | What law is, the rights you already hold, and how to get free advice. |
+| [How Power Works](content/civic/how-power-works.md) | Deep | 70 min | Institutions, money, media, incentives — who decides and why. |
 | [Media & Information Literacy](content/civic/media-and-information-literacy.md) | Foundation | 50 min | Trace the claim, weigh the source, resist the feed. |
-| [Digital Safety & Privacy](content/civic/digital-safety-and-privacy.md) | Foundation | 50 min | Passwords, 2FA, backups, and reducing your attack surface. |
-| [Organising & Advocacy](content/civic/organising-and-advocacy.md) | Deep | 55 min | How a handful of people actually shift a decision. |
+| [Digital Safety & Privacy](content/civic/digital-safety-and-privacy.md) | Foundation | 55 min | Passwords, 2FA, backups, and reducing your attack surface. |
+| [Organising & Advocacy](content/civic/organising-and-advocacy.md) | Deep | 60 min | How a handful of people actually shift a decision. |
 
-_5 modules · ~275 minutes_
+_5 modules · ~295 minutes_
 
 ### 08 · Systems
 
@@ -228,12 +228,12 @@ Numbers, computers, AI, scientific evidence, and thinking in systems.
 | Module | Level | Time | What it covers |
 | --- | --- | --- | --- |
 | [Numbers & Statistics](content/systems/numbers-and-statistics.md) | Foundation | 65 min | Estimation, rates, risk and the tricks that fool everyone. |
-| [How Computers Work](content/systems/how-computers-work.md) | Practical | 60 min | From transistor to internet, enough to stop being mystified. |
-| [AI Literacy](content/systems/ai-literacy.md) | Foundation | 55 min | What these systems are, what they cannot do, and how to use them well. |
+| [How Computers Work](content/systems/how-computers-work.md) | Practical | 65 min | From transistor to internet, enough to stop being mystified. |
+| [AI Literacy](content/systems/ai-literacy.md) | Foundation | 60 min | What these systems are, what they cannot do, and how to use them well. |
 | [Science & Evidence](content/systems/science-and-evidence.md) | Deep | 60 min | How knowledge is actually made, and how to read a study. |
 | [Systems Thinking](content/systems/systems-thinking.md) | Deep | 60 min | Feedback, delays, stocks and flows — why good intentions backfire. |
 
-_5 modules · ~300 minutes_
+_5 modules · ~310 minutes_
 
 ### 09 · Craft
 
@@ -260,12 +260,12 @@ Values, ethics, mortality, grief, awe and the right to rest.
 | Module | Level | Time | What it covers |
 | --- | --- | --- | --- |
 | [Purpose & Values](content/meaning/purpose-and-values.md) | Deep | 55 min | Finding what you are for, without waiting for a calling. |
-| [Ethics in Practice](content/meaning/ethics-in-practice.md) | Deep | 60 min | Frameworks for real decisions where both options cost something. |
-| [Time & Mortality](content/meaning/time-and-mortality.md) | Deep | 50 min | Roughly four thousand weeks. Spend them on purpose. |
-| [Grief & Loss](content/meaning/grief-and-loss.md) | Foundation | 45 min | What grief actually does, and how to be useful to the grieving. |
-| [Rest & Play](content/meaning/rest-and-play.md) | Foundation | 40 min | Not a reward for productivity. A requirement for being alive. |
+| [Ethics in Practice](content/meaning/ethics-in-practice.md) | Deep | 65 min | Frameworks for real decisions where both options cost something. |
+| [Time & Mortality](content/meaning/time-and-mortality.md) | Deep | 55 min | Roughly four thousand weeks. Spend them on purpose. |
+| [Grief & Loss](content/meaning/grief-and-loss.md) | Foundation | 50 min | What grief actually does, and how to be useful to the grieving. |
+| [Rest & Play](content/meaning/rest-and-play.md) | Foundation | 45 min | Not a reward for productivity. A requirement for being alive. |
 
-_5 modules · ~250 minutes_
+_5 modules · ~270 minutes_
 
 ### 11 · Earth
 
@@ -276,12 +276,12 @@ Where things come from, climate, growing food, weather and moving through wild p
 | Module | Level | Time | What it covers |
 | --- | --- | --- | --- |
 | [Where Things Come From](content/earth/where-things-come-from.md) | Practical | 50 min | Trace a phone, a chicken and a litre of water back to their origin. |
-| [Climate Literacy](content/earth/climate-literacy.md) | Foundation | 55 min | The physics, the numbers, the honest levers, minus the noise. |
+| [Climate Literacy](content/earth/climate-literacy.md) | Foundation | 60 min | The physics, the numbers, the honest levers, minus the noise. |
 | [Growing Food](content/earth/growing-food.md) | Practical | 55 min | Soil, seed, water, light. Start with a windowsill. |
-| [Weather & Navigation](content/earth/weather-and-navigation.md) | Practical | 50 min | Read the sky, read a map, find north without a phone. |
-| [Wilderness Basics](content/earth/wilderness-basics.md) | Practical | 55 min | Water, warmth, shelter, signal — and not needing rescue. |
+| [Weather & Navigation](content/earth/weather-and-navigation.md) | Practical | 55 min | Read the sky, read a map, find north without a phone. |
+| [Wilderness Basics](content/earth/wilderness-basics.md) | Practical | 60 min | Water, warmth, shelter, signal — and not needing rescue. |
 
-_5 modules · ~265 minutes_
+_5 modules · ~280 minutes_
 
 ### 12 · Passages
 
@@ -291,14 +291,14 @@ Adulthood, moving out, starting work, parenthood, caring, ageing and the end.
 
 | Module | Level | Time | What it covers |
 | --- | --- | --- | --- |
-| [Becoming an Adult](content/passages/becoming-an-adult.md) | Foundation | 50 min | What changes legally and practically, and what nobody tells you. |
+| [Becoming an Adult](content/passages/becoming-an-adult.md) | Foundation | 55 min | What changes legally and practically, and what nobody tells you. |
 | [Moving Out](content/passages/moving-out.md) | Practical | 45 min | The first-place checklist: money, kit, contracts, safety. |
 | [Starting Work](content/passages/starting-work.md) | Practical | 45 min | The first ninety days, and how to be someone people want around. |
-| [Becoming a Parent](content/passages/becoming-a-parent.md) | Deep | 60 min | The first year: survival, attachment, money, and your relationship. |
-| [Caring for Someone](content/passages/caring-for-someone.md) | Deep | 50 min | Unpaid care: the practicalities, the rights, and not disappearing. |
-| [Ageing & The End](content/passages/ageing-and-the-end.md) | Deep | 55 min | Wills, wishes, decline, dying — the conversations to have early. |
+| [Becoming a Parent](content/passages/becoming-a-parent.md) | Deep | 65 min | The first year: survival, attachment, money, and your relationship. |
+| [Caring for Someone](content/passages/caring-for-someone.md) | Deep | 55 min | Unpaid care: the practicalities, the rights, and not disappearing. |
+| [Ageing & The End](content/passages/ageing-and-the-end.md) | Deep | 60 min | Wills, wishes, decline, dying — the conversations to have early. |
 
-_6 modules · ~305 minutes_
+_6 modules · ~325 minutes_
 
 ## Reference layers
 

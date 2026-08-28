@@ -41,6 +41,56 @@ You know your monthly fixed costs to the nearest 10, no direct debit surprises y
 If income genuinely cannot cover essentials, this is not a budgeting problem and no spreadsheet fixes it. Free, confidential debt and benefits advice exists and it is not a last resort — see [Debt & Credit](#/module/money/debt-and-credit). Check benefit entitlement too; large sums go unclaimed every year.
 :::
 
+## Worked example
+
+
+**A real month, on £1,900 take-home.** The point of this is not the numbers; it is the order they are worked out in.
+
+| Line | Amount | Notes |
+| --- | --- | --- |
+| Take-home pay | £1,900 | The only figure most people know |
+| Rent | £850 | |
+| Council tax | £120 | Check for discounts — single occupancy is 25% |
+| Energy | £95 | Actual meter readings, not estimates |
+| Water | £35 | |
+| Broadband + mobile | £45 | Out of contract? Re-quote it |
+| Travel | £110 | |
+| Insurance (contents) | £12 | |
+| Minimum debt payments | £95 | Priority order matters — see Debt & Credit |
+| **Fixed total** | **£1,362** | The number that decides everything else |
+| Sinking funds | £70 | Car service £20, Christmas £25, birthdays £15, dentist £10 |
+| Savings | £80 | Moved on payday, not "if there's any left" |
+| **Left for food and living** | **£388** | About £89 a week |
+
+The useful discovery is not "I need to spend less". It is that the real weekly number is £89, that £70 a month prevents four predictable crises a year, and that the two lines worth attacking are broadband and insurance — because they take one hour and recur every month.
+
+::: example If the bottom line is negative
+This is not a budgeting problem and no spreadsheet fixes it. Two things, in this order: a free benefits check (large sums go unclaimed), and a free debt adviser who can negotiate the £95 line down and freeze the interest. See [Debt & Credit](#/module/money/debt-and-credit).
+:::
+
+## Numbers worth knowing
+
+
+::: numbers Rules of thumb, honestly labelled
+- **1 month of essentials** — the emergency fund that prevents most small shocks becoming debt. The first £500 does the most work.
+- **3–6 months** — the target once high-interest debt is cleared.
+- **50/30/20** — needs / wants / saving and debt. A sketch, not a rule. If rent is 55% of your income, the framework is not the problem.
+- **£8 × 10** — ten small subscriptions is nearly £1,000 a year. Recurring beats one-off for impact, in both directions.
+- **20 minutes a week** — the money date. Ten minutes weekly for a year beats a perfect spreadsheet for a fortnight.
+- **Divide by 12** — every annual bill, into a sinking fund. This single habit removes most "unexpected" costs.
+:::
+
+## Set it up this week
+
+
+- [ ] Download three months of statements and total them by category
+- [ ] List every recurring payment from the statement, not from memory
+- [ ] Cancel one thing
+- [ ] Work out your fixed total, and your bare-bones survival number
+- [ ] Open a separate bills account and set the standing order for payday
+- [ ] Divide your annual bills by 12 and start one sinking fund
+- [ ] Put a 20-minute money date in the calendar, weekly, same slot
+
 ## Go deeper
 
 - [MoneyHelper](https://www.moneyhelper.org.uk/) — free, government-backed, includes a budget planner (UK).

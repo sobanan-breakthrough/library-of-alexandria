@@ -48,6 +48,59 @@ You have a written night plan, a modelled budget, both of you can do every baby 
 Thoughts of harming yourself or the baby, sudden confusion, hallucinations or grandiosity in the days after birth (possible postpartum psychosis — a medical emergency), or you feel unable to keep the baby safe. Contact your midwife, health visitor, GP or emergency services immediately. UK: [PANDAS](https://pandasfoundation.org.uk/), [Mind](https://www.mind.org.uk/), Samaritans 116 123. Asking for help protects your baby; it does not endanger your family.
 :::
 
+## The first year, by phase
+
+
+| Phase | What it is actually like | What helps most |
+| --- | --- | --- |
+| Weeks 0–2 | Shock, no rhythm, feeding every 2–3 hours | Shifts written down; food someone else made; visitors who clean |
+| Weeks 2–6 | Peak crying and peak exhaustion; feeding may be painful | Skilled feeding support, early; one protected sleep block each |
+| Weeks 6–12 | First smiles; slightly longer stretches; the fog lifts a little | Getting out once a day; one hour off duty each, weekly |
+| Months 3–6 | Some pattern; weaning approaches; the relationship strain shows | The weekly check-in; renegotiating the division of work |
+| Months 6–9 | Mobility, less sleep again, separation anxiety | Safety-proofing; accepting that regression is normal |
+| Months 9–12 | Personality, more food, childcare decisions and money | Modelling the childcare cost properly before deciding |
+
+::: numbers Worth knowing in advance
+- **8–12 feeds in 24 hours** is normal for a newborn. Frequent waking is not a problem to be solved.
+- **In your room for the first six months** — safer sleep guidance, associated with lower risk of sudden infant death.
+- **Around 1 in 10 mothers** experience postnatal depression, and non-birth partners are affected too. It is common, hidden and treatable.
+- **Postpartum psychosis** affects roughly 1–2 in 1,000 births, usually with rapid onset in the first days or weeks. It is a medical emergency.
+- **Childcare** is frequently one of the largest household costs — model it before the birth, not after.
+- **Relationship satisfaction typically dips** in the first year. Predictable, and protected against by explicit renegotiation of labour.
+:::
+
+## Worked example
+
+
+**The night plan that survived contact with a real baby.** Written at 36 weeks, revised weekly.
+
+::: example Version 1, and why it failed
+"We'll take turns." Within nine days both parents were fragmented, neither had a solid block, and both believed they were doing more. "Turns" is not a plan.
+:::
+
+::: example Version 3, which held
+**Protected blocks.** Parent A sleeps 9pm–2am, phone off, door shut, earplugs. Parent B sleeps 2am–7am on the same terms. Whoever is on duty handles everything.
+**Feeding.** Breastfeeding, so A does the feed; B does everything either side — change, wind, resettle — so A is awake for the minimum.
+**The 5am shift**, which is the worst one, alternates by date. Written on the fridge, because it will not be remembered fairly.
+**Daytime recovery.** A sleeps 10am–11:30am on weekdays; B takes 8am–9:30am at weekends.
+**One hour each, off duty, weekly.** Non-negotiable and diarised, because it is the first thing to be silently dropped.
+**Review every Sunday**, out loud, for five minutes: what worked, what did not, what changes.
+:::
+
+The block structure is the whole trick: one person getting five unbroken hours is worth far more than two people getting seven fragmented ones.
+
+## Before the birth
+
+
+- [ ] Write the night plan, with protected blocks and the 5am rotation
+- [ ] Learn safer sleep guidance exactly, and tell everyone who will care for the baby
+- [ ] Both do infant first aid — choking and CPR
+- [ ] Model the money: leave pay, childcare costs, reduced income
+- [ ] List your support by name, and what you will ask each person for
+- [ ] Divide the invisible work explicitly, in writing
+- [ ] Register with the health visiting service and plan to attend the checks
+- [ ] Agree how you will tell each other you are not coping
+
 ## Go deeper
 
 - [NHS — pregnancy and baby](https://www.nhs.uk/pregnancy/) — the authoritative free guidance, including safer sleep and feeding.

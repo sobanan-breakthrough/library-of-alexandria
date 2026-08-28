@@ -37,6 +37,64 @@ Being genuinely listened to is rare enough that it registers as care. It is also
 
 People tell you things they had not planned to. You can repeat back what someone said in their words. You notice the impulse to give advice before you act on it.
 
+## Worked example
+
+
+**The same five minutes, twice.** A colleague says: "I've been up since four with my dad in A&E."
+
+::: example What most people do
+"Oh no. My mum was in there last year — twelve hours in a corridor, absolute disgrace. Have you tried asking for the discharge coordinator? You need to be firm with them."
+
+Two moves, both well-meant: a matched story, then advice. The person now knows about your mother and has a task. They have said one sentence about their own night.
+:::
+
+::: example What listening looks like
+"Four in the morning. God. What happened?"
+*(They talk for a minute.)*
+"And how is he now?"
+*(Another minute.)*
+"That sounds frightening. What was the worst part?"
+*(Pause. Three seconds. This is where the real sentence arrives: "Honestly? I thought he was going to die and I was on my own.")*
+"You were on your own with that. I'm glad you told me."
+*(Then, only now:)* "Do you want thoughts on the hospital side, or do you just need to say it out loud?"
+
+Four questions, one reflection, one offer. No advice until it was asked for.
+:::
+
+## Say it like this
+
+
+::: script Questions that open, and phrases that repair
+**Second questions — the whole skill**
+"What happened next?" · "What was that like?" · "What was the hardest part?" · "How did you leave it?" · "What are you going to do?"
+
+**Reflecting, to check rather than to summarise**
+"So the difficult bit wasn't the decision, it was being blamed for it?"
+"It sounds like you're more angry than upset. Is that right?"
+
+**Asking permission before advising**
+"Do you want thoughts, or do you want me to just listen?"
+
+**When you have no idea what to say**
+"I don't know what to say, but I'm glad you told me."
+
+**When you have interrupted or made it about you**
+"Sorry — I made that about me. Go back to what you were saying."
+
+**Ending well**
+"Thanks for telling me that. Can I check in on Thursday?"
+:::
+
+## Practise this week
+
+
+- [ ] Ask a second question about their answer before saying anything about yourself
+- [ ] Count to three after someone stops speaking, once a day
+- [ ] Ask "do you want thoughts, or shall I just listen?" at least once
+- [ ] Put your phone out of sight, not face down, in one conversation
+- [ ] Summarise someone's position back to them before disagreeing
+- [ ] Follow up on one detail someone told you last week
+
 ## Go deeper
 
 - *You're Not Listening*, Kate Murphy — well-reported, immediately usable.

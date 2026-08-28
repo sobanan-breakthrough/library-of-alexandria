@@ -41,6 +41,58 @@ Unpaid carers hold up health and social care systems everywhere, and pay for it 
 
 You call yourself a carer, both assessments are requested, the legal documents exist, there is an emergency plan someone else knows about, and you have scheduled respite.
 
+## Worked example
+
+
+**Six months in, and nothing had been claimed.** Ade had been caring for his mother for eight months — personal care twice a day, all her medication, all her finances, overnight supervision three nights a week. He had reduced to 20 hours' work and had not had a night away in a year. He had never used the word "carer" about himself.
+
+::: example What one afternoon of paperwork changed
+1. **He called himself a carer** on the next form. This is the step that unlocks everything else.
+2. **Requested both assessments in writing** — a needs assessment for his mother, and a carer's assessment for himself. He noted the date and the officer's name.
+3. **Ran a benefits check for both of them.** Result: Attendance Allowance for his mother, Carer's Allowance for him, a council tax reduction, and carer's credit protecting his state pension record. Several hundred pounds a month that had been available for eight months.
+4. **Sorted the legal authority while capacity was clear** — both lasting powers of attorney, an advance decision, and written consent so services could talk to him. This is the step that becomes a slow court application if left.
+5. **Built one folder**: conditions, medications and doses, consultants, appointments, key numbers, the care plan. Anyone stepping in could use it.
+6. **Wrote an emergency plan** for if he were suddenly unable to care, and gave a copy to his sister and to the local carers' service, which issues a card for exactly this.
+7. **Told his employer** and requested flexible working. The organisation had a carer's policy he had never been told about.
+8. **Booked respite before he needed it** — one weekend every eight weeks, in the diary.
+9. **Went to one peer group.** He described this afterwards as the single most useful hour of the whole eight months.
+
+Nothing about his mother's condition changed. Almost everything about whether it was survivable did.
+:::
+
+## What exists, and who to ask
+
+
+| What you may be entitled to | Where to ask |
+| --- | --- |
+| Needs assessment for the person you care for | Local authority adult social care |
+| Carer's assessment for you, in your own right | Local authority adult social care |
+| Carer's Allowance, and carer's credit for your pension record | The benefits agency |
+| Attendance Allowance or disability benefits for them | The benefits agency |
+| Council tax reduction or disregard | Your council |
+| Carer's leave, flexible working, time off for dependants | Your employer, and statute |
+| A carer's emergency card and plan | Local carers' organisation |
+| Respite and short breaks | Local authority, and carer charities |
+| Equipment, adaptations, telecare | Occupational therapy, via social care |
+| Peer support, and someone who has done this | Carers UK, Carers Trust, local services |
+
+::: safety Two things not to leave
+Lasting power of attorney must be made while the person has capacity. And a benefit or assessment refusal is frequently overturned on review or appeal — but the deadlines are short, usually one month. Neither of these waits for you to have time.
+:::
+
+## Do this month
+
+
+- [ ] Call yourself a carer, on the next form and to the next professional
+- [ ] Request both assessments in writing, and note the date
+- [ ] Run a benefits check for both of you
+- [ ] Set up both lasting powers of attorney while capacity is clear
+- [ ] Build the one folder: conditions, medications, contacts, care plan
+- [ ] Write an emergency plan and give it to a named person
+- [ ] Tell your employer and ask about carer's leave and flexible working
+- [ ] Book respite in the diary before you need it
+- [ ] Go to one peer group
+
 ## Go deeper
 
 - [Carers UK](https://www.carersuk.org/) — rights, benefits, a free helpline, and local support.

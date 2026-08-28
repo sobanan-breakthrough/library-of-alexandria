@@ -42,6 +42,62 @@ You can visit and leave on your own terms. You know what you will and will not d
 Family mediation, carers' organisations, and therapy that works specifically on family systems. Where there was abuse in childhood, specialist services exist — you do not have to hold that alone or at your own expense.
 :::
 
+## Worked example
+
+
+**A visit on your own terms.** Every Christmas ended in a row about the same subject, and every January was spent recovering.
+
+::: example What changed
+The year before: five days, staying in the family home, no plan, the subject raised on day two, a row on day three, silence on day four.
+
+The year after, decided in November and written down:
+- **Length:** three days, arriving Friday, leaving Monday morning. Booked and non-refundable, so it was not negotiable in the moment.
+- **Where:** a cheap room ten minutes away rather than the spare room. This one change did more than everything else, because it created an exit.
+- **Topics:** one subject declined. Prepared line: "I'm not going to talk about that this weekend. How's the garden?" Repeated verbatim, without irritation, as many times as needed.
+- **A daily walk alone**, stated in advance as a habit rather than a reaction.
+- **One good thing planned** — cooking a meal together — so the visit had something in it besides endurance.
+- **A phone call booked** with a friend on the Saturday evening. An outside voice, mid-visit, is worth a great deal.
+
+The subject came up twice. The prepared line worked both times, because it had been decided in advance rather than improvised while upset.
+:::
+
+## Say it like this
+
+
+::: script Family, without a row
+**Declining a topic**
+"I'm not going to discuss that this weekend." Then change the subject. Repeat identically if needed.
+
+**Changing your own move in an old pattern**
+Instead of defending: "That's an interesting way to see it." Then nothing. The pattern needs your usual line to continue.
+
+**Setting the terms of a visit, in advance**
+"We'd love to come. We'll arrive Friday and head back Monday morning, and we're going to stay at the inn so we're not under your feet."
+
+**Starting the practical conversation with ageing parents**
+"Can I ask you something I've been avoiding? If you got ill, what would you want, and who would you want deciding? I'd rather know than guess."
+
+**Dividing care between siblings**
+"I don't want us to end up resenting each other. Can we write down what needs doing, and who's doing what, including money?"
+
+**Reducing contact without a declaration of war**
+"I'm going to be in touch less for a while. It's not a punishment and I'm not asking you to change. I'll ring on Sundays."
+
+**Apologising to your own child, at any age**
+"I got that wrong when you were younger. I'm not asking you to say it was fine. I just wanted you to know I know."
+:::
+
+## Do this before the next visit
+
+
+- [ ] Decide the length, the location and your exit in advance
+- [ ] Write your prepared line for the topic you will decline
+- [ ] Plan one thing you will actually enjoy
+- [ ] Arrange one outside contact mid-visit
+- [ ] Change one line of your usual script in the old pattern
+- [ ] If care is involved, get the division written down with your siblings
+- [ ] Have the practical conversation while everyone is well
+
 ## Go deeper
 
 - *Adult Children of Emotionally Immature Parents*, Lindsay Gibson — the most useful single book many people find on this.

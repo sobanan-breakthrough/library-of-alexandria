@@ -50,6 +50,56 @@ You can read contours to picture the ground, take and walk a bearing, estimate y
 Six blasts of a whistle, repeated. In the UK, call 999 and ask for the police, then mountain rescue or the coastguard; you can register for emergency SMS in advance for areas with weak signal. Always leave your route and expected return time with someone.
 :::
 
+## Read the sky
+
+
+| What you see | What it usually means | How long until it matters |
+| --- | --- | --- |
+| High wispy cirrus, thickening | A warm front approaching | 12–24 hours |
+| Halo around sun or moon | Ice crystals; front approaching | 12–24 hours |
+| Cloud lowering and thickening steadily | Prolonged rain coming | 3–6 hours |
+| A sharp dark line of cloud | Cold front; heavy rain then clearing | Under an hour |
+| Towering cumulus with a hard dark base | Showers, hail or thunder | 30 minutes to 2 hours |
+| Anvil-shaped top | Mature thunderstorm | Now — get off high ground |
+| Lens-shaped cloud over a hill | Strong wind aloft; rough on the tops | Already the case |
+| Clear, still, cold evening | Frost, and fog in valleys | By dawn |
+| Wind backing and strengthening | Deteriorating | Hours |
+| Sudden calm and a drop in temperature | Downdraught; storm very close | Minutes |
+
+::: numbers Navigation figures to know by heart
+- **1:25,000** — 4cm to the kilometre, the standard walking map. **1:50,000** is 2cm per km.
+- **Naismith:** 4km/h on the flat, **plus 1 minute per 10m of ascent**. Add more for wind, snow or a heavy pack.
+- **Your own pace count** for 100m — measure it once on the flat and once on a slope. In fog, this is how you navigate.
+- **30 seconds** between flash and thunder means the storm is roughly 10km away; under 30 seconds, you are in the danger zone.
+- **6 blasts of a whistle**, one-minute pause, repeat. The reply is three.
+- **Polaris** sits within about a degree of true north — found by extending the line of the Big Dipper's outer edge about five times.
+:::
+
+## Worked example
+
+
+**Turning back, properly.** A four-hour ridge walk, forecast: cloud base 600m, wind 45mph gusting 60 on the tops, rain from 1pm.
+
+1. **Read the numbers, not the summary.** "Cloud base 600m" means the ridge at 700m will be in cloud with visibility under 50m. That is a navigation problem, not a view problem.
+2. **Set a turnaround time before leaving**, in writing: 12:30, whatever the position. Deciding in advance is what makes it possible to obey.
+3. **Note the escape routes** from the map at the planning stage — two valleys, at 2.5km and 4km along the ridge.
+4. **Leave a route card** with someone, including the escape options.
+5. **At 12:05**, in cloud, on a bearing, with the wind rising. The group feels fine and wants the summit. This is the exact moment where incidents are made — the objective is close and the plan is inconvenient.
+6. **Use the pre-decided rule** rather than a fresh judgement: take the first escape valley. Nobody has to argue, because it was agreed at the kitchen table.
+7. **Down in an hour**, wet and unremarkable. Which is the correct outcome.
+
+The skill here is not compass work. It is having made the decision before conditions and group pressure could shape it.
+
+## Do this before your next walk
+
+
+- [ ] Buy a paper map of your local area and walk a route on it, no phone
+- [ ] Measure your pace count for 100m, flat and on a slope
+- [ ] Learn to take and follow a bearing
+- [ ] Read a mountain or marine forecast and write down wind, cloud base and timing
+- [ ] Predict tomorrow's weather from tonight's sky, then check
+- [ ] Set a turnaround time in writing, and leave a route card
+
 ## Go deeper
 
 - [Met Office — learn about weather](https://www.metoffice.gov.uk/weather/learn-about) — free, authoritative, with mountain and marine forecasts.

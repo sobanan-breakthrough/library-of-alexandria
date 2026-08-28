@@ -45,6 +45,60 @@ Most people who get into serious trouble outdoors were on a day walk, dressed fo
 
 Your pack is ready without thinking, someone always knows your route, you can name the signs of hypothermia, and you have turned back from something because conditions changed.
 
+## Worked example
+
+
+**How an ordinary day walk becomes a rescue.** No single dramatic error — six ordinary ones.
+
+::: example The chain, and where it breaks
+1. **Dressed for the car park.** 14°C and still at the bottom; 6°C and 30mph on the top. *Break: a warm layer and a shell in the pack, always.*
+2. **Started late.** 11:30am for a five-hour route in October. *Break: count back from sunset, not forward from breakfast.*
+3. **No head torch.** Because it was daytime when they left. *Break: it lives in the pack permanently.*
+4. **Phone as the only navigation.** 40% battery, cold, screen wet. It died at 3pm. *Break: paper map, compass, power bank.*
+5. **Pressed on when the weather turned**, because the summit was close and they had driven two hours. *Break: a turnaround time decided in advance.*
+6. **One person got cold and quiet**, and the group read it as tiredness. It was early hypothermia; the confusion phase is the danger sign. *Break: know the signs, act at the first, not the third.*
+7. **Nobody knew where they were going.** No route card. *Break: someone at home has the route and the expected return time.*
+
+At 5pm, in the dark, in cloud, with a hypothermic member and a dead phone, they became a mountain rescue callout. Six cheap habits, any one of which breaks the chain.
+:::
+
+## The pack, and the reason for each item
+
+
+| Item | Why, specifically |
+| --- | --- |
+| Waterproof shell | Wet plus wind is what kills, not cold air |
+| Warm insulating layer | Not cotton — it holds water and strips heat |
+| Hat and gloves | Cheap, tiny, and the difference between coping and not |
+| Head torch | The one item that converts an epic into an inconvenience |
+| Whistle | Audible when a voice has gone, and needs no battery |
+| Water and a means to treat more | Dehydration impairs judgement before you feel desperate |
+| Food you will eat when miserable | Not the healthy bar you dislike |
+| Small first aid kit | Blisters end more days than injuries |
+| Survival bag or bivvy | Weighs nothing; transforms a night out |
+| Map and compass | Work wet, cold and flat-batteried |
+| Power bank | Because the phone is your emergency call |
+| Sun protection | Burn and heat illness are the mirror image of the same problem |
+
+::: numbers The rule of threes, and the signs
+- **3 minutes** without air · **3 hours** without shelter in harsh conditions · **3 days** without water · **3 weeks** without food. It sets the priority order.
+- **Hypothermia progression:** shivering → fumbling → stumbling → mumbling → grumbling. **Confusion and poor decisions are the danger sign**, not shivering.
+- **Heat illness:** sweating, weak, nauseous, headache (exhaustion) escalating to confusion and hot dry skin (stroke, an emergency).
+- **6 whistle blasts**, pause one minute, repeat. Reply is three.
+- **The ground steals more heat than the air.** Insulate underneath before you insulate above.
+:::
+
+## Set yourself up
+
+
+- [ ] Build a day pack and never unpack it
+- [ ] Leave a route card with someone who would notice
+- [ ] Practise one deliberately wet, cold hour close to home
+- [ ] Learn three ways to purify water and carry one
+- [ ] Learn the hypothermia signs, in order
+- [ ] Register for emergency SMS if your area has weak signal
+- [ ] Rehearse the STOP protocol out loud, so it is available when you are frightened
+
 ## Go deeper
 
 - [Mountaineering Scotland — skills](https://www.mountaineering.scot/safety-and-skills) and [BMC — hill skills](https://www.thebmc.co.uk/) — free, authoritative.

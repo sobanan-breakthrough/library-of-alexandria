@@ -53,6 +53,59 @@ You are registered to vote and with a doctor, your documents are in one place, y
 Specific rights and support exist: personal advisers and care-leaver entitlements up to 25, estranged student status and bursaries, and local authority duties. UK: [Become](https://becomecharity.org.uk/), [Stand Alone](https://www.standalone.org.uk/), [Shelter](https://england.shelter.org.uk/) for housing. These are entitlements, not charity.
 :::
 
+## What changes, and when
+
+
+Ages are UK, 2026. Almost every country has an equivalent table — find yours.
+
+| Age | What becomes possible or changes |
+| --- | --- |
+| 16 | Leave school (with training duties to 18), consent to sex, join a union, marry with consent in some nations, register to vote (voting at 18), open most bank accounts |
+| 17 | Learn to drive a car |
+| 18 | Vote, sign contracts in your own name, be sued, serve on a jury, buy alcohol and tobacco, gamble, get a tattoo, make a will, hold a tenancy, take on credit, adult sentencing |
+| 18 | Parental responsibility ends; medical decisions are entirely yours |
+| 21 | Some driving categories; adopt a child |
+| 25 | Care-leaver support in England typically ends; some insurance and rental costs fall |
+
+::: numbers The things nobody sends you a letter about
+- **£0** — the cost of registering to vote, which takes about five minutes and also affects your credit file.
+- **6 years** — how long a default stays on your credit file, and how long you should keep tax records.
+- **Billions** — the value of benefits and entitlements left unclaimed each year in the UK, because they must be claimed rather than awarded.
+- **Day one** — when your employer must give you a written statement of terms.
+- **Never** — the correct number of times to sign as a guarantor for someone else's borrowing.
+:::
+
+## Worked example
+
+
+**Turning 18 with no family safety net.** Leaving care, no guarantor, no one to ask what a tenancy agreement means.
+
+1. **Claim the status.** Care-leaver entitlements in England typically run to 25 and include a personal adviser, a leaving-care grant, help with education costs, and priority for housing. They are rights, not charity, and they require asking.
+2. **Get the documents together first.** Birth certificate, National Insurance number, ID, medical number, qualifications. Nothing else works without them — see [Admin & Paperwork](#/module/home/admin-and-paperwork).
+3. **Build a credit file deliberately.** Register to vote at your address. A basic bank account and a phone contract paid on time. No guarantor loans, no buy-now-pay-later.
+4. **Solve the guarantor problem before viewing.** Some local authorities and charities run guarantor or rent-deposit schemes for care leavers. Ask before you need it, because it takes weeks.
+5. **Run a full entitlements check** — the answer for someone in this position is rarely zero.
+6. **Register with a GP and dentist** before you are ill.
+7. **Write the emergency page** and give it to one trusted adult. Not having anybody listed under "next of kin" is a practical problem, and a solvable one.
+8. **Find the specialist organisation**, not the general one. Become, Stand Alone, and local leaving-care teams know which landlords and employers are genuinely open.
+
+::: safety If nobody is looking out for you
+That is a gap in the system, not a fact about your worth. Free advocacy exists and it is used by thousands of people your age: The Mix (under-25s), Become (care-experienced), Shelter (housing), Citizens Advice (everything else). Asking is the skill, not the failure.
+:::
+
+## Get set up
+
+
+- [ ] Register to vote
+- [ ] Register with a GP and a dentist
+- [ ] Gather every document into one folder
+- [ ] Open a current account and a separate savings account
+- [ ] Check your tax code and understand your payslip
+- [ ] Run a free benefits and entitlements check
+- [ ] Read one contract you have signed, all the way through
+- [ ] Write your one-page emergency sheet and give a copy to someone
+- [ ] Find one specialist organisation for your situation
+
 ## Go deeper
 
 - [The Mix](https://www.themix.org.uk/) — free support and information for under-25s on everything in this module.

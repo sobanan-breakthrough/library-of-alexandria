@@ -8,6 +8,24 @@ read about it.
 You do not need to be a developer. Content is plain Markdown; the structure is one JSON
 file. You can edit both in the GitHub web interface.
 
+## The reference layers
+
+Contributions to these are as valuable as new modules, and often more so:
+
+- **`data/glossary.json`** — a term, a plain-language definition of 15–40 words, its
+  hall, and the modules that use it. If a word in a module could stop a reader, it
+  belongs here.
+- **`data/selfcheck.json`** — five questions per module, phrased so the answer must be
+  retrieved rather than recognised. Answers of one or two sentences.
+- **`data/templates.json`** — letters, scripts and forms. Placeholders in
+  `[SQUARE CAPITALS]`. Every template needs `notes`: what to check before sending.
+- **`data/checklists.json`** — actionable items only, in the order someone would do
+  them. No item should require money the reader may not have.
+- **`data/reading.json`** — free sources first, and an honest `note`, including where a
+  popular book overstates its evidence.
+- **`data/emergency.json`** — the highest-stakes file in the repository. A wrong or
+  defunct number here is dangerous. Verify before you submit, and cite where you checked.
+
 ## What we especially want
 
 1. **Corrections.** Anything factually wrong, out of date, or true in one country and
@@ -43,9 +61,43 @@ Every module must:
 - Use a `::: safety` callout wherever a reader could be in danger, with a named service
   and a number where one exists.
 - Link related modules as `[Title](#/module/hall/module-id)`.
-- Run 400–900 words of substance. Long enough to be useful, short enough to be read.
+- Run at least 400 words, and typically 900–1,400 once the sections below are present.
 - Signpost free, public, authoritative sources. Books are fine in "Go deeper"; paywalled
   sources should not be load-bearing.
+
+### The optional sections, and when to use them
+
+Most modules carry two or three of these. Do not add all of them mechanically — add the
+ones that make this particular subject usable.
+
+| Section | Use it when | Must contain |
+| --- | --- | --- |
+| `## Worked example` | A process is easier shown than described | A named situation, in steps, with the wrong version alongside where useful |
+| `## Numbers worth knowing` | Real figures change decisions | A `::: numbers` callout, each figure labelled and honestly hedged |
+| `## Say it like this` | The reader will freeze on the wording | A `::: script` callout with verbatim sentences, not paraphrase |
+| A table | Options or categories need comparing | A header row, and a column that tells the reader what to do |
+| A closing checklist | The module implies actions | `- [ ]` task items; these persist in the reader's browser |
+| `::: details` | Step-by-step instructions would interrupt the flow | A summary line naming the job and the time it takes |
+
+### Callout types
+
+`::: note` · `::: safety` · `::: example` · `::: script` · `::: numbers` ·
+`::: jurisdiction` · `::: details`
+
+Each opens with `::: type Optional heading` and closes with a bare `:::`. The validator
+rejects unknown types and unbalanced blocks.
+
+### Adding to an existing module
+
+Use `tools/merge_sections.py` rather than editing by hand, so new sections land in the
+right place and `## Go deeper` stays last:
+
+```bash
+python3 tools/merge_sections.py my-new-sections.txt
+```
+
+The blocks file is `@@@ hall/module-id` followed by Markdown, repeated. Re-running with
+the same heading replaces that section instead of duplicating it.
 
 Use [`.github/MODULE_TEMPLATE.md`](.github/MODULE_TEMPLATE.md) as your starting point.
 
@@ -70,11 +122,17 @@ Use [`.github/MODULE_TEMPLATE.md`](.github/MODULE_TEMPLATE.md) as your starting 
    ```json
    { "id": "your-module-id", "title": "Your Module", "level": "Foundation",
      "minutes": 45, "summary": "One line, under 120 characters.",
-     "tags": ["health", "practical"] }
+     "tags": ["health", "practical"],
+     "oneThing": "The single highest-leverage action, as an imperative.",
+     "prereqs": [], "related": ["hall/other-module"],
+     "aliases": "words people actually type when they need this" }
    ```
 
-   `level` must be `Foundation`, `Practical` or `Deep`. `minutes` is an honest reading
-   and reflecting estimate.
+   `level` must be `Foundation`, `Practical` or `Deep`. `minutes` is reading at about
+   200 words a minute plus doing one practice. `oneThing` appears at the top of the
+   module before any reading. `aliases` is what makes search work — include the informal
+   and desperate words ("skint", "sacked", "hacked", "bailiffs", "mould"), not synonyms
+   of the title.
 
 2. Create `content/<hall-id>/<your-module-id>.md` from the template.
 

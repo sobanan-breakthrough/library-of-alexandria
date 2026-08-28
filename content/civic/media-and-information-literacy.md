@@ -39,6 +39,50 @@ You now consume more information in a day than most people once did in a month, 
 
 You check laterally before sharing, you can name your own information diet's blind spots, you have publicly corrected yourself, and you can sit with "I don't know yet".
 
+## Worked example
+
+
+**"New study: coffee causes cancer."** Sixty seconds of checking, in order.
+
+::: example The trail
+1. **Date the article.** It is from 2018, recirculating. A third of viral health stories are old news with a new outrage cycle.
+2. **Find the original.** The article links to a press release, not a paper. Search the paper's title.
+3. **Read the abstract.** It is an observational study of 8,000 people, self-reporting coffee intake by questionnaire.
+4. **Check who was studied.** Middle-aged men in one country, average intake five cups.
+5. **Look for the confounders.** Heavy coffee drinkers in that cohort smoked far more than light drinkers. The paper says so. The headline does not.
+6. **Convert the number.** "Doubles the risk" turns out to be from 2 in 10,000 to 4 in 10,000 over ten years.
+7. **Look for a systematic review** instead of one study. There is one, covering hundreds of studies, and it finds no consistent association at normal intakes.
+8. **Check the outlet's corrections page.** It has one, and it has corrected this story before.
+
+Total: about four minutes, one of them spent on the abstract. The conclusion is not "coffee is fine" or "the media lies" — it is that this particular headline is not evidence of anything.
+:::
+
+## The verification toolkit
+
+
+| What you have | What to do | Takes |
+| --- | --- | --- |
+| A striking claim | Search the claim plus "fact check", in a new tab | 30 seconds |
+| An unfamiliar outlet | Search the outlet's name, not its own About page | 1 minute |
+| A statistic | Ask: out of what, compared to what, who measured it | 1 minute |
+| A study headline | Read the abstract and methods; check the population | 3 minutes |
+| A striking photograph | Reverse image search | 30 seconds |
+| A video | Check who posted it first, and whether it appears elsewhere | 2 minutes |
+| A screenshot | Treat as unverifiable until you find the original | — |
+| A quote | Search the exact phrase in quotation marks | 30 seconds |
+| A breaking event | Wait 24 hours | 24 hours |
+
+## Do this week
+
+
+- [ ] Open a new tab before you share the next thing that makes you angry
+- [ ] Check the date on one story before reading it
+- [ ] Click through to one study and read the abstract and methods
+- [ ] Reverse image search one striking picture
+- [ ] Read two credible outlets whose politics differ from yours on the same story
+- [ ] Publicly correct something you shared and got wrong
+- [ ] Find the corrections page of your main news source
+
 ## Go deeper
 
 - [Full Fact](https://fullfact.org/) and [Snopes](https://www.snopes.com/) — independent fact-checking.

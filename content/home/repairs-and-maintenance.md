@@ -50,6 +50,73 @@ Do it yourself: bleeding a radiator, changing a washer, unblocking a trap, filli
 
 You can find your stopcock in the dark, you own a drill and know which bit is which, and you have fixed something this year that you would previously have paid for.
 
+## The five jobs, step by step
+
+
+::: details Bleeding a radiator — 5 minutes, £2 key
+1. Turn the heating off and let the radiators cool.
+2. Put a cloth and a bowl under the valve at the top corner.
+3. Turn the bleed key anticlockwise a quarter turn. You will hear hissing air.
+4. When water dribbles steadily instead of hissing, close it.
+5. Do every radiator, starting downstairs, then check the boiler pressure — usually 1–1.5 bar cold. Top up if the manual says how; if you are unsure, stop and ask.
+:::
+
+::: details Clearing a blocked sink — 10 minutes, no chemicals
+1. Bail out the standing water.
+2. Bucket under the trap — the U-bend directly beneath.
+3. Unscrew the two collars by hand. They are meant to come off.
+4. Empty and clean it. This is where the blockage almost always is.
+5. Refit hand-tight only. Over-tightening cracks plastic threads.
+6. Run water and check for drips with dry tissue.
+:::
+
+::: details Replacing a tap washer — 20 minutes
+1. Turn off the water: the isolating valve under the basin, or the stopcock.
+2. Open the tap to drain it.
+3. Prise off the cap, unscrew the handle, then the headgear nut with an adjustable spanner.
+4. Take the old washer to the shop rather than guessing the size.
+5. Reassemble, turn the water back on slowly, and check.
+:::
+
+::: details Resetting a tripped breaker — 2 minutes, and knowing when to stop
+1. Look at the consumer unit and find the switch that is down.
+2. Unplug everything on that circuit.
+3. Reset the switch.
+4. Plug items back in one at a time. The one that trips it again is the fault.
+5. If it trips with nothing plugged in, stop. That is an electrician's job.
+:::
+
+::: details Filling and painting a hole — 30 minutes plus drying
+1. Scrape the edges clean and push out any loose plaster.
+2. Press filler in with a flexible knife, slightly proud of the surface.
+3. Let it dry fully. Rushing this is why repairs show.
+4. Sand flush with fine paper, wiping dust away.
+5. Mist coat of watered-down emulsion first, then two topcoats.
+:::
+
+## Numbers worth knowing
+
+
+::: numbers Costs, pressures and warnings
+- **1–1.5 bar** — typical cold boiler pressure. Repeatedly dropping means a leak, not a top-up job.
+- **20 minutes** — how long to run cold water on a burn. Also the amount of time most small repairs actually take.
+- **£80–£150** — a typical minimum call-out charge. A basic toolkit costs less and lasts decades.
+- **50mm** — how deep a standard drill goes into a wall before you should have checked for cables and pipes. Assume vertical runs above every socket and switch.
+- **Annually** — smoke alarm battery, gas safety check, gutter clear.
+- **Two working smoke alarms** minimum on most guidance, plus a carbon monoxide alarm wherever there is a fuel-burning appliance.
+:::
+
+## Do this weekend
+
+
+- [ ] Find, label and photograph the water stopcock, consumer unit and gas valve
+- [ ] Test every smoke alarm and the carbon monoxide alarm
+- [ ] Watch one video for each of the five jobs above
+- [ ] Buy the starter toolkit if you do not have one
+- [ ] Start a house file: appliance models, service dates, paint colours
+- [ ] Check for dripping taps, damp patches and blocked gutters
+- [ ] Note your boiler's model number somewhere you can find it
+
 ## Go deeper
 
 - [iFixit](https://www.ifixit.com/) — free repair guides for appliances and electronics, with a right-to-repair mission.

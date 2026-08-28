@@ -39,6 +39,53 @@ Making is the fastest known route to genuine competence, and the only reliable t
 
 You have finished something in the last month, you keep a log, you can name what you would do differently, and you show work before you are comfortable.
 
+## Worked example
+
+
+**A shelf, and a script, and why they are the same project.** Two beginners, two domains, one shape.
+
+::: example The shelf
+1. **Smallest version:** measure the alcove. It is not square, because no alcove is. That single discovery changes the plan and could only come from measuring.
+2. **Cheapest prototype:** cardboard cut to size, held up with tape. Ten minutes. It shows the shelf will block the window catch.
+3. **Contact with reality:** move it 60mm down. Now it works.
+4. **Build one:** cut, drill, fix. It is 3mm out and the fixings are wrong for plasterboard.
+5. **Learn:** buy proper cavity fixings. Write the wall type in the house file.
+6. **Build the second:** takes half the time and is straight.
+:::
+
+::: example The script
+1. **Smallest version:** print the list of files you want to rename. Discover the naming is inconsistent — the actual problem.
+2. **Cheapest prototype:** rename three files by hand and write down exactly what you did.
+3. **Contact with reality:** the code runs and renames one file wrongly. Good — you found it on one file, not four hundred.
+4. **Build one:** it works on a copy of the folder. Always a copy.
+5. **Learn:** add a dry-run mode that prints what it *would* do.
+6. **Build the second:** now it handles the odd cases, and you keep it forever.
+:::
+
+Same loop, same order, same lesson: the value is in the measuring and the dry run, and both are steps that impatient people skip and then pay for.
+
+## Numbers worth knowing
+
+
+::: numbers Scoping honestly
+- **2–3×** — how much longer things take than your estimate. Double it and it will still often be short.
+- **Halve the scope, twice** — the reliable fix for a project you will not finish.
+- **80/20** — most of the useful result usually comes from a fraction of the work; the last polish costs most of the time.
+- **1 in 10** — roughly how many started projects a beginner finishes. Finishing is the rarest skill, not starting.
+- **The second attempt** takes about half as long and is where most of the learning lands. Almost nobody does it.
+:::
+
+## Do this fortnight
+
+
+- [ ] Pick something small and finish it. Finish is the requirement.
+- [ ] Halve the scope, twice, before you start
+- [ ] Prototype it in the cheapest possible material
+- [ ] Keep a build log: what you tried, what failed, what you would change
+- [ ] Show it to one person before it is ready
+- [ ] Write a three-line post-mortem
+- [ ] Build the same thing again
+
 ## Go deeper
 
 - *The Pragmatic Programmer*, Hunt & Thomas — nominally about software, actually about craft.

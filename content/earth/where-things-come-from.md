@@ -37,6 +37,51 @@ Modern supply chains are so long that consumption feels weightless. That distanc
 
 You know where your water and electricity come from, you can trace one object in your home to its country of origin, and your household food waste has visibly fallen.
 
+## Worked example
+
+
+**Tracing one t-shirt.** Cotton, £4, bought in a British high street shop.
+
+| Stage | Where | What it costs, invisibly |
+| --- | --- | --- |
+| Cotton grown | Central Asia, India, USA, Brazil | Roughly 2,500 litres of water for one shirt; pesticide load; in some regions, forced labour |
+| Ginned and spun | Often China, India, Turkey | Energy-intensive; dust exposure for workers |
+| Dyed | Bangladesh, India, China | Textile dyeing is a major source of industrial water pollution |
+| Cut and sewn | Bangladesh, Vietnam, Cambodia, Ethiopia | Garment wages are frequently below a living wage even where legal minimums are met |
+| Shipped | Container vessel, then road | Surprisingly small per shirt — transport is rarely the dominant impact |
+| Retailed | UK | Marketing, rent, and the return of unsold stock |
+| Worn | You | Washing and drying can exceed manufacturing energy over the shirt's life |
+| Discarded | Often exported as used clothing | Much of it unsellable at destination, becoming a waste problem elsewhere |
+
+**£4** covers all of that and leaves a profit. Something in the chain is absorbing the difference — usually water, wages, or a river.
+
+::: example Two questions that change what you buy
+"How many times will I actually wear this?" and "Who was paid least in this chain, and how much?" The second rarely has an available answer, and noticing that the answer is unavailable is itself informative.
+:::
+
+## Find out about your own infrastructure
+
+
+Most people cannot answer any of these about the house they live in. Each takes about ten minutes.
+
+- [ ] Where does your tap water come from, and which company treats it?
+- [ ] Where does your wastewater go, and where is it discharged?
+- [ ] Where does your electricity come from, and what is the current mix?
+- [ ] Where does your rubbish go — landfill, incineration or export?
+- [ ] What actually gets recycled by your local authority, versus what you put in the bin?
+- [ ] Where is the nearest farm, and what does it grow?
+- [ ] How far is the nearest place your food is grown, versus the nearest supermarket?
+
+## Do this week
+
+
+- [ ] Trace three things to their origin: your phone, your dinner, your t-shirt
+- [ ] Keep a one-week waste audit — everything you would have thrown away
+- [ ] Check the repairability and spare parts before your next appliance purchase
+- [ ] Learn what use-by and best-before actually mean, and act on it
+- [ ] Cut food waste with a plan for three meals, not seven
+- [ ] Ask one retailer where a product was made and who made it
+
 ## Go deeper
 
 - *Material World*, Ed Conway — the six materials modern civilisation runs on.

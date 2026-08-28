@@ -40,6 +40,48 @@ You can climb four flights of stairs and hold a conversation, get off the floor 
 You have chest pain on exertion, uncontrolled blood pressure, a recent cardiac event, are pregnant, or have a joint injury under investigation. Ask a clinician or a physiotherapist for a starting point rather than guessing — then start.
 :::
 
+## Numbers worth knowing
+
+
+::: numbers The dose, and what it buys
+- **150 minutes** moderate or **75 minutes** vigorous activity a week, plus **2** strength sessions — the target almost every national guideline lands on.
+- **~30%** — the reduction in all-cause mortality risk associated with going from inactive to meeting the guideline. Almost all of the gain is in that first step.
+- **3–5%** — the muscle mass lost per decade after about 30 without resistance training. It accelerates after 60.
+- **7,000–8,000 steps** a day is where most of the observed benefit in step-count studies has accumulated; 10,000 is a marketing number, not a threshold.
+- **48 hours** — sensible recovery between hard sessions for the same muscle group.
+- **2 of 3** — a workable adherence target. Missing a third of your sessions and continuing beats perfect weeks followed by quitting.
+:::
+
+## The six-movement session
+
+
+Twice a week, 30 minutes, no gym required. Do 2–3 sets of each, stopping 2–3 reps short of failure.
+
+| Pattern | Bodyweight version | Loaded version | What it protects |
+| --- | --- | --- | --- |
+| Squat | Chair squat, then bodyweight squat | Goblet squat | Getting off the floor and out of chairs |
+| Hinge | Hip bridge | Deadlift, kettlebell swing | Your back, for life |
+| Push | Wall press-up → press-up | Bench or overhead press | Carrying, pushing, catching yourself |
+| Pull | Towel row on a door frame | Row, assisted pull-up | Posture, shoulder health |
+| Carry | Shopping bags, held long | Farmer's carry | Grip strength, which predicts a great deal |
+| Core hold | Plank, dead bug | Loaded carry, hanging | Everything else on this list |
+
+::: example Progression, concretely
+Week 1: chair squat × 8, hip bridge × 10, wall press-up × 8, towel row × 8, carry 20m, plank 20s.
+Week 4: bodyweight squat × 12, single-leg bridge × 8, knee press-up × 10, row × 12, carry 40m, plank 40s.
+Week 12: goblet squat × 10 with a weight, hip thrust, full press-up × 8, band row, heavy carry, plank 60s.
+Nothing in that sequence requires a gym, and every step is "slightly more than last time".
+:::
+
+## Do this week
+
+
+- [ ] Put two 30-minute strength sessions in next week's calendar, by name
+- [ ] Do one set of all six patterns today, badly, to find your starting point
+- [ ] Stand on one leg while brushing your teeth, both sides
+- [ ] Anchor a daily walk to something you already do
+- [ ] Write one line per session in a log — date, movement, reps
+
 ## Go deeper
 
 - [WHO — Physical activity](https://www.who.int/news-room/fact-sheets/detail/physical-activity) — the global guideline and the evidence behind it.

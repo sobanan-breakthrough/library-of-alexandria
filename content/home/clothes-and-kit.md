@@ -37,6 +37,45 @@ Clothing is a recurring cost, an environmental load, and a social signal that af
 
 You can name what your clothes are made of, you own one outfit that fits properly for formal occasions, and you have repaired rather than replaced something this year.
 
+## Worked example
+
+
+**One interview outfit, £45, secondhand.** Not a lecture about quality — a specific shopping trip.
+
+::: example What to buy, and what to check
+**A jacket, £18 from a charity shop.** Check: shoulder seam sits on your actual shoulder bone (the one thing a tailor cannot fix cheaply), sleeves can be shortened, lining stitched rather than glued, no shine on the elbows.
+**Trousers or skirt, £10.** Check the waist fits without a belt straining, and there is hem to let down.
+**A plain shirt, £6.** Collar not frayed, no yellowing under the arms.
+**Shoes, £8–£25.** The one place to spend more. Check the sole is not worn through at the heel and the leather is not cracked across the toe.
+**Alterations, £15–£20.** Sleeve length and trouser hem. This is what turns secondhand into "fits".
+
+Total under £70, and often under £45. It will read better than an ill-fitting £300 suit, because fit is what the room notices.
+
+**If money is genuinely not there:** free interview clothing services exist in most UK cities and are used by thousands of people a year. That is a route, not a last resort.
+:::
+
+## Numbers worth knowing
+
+
+::: numbers Fabric, care and cost
+- **30°C, and less often** — most laundry. Heat and tumble drying cause most wear, not wearing.
+- **£200 ÷ 500 wears = 40p.** £30 ÷ 10 wears = £3. Cost per wear is the only honest comparison.
+- **Wool** can be worn several times between washes; airing it usually does the job.
+- **~5 minutes** — how long it takes to sew a button once you have done it once.
+- **£15–£25** — a typical cobbler's resole, against £80+ for new boots.
+- **3 layers** — base to move moisture, mid to insulate, shell to block wind and rain. Thickness is not the variable; layering is.
+:::
+
+## Do this month
+
+
+- [ ] Assemble one outfit that fits for interviews and funerals — today, not on the morning
+- [ ] Learn to sew a button and a hem
+- [ ] Wash one load cooler and air-dry it
+- [ ] Take one thing to a tailor or cobbler instead of replacing it
+- [ ] Check the fibre content label on the three things you wear most
+- [ ] Audit what you actually wear, and repair or pass on the rest
+
 ## Go deeper
 
 - [Love Your Clothes](https://www.loveyourclothes.org.uk/) — free repair and care guides.

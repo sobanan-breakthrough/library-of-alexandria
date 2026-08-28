@@ -48,6 +48,57 @@ Every important decision you make — about health, money, work, politics, who t
 
 You have publicly changed your mind about something that mattered in the last year. You can state the best case for a position you reject. You say "I don't know" without discomfort.
 
+## Worked example
+
+
+**"This supplement reverses hair loss — 87% of users saw improvement."**
+
+Run it through the questions in this module, in order:
+
+1. **What would the claim look like if it were false?** A company with a financial interest, a self-selected sample, no control group, and a subjective outcome — which is exactly what we have. So this evidence is nearly as likely under "it does nothing".
+2. **Out of what?** 87% of how many? Of people who completed the study, or who started it? Dropouts in supplement trials are heavily non-random.
+3. **Compared to what?** Improvement against no treatment, or against a placebo? Hair-loss trials show substantial placebo response, partly because people who start a treatment also change grooming, photography and attention.
+4. **Base rate.** How many people's hair loss stabilises on its own over six months, seasonally?
+5. **Who measured it?** Self-report, or standardised photographs scored by a blinded assessor?
+6. **What is the mechanism, and does it survive contact with trials?** Plausible biology fails in trials constantly.
+7. **What would change my mind?** A randomised, placebo-controlled trial with blinded assessment, pre-registered, showing an effect size that matters. If that exists, the marketing would lead with it.
+
+Notice that none of this requires knowing anything about hair. It is the same seven questions for a diet, a tutoring programme, a management fad or a policy.
+
+## Say it like this
+
+
+::: script Keeping an argument honest
+**Steelmanning before you respond**
+"Let me check I've got your view. You're saying [their strongest version]. Is that right?"
+
+**Marking your own confidence**
+"I'd say I'm about 70% on this." · "I'm guessing here." · "I don't know."
+
+**Asking for the crux**
+"What would have to be true for you to change your mind?"
+"What's the strongest evidence against your own position?"
+
+**Separating the three layers**
+"I think we agree on what happened. Where we differ is what caused it — and underneath that we may just value different things."
+
+**Refusing manufactured urgency**
+"If this is only available today, I'm out. I don't make decisions this size at speed."
+
+**Correcting yourself in public**
+"I said [X] last week. I was wrong, and here's what changed my mind."
+:::
+
+## Practise this month
+
+
+- [ ] Write three predictions with dates and confidence percentages
+- [ ] Diarise a day to score them honestly
+- [ ] Write the strongest case against a view you hold
+- [ ] Steelman someone out loud and get them to confirm you have it right
+- [ ] Convert one news statistic into absolute numbers out of 1,000 people
+- [ ] Say "I don't know" once, deliberately, when you would normally guess
+
 ## Go deeper
 
 - *Thinking, Fast and Slow*, Daniel Kahneman — the canonical account (note that some individual studies have since been contested; the framework holds).
